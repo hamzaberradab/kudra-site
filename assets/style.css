@@ -301,3 +301,14 @@ footer .brand { margin-bottom: 12px; }
 .ndevices .n2 { right: 0; top: 0; width: 64%; z-index: 2; filter: drop-shadow(0 30px 60px rgba(0,0,0,.8)); }
 @media (max-width: 560px) { .ndevices { height: 520px; } }
 @media (max-width: 400px) { .ndevices { height: 470px; } }
+
+/* Apple Watch */
+@media (min-width: 900px) { .nutri.watch { grid-template-columns: 1fr 1fr; } }
+.wdevices { position: relative; height: 420px; max-width: 520px; width: 100%; margin: 0 auto; }
+.wdevices img { position: absolute; top: 50%; width: 46%; height: auto; border-radius: 22% / 18%; background: #000; border: 8px solid #1c1c1e; box-shadow: 0 0 0 1px #2c2c2e; }
+.wdevices .w2 { left: 27%; width: 46%; transform: translateY(-50%); z-index: 2; filter: drop-shadow(0 30px 60px rgba(0,0,0,.8)); }
+.wdevices .w1, .wdevices .w3 { width: 36%; opacity: .55; transform: translateY(-50%); }
+.wdevices .w1 { left: 0; }
+.wdevices .w3 { right: 0; }
+@media (max-width: 560px) { .wdevices { height: 320px; } .wdevices img { border-width: 6px; } }
+@media (max-width: 899px) { .nutri.watch .wdevices { order: 2; } }
