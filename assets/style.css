@@ -293,3 +293,11 @@ footer .brand { margin-bottom: 12px; }
 .progs .free { font-size: 10px; font-weight: 800; letter-spacing: .08em; color: var(--accent); border: 1px solid rgba(198,244,50,.5); padding: 1px 6px; border-radius: 5px; }
 .progs .pro-tag { margin-left: 0; vertical-align: 0; }
 .tile .eq { color: var(--text3); font-size: 13px; margin-top: 12px; }
+
+/* Nutrition : captures */
+.ndevices { position: relative; height: 640px; max-width: 480px; width: 100%; margin: 0 auto; }
+.ndevices img { position: absolute; border-radius: 36px; -webkit-mask-image: linear-gradient(#000 88%, transparent); mask-image: linear-gradient(#000 88%, transparent); }
+.ndevices .n1 { left: 0; top: 60px; width: 54%; opacity: .5; }
+.ndevices .n2 { right: 0; top: 0; width: 64%; z-index: 2; filter: drop-shadow(0 30px 60px rgba(0,0,0,.8)); }
+@media (max-width: 560px) { .ndevices { height: 520px; } }
+@media (max-width: 400px) { .ndevices { height: 470px; } }
