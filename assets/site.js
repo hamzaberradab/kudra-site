@@ -1,0 +1,63 @@
+// Kudra — petites interactions du site. Aucune donnée envoyée nulle part.
+(function () {
+  document.documentElement.classList.add("js");
+  var fr = document.documentElement.lang === "fr";
+
+  // Apparition douce au défilement
+  var els = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add("in"); }); }
+
+  // Barre d'action mobile : visible une fois le haut de page passé, cachée près de l'appel final
+  var bar = document.querySelector(".mbar"), hero = document.querySelector(".hero"), fin = document.querySelector(".final");
+  if (bar && hero) {
+    var maj = function () {
+      var passe = hero.getBoundingClientRect().bottom < 80;
+      var auFinal = fin && fin.getBoundingClientRect().top < innerHeight;
+      bar.classList.toggle("on", passe && !auFinal);
+    };
+    addEventListener("scroll", maj, { passive: true }); maj();
+  }
+
+  // Démo de la double progression (fourchette 8 à 12, 60 kg, 3 séries)
+  var demo = document.getElementById("demo");
+  if (!demo) return;
+  var BAS = 8, HAUT = 12, CHARGE = 60, PAS = 2.5;
+  var reps = [12, 11, 10];
+  var outs = demo.querySelectorAll("output[data-i]");
+  var loadEl = document.getElementById("d-load"), deltaEl = document.getElementById("d-delta"), whyEl = document.getElementById("d-why");
+  var kg = function (x) { return fr ? String(x).replace(".", ",") : String(x); };
+
+  function calc() {
+    var min = Math.min.apply(null, reps), charge = CHARGE, cible, delta, why;
+    if (reps.every(function (r) { return r >= HAUT; })) {
+      charge = CHARGE + PAS; cible = BAS;
+      delta = "+" + kg(PAS) + " kg";
+      why = fr ? "Tes 3 séries ont atteint " + HAUT + " reps : la charge monte de " + kg(PAS) + " kg. Tu repars à " + BAS + " reps."
+               : "All 3 sets reached " + HAUT + " reps: the load goes up " + kg(PAS) + " kg. You restart at " + BAS + " reps.";
+    } else if (min < BAS) {
+      cible = BAS;
+      delta = fr ? "Même charge" : "Same load";
+      why = fr ? "Sous la fourchette cette fois. Une séance difficile ne change rien : même charge, vise " + BAS + " reps. Si ça se répète, Kudra proposera d'alléger."
+               : "Below the range this time. One tough workout changes nothing: same load, aim for " + BAS + " reps. If it happens again, Kudra will suggest going lighter.";
+    } else {
+      cible = min + 1;
+      delta = fr ? "Même charge" : "Same load";
+      why = fr ? "Pas encore " + HAUT + " partout : on garde " + kg(CHARGE) + " kg et tu vises " + cible + " reps sur ta série la plus faible (" + min + " la dernière fois)."
+               : "Not " + HAUT + " on every set yet: you stay at " + kg(CHARGE) + " kg and aim for " + cible + " reps on your weakest set (" + min + " last time).";
+    }
+    var txt = kg(charge) + '<small> kg × ' + cible + '</small>';
+    if (loadEl.innerHTML !== txt) { loadEl.innerHTML = txt; loadEl.classList.remove("bump"); void loadEl.offsetWidth; loadEl.classList.add("bump"); }
+    deltaEl.textContent = delta; whyEl.textContent = why;
+    outs.forEach(function (o) { o.textContent = reps[+o.dataset.i]; });
+  }
+  demo.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-i]"); if (!b) return;
+    var i = +b.dataset.i; reps[i] = Math.max(4, Math.min(15, reps[i] + (+b.dataset.d))); calc();
+  });
+  calc();
+})();

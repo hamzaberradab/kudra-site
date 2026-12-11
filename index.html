@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kudra · Ta prochaine charge, calculée et expliquée</title>
+<meta name="description" content="Kudra, l'app de musculation en salle pour iPhone : la charge de ta prochaine série calculée à partir de tes séances, et expliquée en une phrase. Gratuit, sans compte, sans publicité.">
+<link rel="canonical" href="https://kudra.app/">
+<link rel="alternate" hreflang="fr" href="https://kudra.app/">
+<link rel="alternate" hreflang="en" href="https://kudra.app/en/">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kudra · Ta prochaine charge, expliquée">
+<meta property="og:description" content="L'app de musculation en salle qui te dit quoi soulever, et pourquoi. Gratuit, sans compte, sans publicité.">
+<meta property="og:image" content="https://kudra.app/assets/captures/fr/02-seance.jpg">
+<link rel="stylesheet" href="/assets/style.css?v=10">
+<script src="/assets/site.js?v=10" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-192.png" alt="">Kudra</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="hide-m" href="#calcul">Comment ça marche</a>
+      <a class="hide-m" href="#fonctions">Fonctions</a>
+      <a class="hide-m" href="#tarifs">Tarifs</a>
+      <a class="hide-m" href="/aide/">Aide</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en">EN</a>
+      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id0000000000">Télécharger</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="pill"><span class="dot"></span>Salle de sport &amp; home gym · iPhone</span>
+        <h1>Arrête de deviner<br>tes <span class="accent">charges.</span></h1>
+        <p class="lead">Kudra calcule la charge de ta prochaine série à partir de tes propres séances, et t'explique pourquoi en une phrase. Tu arrives à la salle, tu sais quoi soulever.</p>
+        <div class="cta-row">
+          <a class="btn btn-store" href="https://apps.apple.com/app/id0000000000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span class="t"><small>Télécharger dans</small>l'App Store</span></a>
+          <a class="btn btn-ghost" href="#calcul">Voir le calcul en action</a>
+        </div>
+        <div class="trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Gratuit</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>7 jours de Pro offerts</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sans compte, sans pub</span>
+        </div>
+      </div>
+      <div class="devices" aria-hidden="true">
+        <img class="phone p1" src="/assets/shots/fr/01.jpg" width="1120" height="2398" alt="">
+        <img class="phone p2" src="/assets/shots/fr/02.jpg" width="1120" height="2398" alt="">
+        <div class="chip c2"><b>Séance du jour prête</b>6 exercices · ≈ 55 min</div>
+        <div class="chip c1"><span class="k">+2,5 kg</span> · tu as fait 4×12 la dernière fois. On repart à 10 reps.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact"><b>900+</b><span>exercices expliqués</span></div>
+      <div class="fact"><b>1 phrase</b><span>pour chaque charge</span></div>
+      <div class="fact"><b>0</b><span>compte à créer</span></div>
+      <div class="fact"><b>0</b><span>publicité, 0 pisteur</span></div>
+    </div>
+  </div>
+
+  <section id="calcul">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow">Le calcul, en direct</p>
+        <h2>Chaque kilo a sa raison.</h2>
+        <p class="sub">Kudra suit une règle simple et éprouvée, la double progression. Essaie : indique tes répétitions de la dernière séance et regarde ce que Kudra te proposerait. Dans l'app, c'est gratuit.</p>
+      </div>
+      <div class="demo reveal" id="demo">
+        <div class="panel">
+          <h3>Développé couché · 60 kg</h3>
+          <p class="meta">Fourchette : 8 à 12 reps · ta dernière séance</p>
+          <div class="set"><span class="n">Série 1</span><span class="kg">60 kg</span>
+            <span class="step"><button type="button" data-i="0" data-d="-1" aria-label="Une rep de moins, série 1">−</button><output data-i="0">12</output><button type="button" data-i="0" data-d="1" aria-label="Une rep de plus, série 1">+</button></span></div>
+          <div class="set"><span class="n">Série 2</span><span class="kg">60 kg</span>
+            <span class="step"><button type="button" data-i="1" data-d="-1" aria-label="Une rep de moins, série 2">−</button><output data-i="1">11</output><button type="button" data-i="1" data-d="1" aria-label="Une rep de plus, série 2">+</button></span></div>
+          <div class="set"><span class="n">Série 3</span><span class="kg">60 kg</span>
+            <span class="step"><button type="button" data-i="2" data-d="-1" aria-label="Une rep de moins, série 3">−</button><output data-i="2">10</output><button type="button" data-i="2" data-d="1" aria-label="Une rep de plus, série 3">+</button></span></div>
+        </div>
+        <div class="panel result" aria-live="polite">
+          <span class="label">Prochaine séance</span>
+          <div class="load" id="d-load">60<small> kg × 11</small></div>
+          <span class="delta" id="d-delta">Même charge</span>
+          <p class="why" id="d-why"></p>
+          <p class="fine">Démo simplifiée. Dans l'app, la charge tient aussi compte de ton matériel (disques, haltères disponibles), de tes pauses et de tes séances précédentes. Tu restes libre de la changer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonctions" style="padding-top:0">
+    <div class="wrap">
+      <div class="feature reveal">
+        <div class="shot"><img src="/assets/shots/fr/01.jpg" width="1120" height="2398" loading="lazy" alt="Écran Aujourd'hui de Kudra : la séance du jour avec les charges prévues."></div>
+        <div>
+          <p class="eyebrow">Avant la séance</p>
+          <h3>Ta séance du jour, déjà prête.</h3>
+          <p>Ouvre l'app : tes exercices et tes charges t'attendent. Peu de temps ou pas de salle aujourd'hui ? La séance s'adapte.</p>
+          <ul class="ticks">
+            <li>Un plan de départ construit selon ton niveau, ton matériel et tes objectifs.</li>
+            <li>« J'ai 30 minutes » : la séance tient en 20, 30, 45 ou 60 minutes. <span class="pro-tag">PRO</span></li>
+            <li>À la maison, sans matériel : une séance adaptée au lieu. <span class="pro-tag">PRO</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature rev reveal">
+        <div class="shot"><img src="/assets/shots/fr/02.jpg" width="1120" height="2398" loading="lazy" alt="Séance en cours : charge proposée de 62,5 kg, avec la phrase qui l'explique et le minuteur de repos."></div>
+        <div>
+          <p class="eyebrow">Pendant la séance</p>
+          <h3>Un toucher par série. C'est tout.</h3>
+          <p>Kudra est pensé pour la salle : grandes cibles, peu de saisie, et l'essentiel sous les yeux.</p>
+          <ul class="ticks">
+            <li>Tu valides ta série, le repos démarre tout seul, même sur l'écran verrouillé.</li>
+            <li>L'échauffement et les disques à mettre sur la barre, calculés pour toi.</li>
+            <li>Supersets, séries dégressives et notes par exercice.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature reveal">
+        <div class="shot"><img src="/assets/shots/fr/03.jpg" width="1120" height="2398" loading="lazy" alt="Fiche exercice : schéma des muscles travaillés, face et dos."></div>
+        <div>
+          <p class="eyebrow">Le bon geste</p>
+          <h3>Plus de 900 exercices, expliqués.</h3>
+          <p>Pour chaque exercice : les muscles travaillés sur un schéma, l'exécution pas à pas et les erreurs à éviter.</p>
+          <ul class="ticks">
+            <li>Muscles ciblés montrés de face et de dos.</li>
+            <li>Les erreurs fréquentes, consultables pendant l'exercice.</li>
+            <li>Machine prise ? Remplace l'exercice pendant la séance.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature rev reveal">
+        <div class="shot"><img src="/assets/shots/fr/06.jpg" width="1120" height="2398" loading="lazy" alt="Onglet Progrès : courbe de force estimée et séries par muscle."></div>
+        <div>
+          <p class="eyebrow">Après la séance</p>
+          <h3>Vois ta force progresser.</h3>
+          <p>Tes séances deviennent des courbes claires. Tu sais ce qui avance, ce qui stagne, et quels muscles tu as oubliés.</p>
+          <ul class="ticks">
+            <li>Tes records, célébrés à la fin de la séance.</li>
+            <li>Séries par muscle sur la semaine, et ta série de semaines d'affilée.</li>
+            <li>« Ton corps cette semaine » : la carte des muscles travaillés. <span class="pro-tag">PRO</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programmes" style="padding-top:40px">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow">Programmes</p>
+        <h2>Salle ou home gym,<br>ton plan suit <span class="accent">ton matériel.</span></h2>
+        <p class="sub">Dis à Kudra ce que tu as sous la main. Il construit ton plan avec les exercices que tu peux vraiment faire, et des charges que tu peux vraiment mettre.</p>
+      </div>
+      <div class="grid3 reveal">
+        <div class="tile"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg></div>
+          <h3>Salle de sport</h3>
+          <p>Machines, poulies, barres et haltères : tout le catalogue d'exercices est ouvert.</p></div>
+        <div class="tile"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 15h6"/></svg></div>
+          <h3>Home gym</h3>
+          <p>Barre, rack et banc à la maison : chaque programme existe en version home gym, avec des exercices adaptés.</p></div>
+        <div class="tile"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="9" width="4" height="6" rx="1"/><rect x="18" y="9" width="4" height="6" rx="1"/><path d="M6 12h12"/></svg></div>
+          <h3>Haltères et banc</h3>
+          <p>Kudra ne propose que ce que tu peux faire, et arrondit les charges à tes haltères, disques et kettlebells.</p></div>
+      </div>
+      <div class="progs reveal" aria-label="Programmes disponibles">
+        <span>Full body débutant <span class="free">GRATUIT</span></span>
+        <span>Full body express <span class="pro-tag">PRO</span></span>
+        <span>Haut / Bas <span class="pro-tag">PRO</span></span>
+        <span>Push / Pull / Legs <span class="pro-tag">PRO</span></span>
+        <span>Haut / Bas / Full body <span class="pro-tag">PRO</span></span>
+        <span>Spécialisation bras <span class="pro-tag">PRO</span></span>
+        <span>Spécialisation fessiers <span class="pro-tag">PRO</span></span>
+        <span>Spécialisation développé couché <span class="pro-tag">PRO</span></span>
+        <span>Spécialisation dos <span class="pro-tag">PRO</span></span>
+      </div>
+      <p class="fineprint">Les 5 programmes existent en version salle et home gym. Les spécialisations sont pensées pour la salle. Et un jour sans salle, la séance s'adapte à la maison ou sans matériel (Pro).</p>
+    </div>
+  </section>
+
+  <section id="nutrition" style="padding-top:40px">
+    <div class="wrap nutri">
+      <div class="reveal">
+        <p class="eyebrow">Nutrition</p>
+        <h2>Mange pour<br>tes <span class="accent">séances.</span></h2>
+        <p class="sub" style="margin-bottom:26px">Tes calories et tes macros du jour, calculées pour ton entraînement et expliquées comme tes charges. Pas un compteur de plus : un allié de ta progression.</p>
+        <ul class="ticks">
+          <li>Des cibles qui suivent ton programme : plus de glucides un jour de jambes, moins un jour de repos.</li>
+          <li>Un repas noté en quelques secondes : près de 600 aliments, favoris, récents et repas enregistrés.</li>
+          <li>Scan du code-barres, ou photo de ton assiette : des suggestions d'aliments à confirmer, calculées sur ton iPhone.</li>
+          <li>Ta semaine et ta tendance sur 8 semaines, pour voir si tu tiens le cap.</li>
+        </ul>
+        <p class="muted" style="font-size:14px;margin:22px 0 0">Pas de cible pour les moins de 18 ans. Kudra donne des repères, pas un avis médical ou diététique.</p>
+      </div>
+      <div class="ncard reveal" aria-label="Exemple de cibles du jour">
+        <div class="day">Aujourd'hui · Séance jambes</div>
+        <div class="kcal">2 650 <small>kcal</small></div>
+        <p class="eaten">1 480 kcal notées · reste 1 170</p>
+        <div class="macro"><div class="row"><span>Protéines</span><span>98 / 140 g</span></div><div class="bar p"><i style="width:70%"></i></div></div>
+        <div class="macro"><div class="row"><span>Glucides</span><span>170 / 330 g</span></div><div class="bar"><i style="width:52%"></i></div></div>
+        <div class="macro"><div class="row"><span>Lipides</span><span>48 / 80 g</span></div><div class="bar l"><i style="width:60%"></i></div></div>
+        <p class="because"><b>Parce que</b> ta séance de jambes demande plus d'énergie : glucides en hausse aujourd'hui.</p>
+        <p class="ex">Exemple d'illustration. Tes cibles dépendent de ton profil et de ton objectif.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow">Et aussi</p>
+        <h2>Tout ce qu'il faut, rien de trop.</h2>
+        <p class="sub">Kudra s'intègre à ton iPhone et t'accompagne au-delà de la séance.</p>
+      </div>
+      <div class="minis reveal">
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg></div>
+          <h3>Repos sur l'écran verrouillé</h3><p>Le minuteur reste visible sans déverrouiller ton iPhone.</p></div>
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></div>
+          <h3>Widgets d'accueil</h3><p>Kudra sur ton écran d'accueil, d'un coup d'œil, sans ouvrir l'app.</p></div>
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
+          <h3>Apple Santé</h3><p>Tes séances enregistrées dans Santé, si tu l'actives.</p></div>
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>Le coach <span class="pro-tag">PRO</span></h3><p>Un briefing avant la séance et un bilan de ta semaine, basés sur tes chiffres.</p></div>
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg></div>
+          <h3>Photos d'évolution <span class="pro-tag">PRO</span></h3><p>Mensurations et photos, qui restent sur ton iPhone.</p></div>
+        <div class="mini"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+          <h3>Semaine allégée et rattrapage</h3><p>Une semaine chargée ou une séance ratée ? Le plan s'ajuste.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--bg2);border-top:1px solid var(--sep);border-bottom:1px solid var(--sep)">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow">Confidentialité</p>
+        <h2>Tes séances t'appartiennent.</h2>
+        <p class="sub">Kudra n'a pas de serveur pour tes données. Rien à créer, rien à revendre.</p>
+      </div>
+      <div class="grid3 reveal">
+        <div class="tile">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+          <h3>Tout reste sur ton iPhone</h3>
+          <p>Séances, charges, records, photos et réglages sont enregistrés sur ton téléphone, et inclus dans ta sauvegarde iCloud si tu l'as activée.</p>
+        </div>
+        <div class="tile">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+          <h3>Pas de compte</h3>
+          <p>Ni e-mail ni mot de passe. Tu installes, tu choisis ton plan, tu t'entraînes.</p>
+        </div>
+        <div class="tile">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Ni pub, ni pisteur</h3>
+          <p>Aucune publicité, aucun outil de suivi, aucune revente de données. <a href="/confidentialite/">Lire la politique</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="eyebrow">Tarifs</p>
+        <h2>Gratuit pour progresser.<br>Pro pour aller plus loin.</h2>
+        <p class="sub">La charge conseillée et son explication sont gratuites, sans limite de durée. Kudra Pro ajoute ce qui personnalise encore plus ton entraînement.</p>
+      </div>
+      <div class="gift reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div>
+        <p><strong>7 jours de Kudra Pro offerts à l'installation.</strong> <span>Sans abonnement, sans carte bancaire. Ensuite, tu gardes la version gratuite, ou tu passes à Pro.</span></p>
+      </div>
+      <div class="plans reveal">
+        <div class="plan">
+          <h3>Gratuit</h3>
+          <div class="price">0 €</div>
+          <p class="per">Pour toujours</p>
+          <ul class="ticks">
+            <li>Séances et historique sans limite</li>
+            <li>Charge conseillée et son explication</li>
+            <li>Plus de 900 exercices</li>
+            <li>Échauffement, disques, repos sur l'écran verrouillé</li>
+            <li>Records et séries par muscle</li>
+            <li>Nutrition : cibles du jour, scan, photo</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://apps.apple.com/app/id0000000000">Télécharger gratuitement</a>
+        </div>
+        <div class="plan pro">
+          <span class="tag">Le plus souple</span>
+          <h3>Pro annuel</h3>
+          <div class="price">59,99 € <small>/ an</small></div>
+          <p class="per">soit 5,00 € par mois</p>
+          <ul class="ticks">
+            <li>Tout le gratuit</li>
+            <li>Séance adaptée au temps et au lieu</li>
+            <li>Carte des muscles et volume ajusté</li>
+            <li>Tous les programmes, salle et home gym</li>
+            <li>Coach, mensurations et photos</li>
+          </ul>
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id0000000000">Commencer avec 7 jours offerts</a>
+        </div>
+        <div class="plan">
+          <h3>Pro à vie</h3>
+          <div class="price">149,99 €</div>
+          <p class="per">Payé une fois, sans abonnement</p>
+          <ul class="ticks">
+            <li>Tout Kudra Pro</li>
+            <li>Aucun renouvellement</li>
+            <li>Un seul achat, lié à ton identifiant Apple</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://apps.apple.com/app/id0000000000">Télécharger Kudra</a>
+        </div>
+      </div>
+
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th scope="col">Fonction</th><th scope="col">Gratuit</th><th scope="col">Pro</th></tr></thead>
+          <tbody>
+            <tr class="grp"><td colspan="3">S'entraîner</td></tr>
+            <tr><td>Séances et historique sans limite</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Plus de 900 exercices, muscles et exécution</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Plan de départ personnalisé selon ton matériel</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Charge conseillée et son explication</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Échauffement et calcul des disques</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Repos sur l'écran verrouillé, widgets</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Supersets, séries dégressives, notes</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Semaine allégée et rattrapage</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Programme Full body débutant (salle ou home gym)</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Séance adaptée au temps et au lieu</td><td class="n"></td><td class="y"></td></tr>
+            <tr><td>Tous les programmes (salle, home gym, spécialisations)</td><td class="n"></td><td class="y"></td></tr>
+            <tr><td>Volume ajusté par muscle, semaine équilibrée</td><td class="n"></td><td class="y"></td></tr>
+            <tr><td>Variantes d'exercices chaque mois, joker de série</td><td class="n"></td><td class="y"></td></tr>
+            <tr class="grp"><td colspan="3">Suivre</td></tr>
+            <tr><td>Records et séries par muscle</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Poids du corps, Apple Santé</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>« Ton corps cette semaine » et séries détaillées</td><td class="n"></td><td class="y"></td></tr>
+            <tr><td>Mensurations et photos d'évolution</td><td class="n"></td><td class="y"></td></tr>
+            <tr><td>Coach : briefing et bilan</td><td class="n"></td><td class="y"></td></tr>
+            <tr class="grp"><td colspan="3">Nutrition</td></tr>
+            <tr><td>Calories et macros du jour, adaptées à ta séance</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Près de 600 aliments, code-barres, suggestions par photo</td><td class="y"></td><td class="y"></td></tr>
+            <tr><td>Semaine et tendance sur 8 semaines</td><td class="y"></td><td class="y"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fineprint">Prix en France, TVA comprise. Paiement par ton compte Apple. L'abonnement annuel se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la période ; tu le gères dans les réglages de ton iPhone. L'achat à vie est un paiement unique.</p>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap narrow">
+      <div class="center reveal">
+        <p class="eyebrow">Questions</p>
+        <h2>Tu te demandes peut-être…</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>La charge conseillée est-elle vraiment gratuite ?</summary>
+          <p>Oui. La charge de chaque série et la phrase qui l'explique sont gratuites, sans limite de durée, comme le suivi de tes séances et ton historique complet.</p>
+        </details>
+        <details>
+          <summary>Je débute. Kudra est-il fait pour moi ?</summary>
+          <p>Oui. Kudra construit ton plan selon ton niveau et ton matériel, et chaque exercice est expliqué. Les charges partent de ce que tu fais vraiment, puis progressent pas à pas.</p>
+        </details>
+        <details>
+          <summary>Et si je n'arrive pas à suivre la charge proposée ?</summary>
+          <p>Une mauvaise séance ne change rien. Après deux séances difficiles de suite, ou une longue pause, Kudra propose d'alléger. Et tu peux toujours modifier la charge avant ta série.</p>
+        </details>
+        <details>
+          <summary>Que se passe-t-il après les 7 jours offerts ?</summary>
+          <p>Rien n'est prélevé : la découverte ne demande ni abonnement ni carte. Tu reviens simplement à la version gratuite, avec toutes tes séances. Tu peux passer à Pro quand tu veux.</p>
+        </details>
+        <details>
+          <summary>Annuel ou à vie : lequel choisir ?</summary>
+          <p>L'annuel coûte 59,99 € par an et se résilie quand tu veux. L'achat à vie coûte 149,99 € une seule fois : il devient plus avantageux si tu utilises Kudra Pro plus de deux ans et demi.</p>
+        </details>
+        <details>
+          <summary>Kudra compte-t-il aussi les calories ?</summary>
+          <p>Oui, si tu actives la nutrition. Kudra calcule tes calories et tes macros du jour selon ton profil, ton objectif et ta séance, et tu notes tes repas par recherche, code-barres ou photo (la photo propose des aliments, tu confirmes). C'est gratuit.</p>
+        </details>
+        <details>
+          <summary>Je m'entraîne chez moi. Kudra marche aussi ?</summary>
+          <p>Oui. Indique ton matériel (barre, rack, banc, haltères, kettlebells…) : Kudra ne te propose que des exercices faisables chez toi et des charges qui correspondent à tes poids. Chaque programme existe en version home gym.</p>
+        </details>
+        <details>
+          <summary>Sur quels appareils ?</summary>
+          <p>Sur iPhone, avec iOS 26 ou plus récent. Kudra fonctionne en kilogrammes.</p>
+        </details>
+      </div>
+      <p class="center muted" style="margin-top:28px">D'autres questions ? <a href="/aide/">Voir l'aide</a> ou écrire à <a href="mailto:support@kudra.app">support@kudra.app</a></p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="box-cta reveal">
+        <img class="app" src="/assets/icon-192.png" width="88" height="88" alt="">
+        <h2>Ta prochaine séance<br>mérite un <span class="accent">plan.</span></h2>
+        <p class="sub" style="margin:0 auto 32px">Télécharge Kudra gratuitement. 7 jours de Pro offerts, sans carte.</p>
+        <div class="cta-row">
+          <a class="btn btn-store" href="https://apps.apple.com/app/id0000000000">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+            <span class="t"><small>Télécharger dans</small>l'App Store</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="mbar"><a class="btn btn-primary" href="https://apps.apple.com/app/id0000000000">Télécharger gratuitement</a></div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/"><img src="/assets/icon-192.png" alt="">Kudra</a>
+        <p style="margin:0;max-width:320px">L'app de musculation en salle qui te dit quoi soulever, et pourquoi.</p>
+      </div>
+      <div>
+        <h4>Kudra</h4>
+        <ul><li><a href="#calcul">Comment ça marche</a></li><li><a href="#fonctions">Fonctions</a></li><li><a href="#programmes">Programmes</a></li><li><a href="#nutrition">Nutrition</a></li><li><a href="#tarifs">Tarifs</a></li></ul>
+      </div>
+      <div>
+        <h4>Aide</h4>
+        <ul><li><a href="/aide/">Aide et contact</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">© 2026 Kudra. Kudra donne des repères d'entraînement et ne remplace pas un avis médical. iPhone, App Store et Apple Santé sont des marques d'Apple Inc.</div>
+  </div>
+</footer>
+</body>
+</html>
