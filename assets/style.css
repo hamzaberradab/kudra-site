@@ -318,3 +318,5 @@ footer .brand { margin-bottom: 12px; }
 /* Cartes Tarifs : le bouton passe à la ligne plutôt que d'élargir la carte sur petit écran */
 .plan .btn { white-space: normal; text-align: center; padding-top: 12px; padding-bottom: 12px; }
 @media (max-width: 400px) { .plan { padding: 24px; } .plan .tag { left: 24px; } }
+/* Tarifs en une colonne (iPad portrait) : cartes limitées et centrées */
+@media (max-width: 899px) { .plans { max-width: 520px; } }
