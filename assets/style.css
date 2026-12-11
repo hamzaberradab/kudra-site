@@ -313,3 +313,5 @@ footer .brand { margin-bottom: 12px; }
 @media (max-width: 560px) { .wdevices { height: 320px; } .wdevices img { border-width: 6px; } }
 @media (max-width: 899px) { .nutri.watch .wdevices { order: 2; } }
 .compare td.p { color: var(--text2); font-size: 13px; font-weight: 700; white-space: nowrap; }
+/* Nutrition Pro : captures à gauche sur grand écran, sous le texte sur mobile */
+@media (max-width: 899px) { .nutri.npro .ndevices { order: 2; } }
