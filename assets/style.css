@@ -154,7 +154,7 @@ h2 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.05; letter-spacing: -.0
 .tile p { margin: 0; color: var(--text2); font-size: 16px; }
 
 /* Tarifs */
-.plans { display: grid; gap: 18px; grid-template-columns: 1fr; max-width: 1080px; margin: 0 auto; align-items: stretch; }
+.plans { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); max-width: 1080px; margin: 0 auto; align-items: stretch; }
 @media (min-width: 900px) { .plans { grid-template-columns: repeat(3, 1fr); } }
 .plan { background: var(--surface); border: 1px solid var(--sep); border-radius: 28px; padding: 32px; display: flex; flex-direction: column; }
 .plan.pro { position: relative; border-color: rgba(198,244,50,.45); background: linear-gradient(170deg, rgba(198,244,50,.1), transparent 45%), var(--surface); }
@@ -315,3 +315,6 @@ footer .brand { margin-bottom: 12px; }
 .compare td.p { color: var(--text2); font-size: 13px; font-weight: 700; white-space: nowrap; }
 /* Nutrition Pro : captures à gauche sur grand écran, sous le texte sur mobile */
 @media (max-width: 899px) { .nutri.npro .ndevices { order: 2; } }
+/* Cartes Tarifs : le bouton passe à la ligne plutôt que d'élargir la carte sur petit écran */
+.plan .btn { white-space: normal; text-align: center; padding-top: 12px; padding-bottom: 12px; }
+@media (max-width: 400px) { .plan { padding: 24px; } .plan .tag { left: 24px; } }
