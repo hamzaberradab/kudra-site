@@ -312,3 +312,4 @@ footer .brand { margin-bottom: 12px; }
 .wdevices .w3 { right: 0; }
 @media (max-width: 560px) { .wdevices { height: 320px; } .wdevices img { border-width: 6px; } }
 @media (max-width: 899px) { .nutri.watch .wdevices { order: 2; } }
+.compare td.p { color: var(--text2); font-size: 13px; font-weight: 700; white-space: nowrap; }
