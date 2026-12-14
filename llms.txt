@@ -47,3 +47,9 @@
 - [Programmes de musculation](https://kudra.app/programmes/) ([English](https://kudra.app/en/programs/)) : full body débutant, full body express, haut/bas, push pull legs, haut/bas/full body ; versions salle et home gym, séries, répétitions, repos.
 - [Exercices expliqués](https://kudra.app/exercices/) : muscles travaillés, technique, erreurs à éviter, pour les exercices les plus courants.
 - [Comparisons in English](https://kudra.app/en/compare/): Kudra vs Hevy, Strong, Fitbod.
+
+## Autres guides
+
+- [Programme 3, 4 ou 5 jours](https://kudra.app/guides/programme-3-4-5-jours/) ([EN](https://kudra.app/en/guides/workout-splits-3-4-5-days/)) : quel découpage selon ses jours.
+- [Lexique de la musculation](https://kudra.app/guides/lexique-musculation/) ([EN](https://kudra.app/en/guides/strength-training-glossary/)) : définitions courtes (1RM, RIR, RPE, superset, décharge…).
+- [Débuter la musculation](https://kudra.app/guides/debuter-musculation/), [Musculation à la maison](https://kudra.app/guides/musculation-a-la-maison/), [Reprendre après une pause](https://kudra.app/guides/reprendre-la-musculation/), [Musculation après 40 ans](https://kudra.app/guides/musculation-apres-40-ans/).

@@ -394,3 +394,6 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .bodymap .dot.p { background: var(--accent); } .bodymap .dot.s { background: rgba(198,244,50,.38); }
 .ex-list { columns: 2; column-gap: 28px; padding-left: 18px; }
 @media (max-width: 560px) { .ex-list { columns: 1; } }
+.lex-index { font-size: 14px; line-height: 2; color: var(--text3); }
+.lexique dt { font-weight: 700; color: var(--text); margin-top: 22px; font-size: 18px; scroll-margin-top: 90px; }
+.lexique dd { margin: 4px 0 0; color: #d0d0d6; }
