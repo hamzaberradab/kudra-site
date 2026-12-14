@@ -90,15 +90,20 @@
   }
   // <div class="device" data-video="/assets/video/x.mp4"> : la vidéo remplace la capture quand elle est visible
   document.querySelectorAll(".device[data-video]").forEach(function (dv) {
-    if (calme) return;
-    var img = dv.querySelector("img"), v = document.createElement("video");
-    v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "metadata";
-    v.poster = dv.dataset.poster || img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
-    v.setAttribute("aria-hidden", "true");
-    new IntersectionObserver(function (es) {
-      es.forEach(function (e) {
-        if (e.isIntersecting) { if (!v.parentNode) { img.replaceWith(v); } v.play().catch(function () {}); } else { v.pause(); }
-      });
-    }, { threshold: .35 }).observe(dv);
+    if (calme || !("IntersectionObserver" in window)) return;
+    var img = dv.querySelector("img"), v = null;
+    // la vidéo n'est créée qu'à l'approche de l'écran : rien n'est chargé au premier affichage
+    new IntersectionObserver(function (es, o) {
+      if (!es[0].isIntersecting || v) return;
+      o.disconnect();
+      v = document.createElement("video");
+      v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "auto";
+      v.poster = dv.dataset.poster || img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
+      v.setAttribute("aria-hidden", "true");
+      (img.closest("picture") || img).replaceWith(v);
+      new IntersectionObserver(function (es2) {
+        es2.forEach(function (e) { if (e.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); } });
+      }, { threshold: .35 }).observe(dv);
+    }, { rootMargin: "300px 0px" }).observe(dv);
   });
 })();
