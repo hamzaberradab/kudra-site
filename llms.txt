@@ -30,3 +30,14 @@
 - [La double progression expliquée](https://kudra.app/guides/double-progression/): d'abord les répétitions, puis la charge ; que faire après un échec ou une pause.
 - [Programme full body débutant, salle ou maison](https://kudra.app/guides/programme-full-body-debutant/): 3 séances par semaine, version salle et version haltères à la maison.
 - [Combien de séries par muscle et par semaine ?](https://kudra.app/guides/series-par-muscle/): repères de la recherche, comment compter, ajuster selon le ressenti.
+- [Combien de temps de repos entre les séries ?](https://kudra.app/guides/temps-de-repos-musculation/): 2 à 3 min sur les gros mouvements, 1 à 2 min en isolation.
+- [Programme musculation maison avec haltères](https://kudra.app/guides/programme-musculation-maison-halteres/): full body 3 jours ou haut/bas 4 jours, progresser avec des paliers limités.
+- [RIR et RPE expliqués](https://kudra.app/guides/rir-rpe-repetitions-en-reserve/): répétitions en réserve, RPE = 10 − RIR, quel RIR viser.
+
+## Guides (English)
+
+- [All English guides](https://kudra.app/en/guides/): how much weight to lift, double progression, full body beginner program, sets per muscle, rest between sets, home dumbbell program, RIR and RPE.
+
+## Comparatifs
+
+- [Kudra ou Hevy](https://kudra.app/comparatifs/kudra-ou-hevy/), [Kudra ou Strong](https://kudra.app/comparatifs/kudra-ou-strong/), [Kudra ou Fitbod](https://kudra.app/comparatifs/kudra-ou-fitbod/): comparatifs écrits par le créateur de Kudra, informations relevées le 14/12/2026 sur les fiches App Store.

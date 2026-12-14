@@ -378,3 +378,7 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .guide-card p { margin: 0 0 10px; color: var(--text2); font-size: 15px; }
 .guide-card span { color: var(--accent); font-weight: 600; font-size: 15px; }
 @media (max-width: 560px) { .guide .facts-table { font-size: 14px; } .cta-box { padding: 22px 18px; } }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.compare-table td:first-child { color: var(--text2); font-weight: 600; width: 26%; }
+.compare-table td:nth-child(2) { color: var(--text); }
+@media (max-width: 560px) { .compare-table { min-width: 560px; } }
