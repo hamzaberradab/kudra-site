@@ -68,3 +68,37 @@
     document.querySelectorAll("details.compare").forEach(function (d) { d.removeAttribute("open"); });
   }
 })();
+
+/* Accueil : écrans qui défilent dans l'iPhone, appareils qui se redressent, vidéos à la demande */
+(function () {
+  var calme = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll(".screens[data-cycle]").forEach(function (box) {
+    var imgs = box.querySelectorAll("img"), i = 0;
+    if (calme || imgs.length < 2) return;
+    setInterval(function () {
+      if (document.hidden) return;
+      imgs[i].classList.remove("on"); i = (i + 1) % imgs.length; imgs[i].classList.add("on");
+    }, +box.dataset.cycle || 3800);
+  });
+  var cibles = document.querySelectorAll(".tilt, .reveal-row");
+  if (!("IntersectionObserver" in window) || calme) { cibles.forEach(function (el) { el.classList.add("in"); }); }
+  else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -12% 0px" });
+    cibles.forEach(function (el) { io.observe(el); });
+  }
+  // <div class="device" data-video="/assets/video/x.mp4"> : la vidéo remplace la capture quand elle est visible
+  document.querySelectorAll(".device[data-video]").forEach(function (dv) {
+    if (calme) return;
+    var img = dv.querySelector("img"), v = document.createElement("video");
+    v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "none";
+    v.poster = img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
+    v.setAttribute("aria-hidden", "true");
+    new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { if (!v.parentNode) { img.replaceWith(v); } v.play().catch(function () {}); } else { v.pause(); }
+      });
+    }, { threshold: .35 }).observe(dv);
+  });
+})();

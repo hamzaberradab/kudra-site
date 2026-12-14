@@ -13,8 +13,8 @@
   }
   box.querySelectorAll('.chips').forEach(function (c) {
     c.addEventListener('click', function (ev) {
-      var b = ev.target.closest('.chip'); if (!b) return;
-      c.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === b); });
+      var b = ev.target.closest('.fchip'); if (!b) return;
+      c.querySelectorAll('.fchip').forEach(function (x) { x.classList.toggle('on', x === b); });
       sel[c.dataset.f] = b.dataset.v; apply();
     });
   });
