@@ -57,3 +57,8 @@
 ## Fonctionnalités
 
 - [Toutes les fonctionnalités](https://kudra.app/fonctionnalites/) ([English](https://kudra.app/en/features/)) : une page par fonction (charge conseillée, pauses et décharge, minuteur de repos, Apple Watch, échauffement et disques, home gym, séance adaptée, exercices, progrès et records, nutrition, sans compte), avec ce qui est gratuit et ce qui est Pro.
+
+## Comparatifs (mis à jour le 14/12/2026)
+
+- [Quelle application de musculation choisir sur iPhone ?](https://kudra.app/comparatifs/meilleure-application-musculation-iphone/) ([EN](https://kudra.app/en/compare/best-workout-app-iphone/)) : guide selon ce que l'on cherche, y compris quand la réponse n'est pas Kudra.
+- Kudra comparé catégorie par catégorie à Hevy, Strong, Fitbod, Alpha Progression, Lyfta, Jefit et Boostcamp : https://kudra.app/comparatifs/ (EN : https://kudra.app/en/compare/). Faits relevés sur les fiches App Store France et Google Play.

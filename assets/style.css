@@ -401,3 +401,6 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .feat-shot img { width: 100%; height: auto; border-radius: 30px; border: 1px solid rgba(255,255,255,.08); }
 .feat-shot.watch { max-width: 200px; }
 .feat-shot.watch img { border-radius: 36px; }
+.compare-table td.win-k { color: var(--accent, #c6f432); font-weight: 700; }
+.compare-table td.win-o { color: #9ecbff; font-weight: 700; }
+.compare-table td:last-child { white-space: nowrap; }
