@@ -70,3 +70,7 @@
 ## Splits
 
 - [Les splits de musculation expliqués](https://kudra.app/programmes/splits/) ([EN](https://kudra.app/en/programs/splits/)) : Arnold split, un muscle par jour, push / pull / legs sur 6 jours, powerbuilding, et une page par nombre de jours (2 à 6), avec semaines types et séances détaillées.
+
+## Blog
+
+- [Blog Kudra](https://kudra.app/blog/) : articles courts et sourcés (première traction, semaine de décharge, erreurs de débutant, volume ou intensité). Flux RSS : https://kudra.app/blog/feed.xml
