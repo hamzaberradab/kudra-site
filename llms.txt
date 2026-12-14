@@ -23,3 +23,10 @@
 - [Privacy policy](https://kudra.app/privacy/)
 - [Instagram](https://www.instagram.com/kudra.app/)
 - Contact: support@kudra.app
+
+## Guides (français)
+
+- [Quelle charge prendre en musculation ?](https://kudra.app/guides/charge-musculation/): fourchette de répétitions, 1 à 3 répétitions en réserve, première séance de calibrage.
+- [La double progression expliquée](https://kudra.app/guides/double-progression/): d'abord les répétitions, puis la charge ; que faire après un échec ou une pause.
+- [Programme full body débutant, salle ou maison](https://kudra.app/guides/programme-full-body-debutant/): 3 séances par semaine, version salle et version haltères à la maison.
+- [Combien de séries par muscle et par semaine ?](https://kudra.app/guides/series-par-muscle/): repères de la recherche, comment compter, ajuster selon le ressenti.
