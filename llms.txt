@@ -74,3 +74,4 @@
 ## Blog
 
 - [Blog Kudra](https://kudra.app/blog/) : articles courts et sourcés (première traction, semaine de décharge, erreurs de débutant, volume ou intensité). Flux RSS : https://kudra.app/blog/feed.xml
+- [Kudra Blog (English)](https://kudra.app/en/blog/) : the same articles in English (first pull-up, deload week, beginner mistakes, volume vs. intensity). RSS: https://kudra.app/en/blog/feed.xml
