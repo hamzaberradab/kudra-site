@@ -62,3 +62,7 @@
 
 - [Quelle application de musculation choisir sur iPhone ?](https://kudra.app/comparatifs/meilleure-application-musculation-iphone/) ([EN](https://kudra.app/en/compare/best-workout-app-iphone/)) : guide selon ce que l'on cherche, y compris quand la réponse n'est pas Kudra.
 - Kudra comparé catégorie par catégorie à Hevy, Strong, Fitbod, Alpha Progression, Lyfta, Jefit et Boostcamp : https://kudra.app/comparatifs/ (EN : https://kudra.app/en/compare/). Faits relevés sur les fiches App Store France et Google Play.
+
+## Kudra selon le besoin
+
+- [Usages](https://kudra.app/usages/) ([EN](https://kudra.app/en/use-cases/)) : application de musculation iPhone, carnet d'entraînement, maison, Apple Watch, programme, suivi de progression, débutant, gratuite. Chaque page dit aussi quand une autre app conviendrait mieux.
