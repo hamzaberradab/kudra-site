@@ -45,7 +45,7 @@
 ## Programmes et exercices
 
 - [Programmes de musculation](https://kudra.app/programmes/) ([English](https://kudra.app/en/programs/)) : full body débutant, full body express, haut/bas, push pull legs, haut/bas/full body ; versions salle et home gym, séries, répétitions, repos.
-- [Exercices expliqués](https://kudra.app/exercices/) : muscles travaillés, technique, erreurs à éviter, pour plus de 100 exercices courants, avec variantes, alternatives et progression.
+- [Exercices expliqués](https://kudra.app/exercices/) : muscles travaillés, technique, erreurs à éviter, pour plus de 100 exercices courants, avec variantes, alternatives et progression ([English](https://kudra.app/en/exercises/) : 20 exercices les plus courants).
 - [Comparisons in English](https://kudra.app/en/compare/): Kudra vs Hevy, Strong, Fitbod.
 
 ## Autres guides
