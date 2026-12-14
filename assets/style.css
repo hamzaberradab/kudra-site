@@ -404,3 +404,8 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .compare-table td.win-k { color: var(--accent, #c6f432); font-weight: 700; }
 .compare-table td.win-o { color: #9ecbff; font-weight: 700; }
 .compare-table td:last-child { white-space: nowrap; }
+.ex-filters { margin: 20px 0 8px; }
+.ex-filters .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.chip { font: inherit; font-size: 14px; padding: 7px 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); background: transparent; color: #d0d0d6; cursor: pointer; }
+.chip.on { background: #c6f432; color: #0b0b0c; border-color: #c6f432; font-weight: 600; }
+.ex-list li[hidden], .ex-group[hidden] { display: none; }
