@@ -61,3 +61,10 @@
   });
   calc();
 })();
+
+/* Comparatif replié sur mobile pour raccourcir la page */
+(function () {
+  if (window.matchMedia && window.matchMedia("(max-width: 700px)").matches) {
+    document.querySelectorAll("details.compare").forEach(function (d) { d.removeAttribute("open"); });
+  }
+})();

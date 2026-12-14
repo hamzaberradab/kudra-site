@@ -1,6 +1,6 @@
 # Kudra
 
-> Kudra is a strength training app for iPhone and Apple Watch, at the gym or at home. After each set, it calculates the load or rep target for your next session from your own logged sets, and explains why in one sentence. Free, no account, no ads. French and English.
+> Kudra is a strength training app for iPhone and Apple Watch, at the gym or at home, for beginners and experienced lifters alike. After each set, it calculates the load or rep target for your next session from your own logged sets, and explains why in one sentence. Free, no account, no ads. French and English.
 
 ## What it does
 - Logs workouts with one tap per set; rest timer starts automatically (Lock Screen, widgets, Apple Watch).
@@ -18,5 +18,8 @@
 - [Home (English)](https://kudra.app/en/)
 - [App Store](https://apps.apple.com/app/id6845976033)
 - [Help (French)](https://kudra.app/aide/) / [Support (English)](https://kudra.app/support/)
+- [Press kit](https://kudra.app/en/press/): facts, descriptions, logo, screenshots
+- [What's new](https://kudra.app/en/whats-new/)
 - [Privacy policy](https://kudra.app/privacy/)
+- [Instagram](https://www.instagram.com/kudra.app/)
 - Contact: support@kudra.app

@@ -25,6 +25,30 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://kudra.app/presse/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/press/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/en/press/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/presse/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/press/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/nouveautes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/whats-new/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/en/whats-new/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/nouveautes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/whats-new/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://kudra.app/confidentialite/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/privacy/"/>
