@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://kudra.app/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/en/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/aide/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/aide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/support/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/support/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/aide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/support/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/privacy/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/privacy/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/mentions-legales/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/legal/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/mentions-legales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/legal/"/>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+</urlset>
