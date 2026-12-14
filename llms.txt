@@ -41,3 +41,9 @@
 ## Comparatifs
 
 - [Kudra ou Hevy](https://kudra.app/comparatifs/kudra-ou-hevy/), [Kudra ou Strong](https://kudra.app/comparatifs/kudra-ou-strong/), [Kudra ou Fitbod](https://kudra.app/comparatifs/kudra-ou-fitbod/): comparatifs écrits par le créateur de Kudra, informations relevées le 14/12/2026 sur les fiches App Store.
+
+## Programmes et exercices
+
+- [Programmes de musculation](https://kudra.app/programmes/) ([English](https://kudra.app/en/programs/)) : full body débutant, full body express, haut/bas, push pull legs, haut/bas/full body ; versions salle et home gym, séries, répétitions, repos.
+- [Exercices expliqués](https://kudra.app/exercices/) : muscles travaillés, technique, erreurs à éviter, pour les exercices les plus courants.
+- [Comparisons in English](https://kudra.app/en/compare/): Kudra vs Hevy, Strong, Fitbod.

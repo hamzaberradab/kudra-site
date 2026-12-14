@@ -382,3 +382,15 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .compare-table td:first-child { color: var(--text2); font-weight: 600; width: 26%; }
 .compare-table td:nth-child(2) { color: var(--text); }
 @media (max-width: 560px) { .compare-table { min-width: 560px; } }
+/* Programmes et exercices */
+.lead-sm { font-size: 19px; color: var(--text2); margin-top: 6px; }
+.small { font-size: 13px; }
+.prog-table td:first-child { min-width: 220px; }
+@media (max-width: 560px) { .prog-table { min-width: 520px; } }
+.bodymap { margin: 22px 0 6px; padding: 22px; border: 1px solid var(--sep); border-radius: 22px; background: var(--surface); }
+.bodymap svg { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; }
+.bodymap figcaption { text-align: center; font-size: 14px; color: var(--text2); margin-top: 12px; }
+.bodymap .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin: 0 6px 0 14px; vertical-align: 0; }
+.bodymap .dot.p { background: var(--accent); } .bodymap .dot.s { background: rgba(198,244,50,.38); }
+.ex-list { columns: 2; column-gap: 28px; padding-left: 18px; }
+@media (max-width: 560px) { .ex-list { columns: 1; } }
