@@ -397,3 +397,7 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .lex-index { font-size: 14px; line-height: 2; color: var(--text3); }
 .lexique dt { font-weight: 700; color: var(--text); margin-top: 22px; font-size: 18px; scroll-margin-top: 90px; }
 .lexique dd { margin: 4px 0 0; color: #d0d0d6; }
+.feat-shot { margin: 28px auto; max-width: 300px; }
+.feat-shot img { width: 100%; height: auto; border-radius: 30px; border: 1px solid rgba(255,255,255,.08); }
+.feat-shot.watch { max-width: 200px; }
+.feat-shot.watch img { border-radius: 36px; }

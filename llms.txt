@@ -53,3 +53,7 @@
 - [Programme 3, 4 ou 5 jours](https://kudra.app/guides/programme-3-4-5-jours/) ([EN](https://kudra.app/en/guides/workout-splits-3-4-5-days/)) : quel découpage selon ses jours.
 - [Lexique de la musculation](https://kudra.app/guides/lexique-musculation/) ([EN](https://kudra.app/en/guides/strength-training-glossary/)) : définitions courtes (1RM, RIR, RPE, superset, décharge…).
 - [Débuter la musculation](https://kudra.app/guides/debuter-musculation/), [Musculation à la maison](https://kudra.app/guides/musculation-a-la-maison/), [Reprendre après une pause](https://kudra.app/guides/reprendre-la-musculation/), [Musculation après 40 ans](https://kudra.app/guides/musculation-apres-40-ans/).
+
+## Fonctionnalités
+
+- [Toutes les fonctionnalités](https://kudra.app/fonctionnalites/) ([English](https://kudra.app/en/features/)) : une page par fonction (charge conseillée, pauses et décharge, minuteur de repos, Apple Watch, échauffement et disques, home gym, séance adaptée, exercices, progrès et records, nutrition, sans compte), avec ce qui est gratuit et ce qui est Pro.
