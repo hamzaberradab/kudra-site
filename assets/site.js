@@ -92,8 +92,8 @@
   document.querySelectorAll(".device[data-video]").forEach(function (dv) {
     if (calme) return;
     var img = dv.querySelector("img"), v = document.createElement("video");
-    v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "none";
-    v.poster = img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
+    v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "metadata";
+    v.poster = dv.dataset.poster || img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
     v.setAttribute("aria-hidden", "true");
     new IntersectionObserver(function (es) {
       es.forEach(function (e) {
