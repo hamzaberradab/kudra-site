@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kudra.app/sitemap.xml
+Disallow: /go/
