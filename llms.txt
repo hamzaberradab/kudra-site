@@ -84,3 +84,7 @@
 
 - [Pricing](https://kudra.app/en/pricing/) ([Tarifs](https://kudra.app/tarifs/)): free version, Kudra Pro yearly or lifetime, full Free / Pro comparison.
 - [Download](https://kudra.app/en/download/) ([Télécharger](https://kudra.app/telecharger/)): App Store link, requirements (iPhone with iOS 26, optional Apple Watch with watchOS 26).
+
+## Method / Méthode
+
+- [How Kudra calculates your next weight](https://kudra.app/en/method/) ([Français](https://kudra.app/methode/)): the exact rules of the app, one by one (double progression, drop after two missed sessions, restart after a break, deload after three sessions without progress, equipment limits).

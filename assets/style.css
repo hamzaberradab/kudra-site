@@ -811,3 +811,27 @@ footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep
 .i2 .table-scroll .facts-table tr:last-child td{border-bottom:0}
 @media(max-width:860px){.i2 .ex-list{columns:2}}
 @media(max-width:560px){.i2 .ex-list{columns:1}}
+
+/* ---- La méthode (m2) ---- */
+.m2 .fh-cta .btn-m{display:inline-flex;align-items:center;height:54px;padding:0 22px;border-radius:14px;border:1px solid var(--sep);background:var(--surface);color:var(--text);font-weight:700;text-decoration:none}
+.m2 .fh-cta .btn-m:hover{border-color:rgba(198,244,50,.45)}
+.m-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.m-steps>div{padding:20px;border:1px solid var(--sep);border-radius:20px;background:var(--surface)}
+.m-steps i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-style:normal;font-weight:800;font-size:14px;margin-bottom:12px}
+.m-steps b{display:block;font-size:17px;line-height:1.25;color:var(--text)}
+.m-steps p{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--text2)}
+.m-ex{margin:22px 0;border:1px solid var(--sep);border-radius:20px;background:var(--surface);overflow:hidden}
+.m-ex>div{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;padding:16px 20px;border-top:1px solid var(--sep)}
+.m-ex>div:first-child{border-top:0}
+.m-ex span{font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
+.m-ex span::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:2px}
+.m-ex span.n{color:var(--accent)}
+.m-ex q{grid-column:1/-1;quotes:none;font-size:15px;color:var(--text2);padding-left:12px;border-left:2px solid rgba(198,244,50,.5)}
+.m-ex>div:last-child{background:var(--accent-soft)}
+.m-rules{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0}
+.m-rules>div{padding:18px 20px;border:1px solid var(--sep);border-radius:18px;background:var(--surface)}
+.m-rules b{display:block;font-size:16px;line-height:1.3;color:var(--text)}
+.m-rules p{margin:7px 0 0;font-size:15px;line-height:1.5;color:var(--text2)}
+.m2 ol.sources{padding-left:20px}
+.m2 .guide-list{margin-top:18px}
+@media(max-width:700px){.m-steps,.m-rules,.m-ex>div{grid-template-columns:1fr}.m-ex>div{gap:10px}}
