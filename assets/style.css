@@ -566,3 +566,11 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .g-pro strong { color: var(--text); }
 @media (max-width: 899px) { .g-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .g-grid { grid-template-columns: 1fr; } }
+/* 15/12 : première image = courbe de progression ; la bulle « +5 lb » monte pour ne pas cacher la courbe */
+.hx .chip.c1 { top: 34%; bottom: auto; }
+/* Gros plan de la courbe qui sort du téléphone */
+.hx .zoom { position: absolute; z-index: 3; left: max(-40px, calc(50% - 400px)); bottom: 16%; width: 380px; border-radius: 22px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 70px -10px rgba(0,0,0,.9), 0 0 0 6px rgba(198,244,50,.08); animation: chipin .8s .8s var(--ease) both; }
+.hx .zoom img { display: block; width: 100%; height: auto; }
+@media (max-width: 959px) { .hx .zoom { left: 0; width: 220px; border-radius: 16px; } }
+@media (max-width: 560px) { .hx .zoom { width: min(310px, 82vw); left: -6px; bottom: 4%; } }
