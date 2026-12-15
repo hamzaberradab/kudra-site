@@ -26,7 +26,7 @@
   // Démo de la double progression (fourchette 8 à 12, 60 kg, 3 séries)
   var demo = document.getElementById("demo");
   if (!demo) return;
-  var BAS = 8, HAUT = 12, CHARGE = 60, PAS = 2.5;
+  var BAS = 8, HAUT = 12, CHARGE = fr ? 60 : 135, PAS = fr ? 2.5 : 5, U = fr ? " kg" : " lb";
   var reps = [12, 11, 10];
   var outs = demo.querySelectorAll("output[data-i]");
   var loadEl = document.getElementById("d-load"), deltaEl = document.getElementById("d-delta"), whyEl = document.getElementById("d-why");
@@ -36,21 +36,21 @@
     var min = Math.min.apply(null, reps), charge = CHARGE, cible, delta, why;
     if (reps.every(function (r) { return r >= HAUT; })) {
       charge = CHARGE + PAS; cible = BAS;
-      delta = "+" + kg(PAS) + " kg";
+      delta = "+" + kg(PAS) + U;
       why = fr ? "Tes 3 séries ont atteint " + HAUT + " reps : la charge monte de " + kg(PAS) + " kg. Tu repars à " + BAS + " reps."
-               : "All 3 sets reached " + HAUT + " reps: the load goes up " + kg(PAS) + " kg. You restart at " + BAS + " reps.";
+               : "All 3 sets reached " + HAUT + " reps: the weight goes up " + kg(PAS) + " lb. You restart at " + BAS + " reps.";
     } else if (min < BAS) {
       cible = BAS;
-      delta = fr ? "Même charge" : "Same load";
+      delta = fr ? "Même charge" : "Same weight";
       why = fr ? "Sous la fourchette cette fois. Une séance difficile ne change rien : même charge, vise " + BAS + " reps. Si ça se répète, Kudra proposera d'alléger."
-               : "Below the range this time. One tough workout changes nothing: same load, aim for " + BAS + " reps. If it happens again, Kudra will suggest going lighter.";
+               : "Below the range this time. One tough workout changes nothing: same weight, aim for " + BAS + " reps. If it keeps happening, Kudra will suggest going lighter.";
     } else {
       cible = min + 1;
-      delta = fr ? "Même charge" : "Same load";
+      delta = fr ? "Même charge" : "Same weight";
       why = fr ? "Pas encore " + HAUT + " partout : on garde " + kg(CHARGE) + " kg et tu vises " + cible + " reps sur ta série la plus faible (" + min + " la dernière fois)."
-               : "Not " + HAUT + " on every set yet: you stay at " + kg(CHARGE) + " kg and aim for " + cible + " reps on your weakest set (" + min + " last time).";
+               : "Not " + HAUT + " on every set yet: you stay at " + kg(CHARGE) + " lb and aim for " + cible + " reps on your weakest set (" + min + " last time).";
     }
-    var txt = kg(charge) + '<small> kg × ' + cible + '</small>';
+    var txt = kg(charge) + '<small>' + U + ' × ' + cible + '</small>';
     if (loadEl.innerHTML !== txt) { loadEl.innerHTML = txt; loadEl.classList.remove("bump"); void loadEl.offsetWidth; loadEl.classList.add("bump"); }
     deltaEl.textContent = delta; whyEl.textContent = why;
     outs.forEach(function (o) { o.textContent = reps[+o.dataset.i]; });
