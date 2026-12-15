@@ -727,3 +727,44 @@ footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep
   .ct-r span.k::before{color:var(--accent)}
   .two{grid-template-columns:1fr}.demo-cta .btn{width:100%}
 }
+
+/* ---- Articles (a2) : guides, blog, pages « meilleure app » ---- */
+.a2{padding-top:40px}
+.page .kick{margin:14px 0 10px;font-size:12.5px;font-weight:800;letter-spacing:.14em;color:var(--accent)}
+.a2 h1{font-size:clamp(34px,5vw,54px);line-height:1.06;letter-spacing:-.03em;margin:0}
+.a2 .updated{margin:18px 0 0;padding-bottom:22px;border-bottom:1px solid var(--sep);font-size:15px}
+.a2 .rt{color:var(--text3);white-space:nowrap}
+.a2 .narrow>p,.a2 .narrow>ul,.a2 .narrow>ol{font-size:18px;line-height:1.72}
+.a2 .narrow>h2{font-size:clamp(25px,2.8vw,31px);line-height:1.2;margin-top:60px}
+.a2 .narrow>h3{font-size:21px;margin-top:34px}
+.a2 .tldr{margin:28px 0 24px;padding:22px 26px;border-radius:22px}
+.a2 .tldr p:first-child strong{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.a2 .tldr li{margin:9px 0;color:var(--text)}
+.a2 .app-band{margin:0 0 30px}
+.a2 .narrow>table.facts-table,.a2 .table-scroll{margin:22px 0;border:1px solid var(--sep);border-radius:18px;background:var(--surface)}
+.a2 .narrow>table.facts-table{border-collapse:separate;border-spacing:0;overflow:hidden}
+.a2 .table-scroll .facts-table{margin:0}
+.a2 .facts-table th,.a2 .facts-table td{padding:13px 18px}
+.a2 .facts-table tr:first-child th{background:var(--surface2);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--text2)}
+.a2 .facts-table tr:last-child td,.a2 .facts-table tr:last-child th{border-bottom:0}
+.a2 .narrow>blockquote{margin:26px 0;padding:6px 0 6px 22px;border-left:3px solid var(--accent);color:var(--text);font-size:19px}
+.a2 .narrow>p>img,.a2 .narrow>figure img{border-radius:20px}
+.a2 .cta-box{background:radial-gradient(70% 120% at 50% 120%,rgba(198,244,50,.16),transparent 70%),var(--surface);border-color:rgba(198,244,50,.3);padding:36px 28px}
+.a2 .related{margin-top:56px;padding-top:0;border-top:0}
+.a2 .related ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.a2 .related li{margin:0}
+.a2 .related a{display:block;height:100%;padding:16px 18px;border-radius:16px;border:1px solid var(--sep);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:16px;line-height:1.35;transition:border-color .2s}
+.a2 .related a:hover{border-color:rgba(198,244,50,.45)}
+.a2 .related a::after{content:" →";color:var(--accent)}
+@media(max-width:700px){.a2{padding-top:28px}.a2 .narrow>p,.a2 .narrow>ul,.a2 .narrow>ol{font-size:17px}.a2 .related ul{grid-template-columns:1fr}.a2 .tldr{padding:18px 20px}}
+/* ---- Pages d'ensemble (i2) ---- */
+.i2{padding-top:40px}
+.wrap.iw{max-width:1000px}
+.i2 h1{font-size:clamp(36px,5vw,56px);line-height:1.05;letter-spacing:-.03em}
+.i2 .lead-sm,.i2 .updated{max-width:680px;font-size:19px;color:var(--text2)}
+.i2 .guide-list{grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.i2 .guide-card{display:flex;flex-direction:column;padding:26px}
+.i2 .guide-card span{margin-top:auto;padding-top:6px}
+.i2 .app-band{margin:28px 0 0}
+.i2 .cta-box{background:radial-gradient(70% 120% at 50% 120%,rgba(198,244,50,.16),transparent 70%),var(--surface);border-color:rgba(198,244,50,.3);padding:36px 28px}
+@media(max-width:700px){.i2{padding-top:28px}.i2 .guide-list{grid-template-columns:1fr}}
