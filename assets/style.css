@@ -613,3 +613,8 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .read-links { text-align: center; margin-top: 24px; color: var(--text3); }
 @media (max-width: 899px) { .read-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .read-grid { grid-template-columns: 1fr; } }
+/* Explication du 1RM sous le gros plan de la courbe (15/12) */
+.hx .zoom { background: #1c1c1e; }
+.zoom-cap { margin: 0; padding: 11px 16px 13px; font-size: 13px; line-height: 1.45; color: var(--text2); border-top: 1px solid var(--sep); }
+.zoom-cap b { color: var(--accent); }
+@media (max-width: 560px) { .zoom-cap { font-size: 12px; padding: 9px 12px 11px; } }
