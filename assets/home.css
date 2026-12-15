@@ -399,3 +399,12 @@ footer .legal{color:var(--text3);font-size:13.5px}
 @media(max-width:800px){footer .cols{grid-template-columns:1fr}}
 .ph-sets span{width:auto;min-width:46px;white-space:nowrap}
 html[lang="fr"] h1{font-size:clamp(38px,5.3vw,66px)}
+
+/* ---- Bas de page v2 ---- */
+footer.ft .ft-g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px}
+footer.ft .ft-b p{margin:0;max-width:300px}
+footer.ft ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:8px}
+footer.ft li a{display:inline;padding:0}
+footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep);font-size:13px;color:var(--text3)}
+@media(max-width:800px){footer.ft .ft-g{grid-template-columns:1fr 1fr;gap:28px 20px}footer.ft .ft-b{grid-column:1/-1}}
+.sheet[hidden]{display:none}
