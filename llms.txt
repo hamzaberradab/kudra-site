@@ -14,8 +14,8 @@
 - Kudra Pro: €59.99 per year (7 free days on install, no card needed) or €149.99 once for lifetime access. Adds adaptive workouts, all programs, muscle volume, full-history stats, measurements and photos.
 
 ## Links
-- [Home (French)](https://kudra.app/): presentation, features, pricing, FAQ
-- [Home (English)](https://kudra.app/en/)
+- [Home (French)](https://kudra.app/fr/): presentation, features, pricing, FAQ
+- [Home (English)](https://kudra.app/)
 - [App Store](https://apps.apple.com/app/id6845976033)
 - [Help (French)](https://kudra.app/aide/) / [Support (English)](https://kudra.app/support/)
 - [Press kit](https://kudra.app/en/press/): facts, descriptions, logo, screenshots
