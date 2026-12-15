@@ -1,0 +1,41 @@
+/* Kudra — outils gratuits (calculateurs). Chargé seulement sur les pages d'outils. */
+.tool{margin:28px 0 8px;display:grid;grid-template-columns:1fr 1.15fr;gap:16px;align-items:start}
+.t-in,.t-out{background:var(--surface);border:1px solid var(--sep);border-radius:24px;padding:24px}
+.t-out{border-color:rgba(198,244,50,.35);background:linear-gradient(180deg,rgba(198,244,50,.07),rgba(198,244,50,0) 60%),var(--surface);min-height:220px}
+.t-f{display:block;margin-bottom:18px}
+.t-f>span,.t-lab{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text2);margin-bottom:8px}
+.t-row{display:flex;align-items:center;gap:10px}
+.tool input[type=number],.tool select{width:100%;min-height:50px;padding:0 14px;border-radius:14px;border:1px solid var(--sep);background:#0c0c0e;color:var(--text);font:inherit;font-size:20px;font-weight:700;-webkit-appearance:none;appearance:none}
+.tool input[type=number]:focus,.tool select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.tool select{font-size:17px;font-weight:600}
+.t-row .t-unit{color:var(--text2);font-weight:700;min-width:22px}
+.t-seg{display:inline-flex;padding:3px;border-radius:12px;background:#0c0c0e;border:1px solid var(--sep);margin-bottom:18px}
+.t-seg button{border:0;background:none;color:var(--text2);font:inherit;font-weight:700;font-size:14px;padding:7px 18px;border-radius:9px;cursor:pointer}
+.t-seg button.on{background:var(--accent);color:var(--on-accent)}
+.t-plates{display:flex;flex-wrap:wrap;gap:8px}
+.t-chk{position:relative;cursor:pointer}
+.t-chk input{position:absolute;opacity:0;inset:0}
+.t-chk span{display:block;padding:8px 13px;border-radius:11px;border:1px solid var(--sep);color:var(--text3);font-weight:700;font-size:15px;text-decoration:line-through}
+.t-chk input:checked+span{color:var(--text);border-color:rgba(198,244,50,.5);background:rgba(198,244,50,.1);text-decoration:none}
+.t-chk input:focus-visible+span{outline:2px solid var(--accent)}
+.t-k{font-size:12.5px;font-weight:800;letter-spacing:.12em;color:var(--accent);margin:0 0 6px}
+.page .t-big{margin:0;display:flex;align-items:baseline;gap:8px;color:var(--text);flex-wrap:wrap}
+.t-big b{font-size:clamp(54px,9vw,76px);line-height:1;font-weight:850;letter-spacing:-.03em;color:var(--accent)}
+.t-big i{font-style:normal;font-weight:700;font-size:20px;color:var(--accent)}
+.t-mid b{font-size:clamp(30px,5.4vw,42px);letter-spacing:-.02em}
+.page .t-msg{margin:14px 0 0;color:var(--text2);font-size:15px}
+.page .t-sum{margin:16px 0 0;color:var(--text2);font-size:15px}.t-sum b{color:var(--text)}
+.t-tab{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px}
+.t-tab th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);text-align:left;padding:8px 6px;font-weight:700}
+.t-tab td{padding:10px 6px;border-top:1px solid var(--sep);color:var(--text2)}
+.t-tab td b{color:var(--text)}
+.t-tab .t-dim{font-size:14px;color:var(--text3)}
+.t-tab .t-work td{color:var(--accent)}.t-tab .t-work td b{color:var(--accent)}
+.t-bar{display:flex;align-items:center;justify-content:center;gap:3px;margin:20px 0 4px;min-height:100px}
+.t-bar span{height:8px;flex:1;max-width:150px;min-width:50px;background:linear-gradient(#8a8a92,#55555c);border-radius:2px}
+.t-bar i{display:block;border-radius:4px;background:linear-gradient(90deg,#a9d520,var(--accent) 45%,#9fc81c)}
+.t-bar::before,.t-bar::after{content:"";width:22px;height:8px;background:linear-gradient(#8a8a92,#55555c);border-radius:2px}
+.t-note{font-size:14px;color:var(--text3);margin-top:12px}
+.t-app{margin:20px 0 0;padding:18px 22px;border-radius:20px;border:1px solid var(--sep);background:var(--surface);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.t-app p{margin:0;flex:1;min-width:230px;color:var(--text2);font-size:15.5px}.t-app p b{color:var(--text);display:block}
+@media(max-width:760px){.tool{grid-template-columns:1fr}.t-in,.t-out{padding:20px}.t-out{min-height:0}.t-app .btn{width:100%}}
