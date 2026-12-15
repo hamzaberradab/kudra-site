@@ -622,3 +622,8 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .shot-card { width: min(420px, 86vw); border-radius: 26px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #000;
   box-shadow: 0 40px 90px -20px rgba(0,0,0,.9), 0 0 0 8px rgba(198,244,50,.06); }
 .shot-card img { display: block; width: 100%; height: auto; }
+/* Gros plan « Next time » sur la fin de séance (15/12) */
+.st-zoom { position: absolute; z-index: 3; right: max(-40px, calc(50% - 330px)); bottom: 10%; width: min(400px, 84vw); border-radius: 18px; overflow: hidden;
+  border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 70px -10px rgba(0,0,0,.9), 0 0 0 6px rgba(198,244,50,.08); }
+.st-zoom img { display: block; width: 100%; height: auto; }
+@media (max-width: 560px) { .st-zoom { right: -6px; bottom: 6%; } }
