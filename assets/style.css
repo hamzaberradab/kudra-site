@@ -629,3 +629,5 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 @media (max-width: 560px) { .st-zoom { right: -6px; bottom: 6%; } }
 .g-shot { display: flex; justify-content: center; margin-top: 40px; }
 .g-shot .shot-card { width: min(380px, 84vw); }
+.st-zoom.bas { width: min(290px, 70vw); right: max(-90px, calc(50% - 380px)); bottom: -10%; }
+@media (max-width: 560px) { .st-zoom.bas { width: 56vw; right: -4px; bottom: -12%; border-radius: 14px; } }
