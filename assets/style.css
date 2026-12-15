@@ -627,3 +627,5 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
   border: 1px solid rgba(255,255,255,.14); box-shadow: 0 30px 70px -10px rgba(0,0,0,.9), 0 0 0 6px rgba(198,244,50,.08); }
 .st-zoom img { display: block; width: 100%; height: auto; }
 @media (max-width: 560px) { .st-zoom { right: -6px; bottom: 6%; } }
+.g-shot { display: flex; justify-content: center; margin-top: 40px; }
+.g-shot .shot-card { width: min(380px, 84vw); }
