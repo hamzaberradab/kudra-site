@@ -519,3 +519,9 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .story .wdevices { height: 500px; }
 @media (max-width: 899px) { .story .wdevices { height: 380px; } }
 @media (max-width: 560px) { .story .wdevices { height: 340px; } }
+
+/* 15/12 : téléphone et bulles immobiles (le flottement faisait bizarre sur iPhone) */
+.float { animation: none; transform: rotate(-1.5deg); }
+.hx .chip { animation: chipin .8s var(--ease) both; }
+.hx .chip.c2 { animation-delay: .7s; }
+.hx .chip.c1 { animation-delay: 1.1s; }
