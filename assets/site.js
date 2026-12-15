@@ -100,7 +100,9 @@
       v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute("playsinline", ""); v.preload = "auto";
       v.poster = dv.dataset.poster || img.currentSrc || img.src; v.src = dv.dataset.video; v.className = "dv-video";
       v.setAttribute("aria-hidden", "true");
-      (img.closest("picture") || img).replaceWith(v);
+      // la capture reste affichée tant que la vidéo n'a pas commencé : jamais d'écran noir
+      dv.appendChild(v);
+      v.addEventListener("playing", function () { v.classList.add("on"); }, { once: true });
       new IntersectionObserver(function (es2) {
         es2.forEach(function (e) { if (e.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); } });
       }, { threshold: .35 }).observe(dv);

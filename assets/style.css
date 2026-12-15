@@ -494,7 +494,8 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
   .tilt, .facts.reveal-row .fact { opacity: 1 !important; transform: none !important; transition: none !important; }
   .screens img { transition: none; }
 }
-.device video.dv-video { display: block; width: 100%; height: auto; border-radius: 38px; }
+.device video.dv-video { position: absolute; top: 9px; left: 9px; width: calc(100% - 18px); height: calc(100% - 18px); object-fit: cover; border-radius: 38px; opacity: 0; transition: opacity .4s; }
+.device video.dv-video.on { opacity: 1; }
 @media (max-width: 600px) { .more .minis { grid-template-columns: 1fr 1fr; gap: 10px; } .more .mini { padding: 16px; } .more .mini h3 { font-size: 15px; } .more .mini p { font-size: 13.5px; } .privacy { padding: 22px; } }
 
 /* Apple Watch réaliste : boîtier, couronne et bracelet autour des écrans (15/12) */
@@ -574,3 +575,41 @@ details.compare[open] > summary { border-bottom: 1px solid var(--sep); }
 .hx .zoom img { display: block; width: 100%; height: auto; }
 @media (max-width: 959px) { .hx .zoom { left: 0; width: 220px; border-radius: 16px; } }
 @media (max-width: 560px) { .hx .zoom { width: min(310px, 82vw); left: -6px; bottom: 4%; } }
+
+/* 15/12 : sur iPhone, le téléphone doit apparaître dès le premier écran */
+@media (max-width: 560px) {
+  .hx { padding: 18px 0 40px; }
+  .hx .wrap { gap: 18px; }
+  .hx .pill { font-size: 12px; padding: 6px 12px; margin-bottom: 0; }
+  .hx h1 { font-size: 46px; margin: 14px 0 12px; }
+  .hx .lead { font-size: 17px; margin-bottom: 18px; }
+  .hx .cta-row { flex-wrap: nowrap; gap: 10px; }
+  .hx .badge-store img { height: 48px; width: auto; }
+  .hx .cta-row .btn { padding: 0 16px; min-height: 48px; font-size: 15px; white-space: nowrap; }
+  .hx .trust { margin-top: 14px; gap: 6px 14px; font-size: 13px; }
+  .hx-stage { padding-top: 0; }
+  .hx .device.big { width: min(250px, 66vw); }
+}
+/* Bandeau de chiffres : chiffres en couleur, plus visibles */
+.fact b { color: var(--accent); }
+.fact { padding: 30px 12px; }
+
+/* Bandeau « télécharger » en haut des pages secondaires (15/12) */
+.app-band { display: flex; align-items: center; gap: 14px; margin: 6px 0 30px; padding: 14px 16px; border-radius: 18px; background: var(--surface); border: 1px solid var(--sep); }
+.app-band img { flex: none; border-radius: 11px; }
+.app-band div { flex: 1; min-width: 0; }
+.app-band b { display: block; font-size: 15px; color: var(--text); }
+.app-band span { display: block; font-size: 13.5px; color: var(--text2); line-height: 1.4; margin-top: 2px; }
+.app-band .btn { flex: none; color: var(--on-accent); }
+@media (max-width: 560px) { .app-band { flex-wrap: wrap; } .app-band div { flex-basis: calc(100% - 60px); } .app-band .btn { width: 100%; justify-content: center; } }
+.nav-full { gap: 22px; }
+
+/* Fin d'accueil : guides et blog (15/12) */
+.read-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 36px; }
+.read-card { display: block; padding: 20px 22px; border-radius: 18px; background: var(--surface); border: 1px solid var(--sep); text-decoration: none; transition: border-color .2s, transform .2s; }
+.read-card:hover { border-color: rgba(198,244,50,.45); transform: translateY(-2px); }
+.read-card span { display: block; color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.read-card b { display: block; color: var(--text); font-size: 17px; line-height: 1.35; margin-top: 8px; }
+.read-links { text-align: center; margin-top: 24px; color: var(--text3); }
+@media (max-width: 899px) { .read-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .read-grid { grid-template-columns: 1fr; } }
