@@ -408,3 +408,19 @@ footer.ft li a{display:inline;padding:0}
 footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep);font-size:13px;color:var(--text3)}
 @media(max-width:800px){footer.ft .ft-g{grid-template-columns:1fr 1fr;gap:28px 20px}footer.ft .ft-b{grid-column:1/-1}}
 .sheet[hidden]{display:none}
+
+/* ---- Pages Tarifs et Télécharger ---- */
+.pg{padding-top:72px;padding-bottom:88px}
+.h1p{font-size:clamp(38px,5.2vw,62px);line-height:1.02}
+html[lang="fr"] .h1p{font-size:clamp(34px,4.8vw,58px)}
+.pg .plans{margin-top:40px}
+.dl{display:flex;justify-content:space-between;align-items:center;gap:48px;flex-wrap:wrap}
+.dl .cta-row{margin-top:30px}
+.cmp.trois{grid-template-columns:repeat(3,1fr)}
+.cmp.trois>div{background:var(--surface);border:1px solid var(--sep);border-radius:20px;padding:22px}
+.cmp.trois em{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:15px;margin-bottom:14px}
+.cmp.trois b{display:block;font-size:18px;margin-bottom:4px}.cmp.trois span{color:var(--text2);font-size:15px}
+.inclus{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.inclus li{padding:13px 0 13px 30px;border-top:1px solid var(--sep);position:relative}
+.inclus li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+@media(max-width:800px){.pg{padding-top:40px;padding-bottom:56px}.cmp.trois,.inclus{grid-template-columns:1fr}.dl .qr{display:none}}

@@ -79,3 +79,8 @@
 ## Free tools / Outils gratuits
 
 - [Free strength training calculators](https://kudra.app/en/tools/) ([Français](https://kudra.app/outils/)): [one-rep max calculator](https://kudra.app/en/tools/one-rep-max-calculator/) (Epley formula), [barbell plate calculator](https://kudra.app/en/tools/plate-calculator/), [warm-up sets calculator](https://kudra.app/en/tools/warm-up-calculator/). Free, lb or kg, computed in the browser.
+
+## Pricing and download / Tarifs et téléchargement
+
+- [Pricing](https://kudra.app/en/pricing/) ([Tarifs](https://kudra.app/tarifs/)): free version, Kudra Pro yearly or lifetime, full Free / Pro comparison.
+- [Download](https://kudra.app/en/download/) ([Télécharger](https://kudra.app/telecharger/)): App Store link, requirements (iPhone with iOS 26, optional Apple Watch with watchOS 26).
