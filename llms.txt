@@ -88,3 +88,8 @@
 ## Method / Méthode
 
 - [How Kudra calculates your next weight](https://kudra.app/en/method/) ([Français](https://kudra.app/methode/)): the exact rules of the app, one by one (double progression, drop after two missed sessions, restart after a break, deload after three sessions without progress, equipment limits).
+
+## About / À propos
+
+- [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who makes the app (Hamza, independent developer in Nice, France) and the principles it follows.
+- [For creators](https://kudra.app/en/creators/) ([Français](https://kudra.app/createurs/)): Kudra Pro offered for testing, no obligation, no paid reviews, disclosure required.
