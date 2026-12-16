@@ -93,3 +93,5 @@
 
 - [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who makes the app (Hamza, independent developer in Nice, France) and the principles it follows.
 - [For creators](https://kudra.app/en/creators/) ([Français](https://kudra.app/createurs/)): Kudra Pro offered for testing, no obligation, no paid reviews, disclosure required.
+
+- [Find your starting weight in 1 minute](https://kudra.app/start/) ([Français](https://kudra.app/fr/start/)): a 5-question quiz that gives a starting weight for a lift (from a recent set, Epley estimate, rounded down) and the double progression rule. Free, no email, computed in the browser.
