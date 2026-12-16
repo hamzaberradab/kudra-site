@@ -3,3 +3,5 @@ Allow: /
 
 Sitemap: https://kudra.app/sitemap.xml
 Disallow: /go/
+Disallow: /ig/
+Disallow: /tt/
