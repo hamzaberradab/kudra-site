@@ -40,3 +40,11 @@
 .q-end .q-back{margin:0}
 .q-priv{font-size:13.5px;color:var(--text3);text-align:center;margin:10px 0 30px}
 @media(max-width:560px){.quiz{padding:20px 16px;border-radius:22px;margin-top:16px}.q-opt{font-size:17px}}
+.q-seg{display:inline-flex;padding:3px;border-radius:12px;background:#0c0c0e;border:1px solid var(--sep);margin:0 0 16px}
+.q-seg button{border:0;background:none;color:var(--text2);font:inherit;font-weight:700;font-size:14px;padding:6px 16px;border-radius:9px;cursor:pointer}
+.q-seg button.on{background:var(--accent);color:var(--on-accent)}
+.q-step{display:flex;align-items:stretch;gap:6px}
+.q-step input{text-align:center;min-width:0}
+.q-step button{flex:0 0 44px;border-radius:14px;border:1px solid var(--sep);background:#0c0c0e;color:var(--text);font:inherit;font-size:24px;font-weight:700;cursor:pointer}
+.q-step button:active{background:rgba(198,244,50,.12)}
+@media(max-width:400px){.q-in{grid-template-columns:1fr}}
