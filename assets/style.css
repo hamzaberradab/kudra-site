@@ -849,3 +849,6 @@ footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep
 .top .brand{font-size:23px;font-weight:800;gap:12px;letter-spacing:-.01em}
 .top .brand img{width:42px;height:42px;border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
 @media(max-width:860px){.top .wrap{min-height:64px}.top .brand{font-size:20px;gap:10px}.top .brand img{width:34px;height:34px;border-radius:9px}}
+
+/* ---- Capture montrée par le bas (16/12/2026) : pages du minuteur de repos, où le minuteur est en bas de l'écran ---- */
+.fh-v.bas{display:flex;align-items:flex-end;border-radius:0 0 44px 44px;border:1px solid #2c2c30;border-top:0;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
