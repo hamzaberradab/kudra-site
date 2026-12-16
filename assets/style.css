@@ -843,3 +843,9 @@ footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep
 .ap-who div span{display:block;color:var(--text2);font-size:14.5px;margin-top:2px}
 .m2 .fh-cta .btn{height:54px;padding:0 26px;display:inline-flex;align-items:center;font-size:17px}
 .ap-mail{color:var(--text2);font-size:15.5px}
+
+/* ---- Logo du menu plus grand (16/12/2026) ---- */
+.top .wrap{min-height:72px}
+.top .brand{font-size:23px;font-weight:800;gap:12px;letter-spacing:-.01em}
+.top .brand img{width:42px;height:42px;border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
+@media(max-width:860px){.top .wrap{min-height:64px}.top .brand{font-size:20px;gap:10px}.top .brand img{width:34px;height:34px;border-radius:9px}}
