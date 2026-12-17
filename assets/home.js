@@ -93,11 +93,12 @@
     calc();
   }
 
-  // Formule Pro : annuel ou à vie (les prix sont dans la page, pas ici)
+  // Formule Pro : annuel, 6 mois, mensuel ou à vie (les prix sont dans la page, pas ici)
   var seg = $("#seg");
+  if (seg) $$("button", seg).forEach(function (x) { x.setAttribute("aria-pressed", x.classList.contains("on") ? "true" : "false"); });
   if (seg) seg.addEventListener("click", function (e) {
     var b = e.target.closest("button"); if (!b) return;
-    $$("button", seg).forEach(function (x) { x.classList.toggle("on", x === b); });
+    $$("button", seg).forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
     $("#pPrice").textContent = b.dataset.price; $("#pPer").textContent = b.dataset.per; $("#pNote").textContent = b.dataset.note;
   });
 })();

@@ -1,7 +1,7 @@
 // Kudra — questionnaire « Your plan in 1 minute » (/start/, /fr/start/). Tout est calculé dans la page : rien n'est envoyé ni enregistré.
 // Le plan suit les règles du générateur de l'app (GenerateurPlan.swift), sans IA :
 //  - répartition selon les jours (2-3 : corps entier ; 4 : haut/bas ; 5 : poussée, tirage, jambes + haut/bas) ;
-//  - nombre d'exercices selon la durée (30 min : 4, 45 : 5, 60 : 6, 75 : 7) ;
+//  - la séance tient dans la durée choisie (GenerateurPlan.ajuster, app 2.0) ;
 //  - séries, reps et repos selon l'objectif et le niveau (prescription) ;
 //  - exercices calculés par plan_quiz.py à partir de la base de l'app (start-plan.js).
 // Charges de départ (facultatif) : PointsDeDepart.chargeDepart (1RM Epley, milieu de la fourchette, arrondi vers le bas).
@@ -38,7 +38,6 @@
   var COURT = { full_a: T("Full<br>A", "Corps<br>A"), full_b: T("Full<br>B", "Corps<br>B"), full_c: T("Full<br>C", "Corps<br>C"),
                 haut_a: T("Upper<br>A", "Haut<br>A"), bas_a: T("Lower<br>A", "Bas<br>A"), haut_b: T("Upper<br>B", "Haut<br>B"), bas_b: T("Lower<br>B", "Bas<br>B"),
                 push: T("Push", "Pous&shy;sée"), pull: T("Pull", "Tirage"), legs: T("Legs", "Jambes") };
-  var NB_EXOS = { 30: 4, 45: 5, 60: 6, 75: 7 };
   // Jours proposés (modifiables dans l'app). 0 = lundi.
   var JOURS = { 2: [0, 3], 3: [0, 2, 4], 4: [0, 1, 3, 4], 5: [0, 1, 2, 3, 4] };
   var JNOM = fr ? ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"] : ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -62,19 +61,46 @@
   var unite = function (id) { return s.u + (matEx(id) === "haltere" ? T(" per dumbbell", " par haltère") : ""); };
   var repos = function (sec) { var m = Math.floor(sec / 60), r = sec % 60; return m + ":" + (r < 10 ? "0" : "") + r; };
 
+  // MonPlan.dureeSec : 5 min d'échauffement + par exercice (séries × 45 s + repos entre séries + 60 s).
+  var dureeSec = function (ls) { return ls.reduce(function (t, l) { var k = Math.max(l.series, 1); return t + k * 45 + (k - 1) * l.repos + 60; }, 300); };
+  // GenerateurPlan.ajuster (2.0) : la durée choisie tient, arrondi d'affichage compris (« ~45 min » jusqu'à 47 min 29).
+  var ajuster = function (ls, dureeMin) {
+    var budget = Number(dureeMin) * 60 + 149, k = Math.min(3, ls.length);
+    while (k < ls.length && dureeSec(ls.slice(0, k + 1)) <= budget) k++;
+    var l = ls.slice(0, k).map(function (x) { var c = {}; for (var a in x) c[a] = x[a]; return c; });
+    [[false, 2], [true, 3]].forEach(function (pp) {
+      var change = true;
+      while (dureeSec(l) > budget && change) {
+        change = false;
+        for (var i = l.length - 1; i >= 0; i--) {
+          if (!!PRINCIPAL[l[i].m] === pp[0] && l[i].series > pp[1]) { l[i].series--; change = true; if (dureeSec(l) <= budget) break; }
+        }
+      }
+    });
+    if (dureeSec(l) > budget && ls.length >= 2 && dureeSec(ls.slice(0, 2)) <= budget) return ls.slice(0, 2);
+    return l;
+  };
   var plan = function () {
-    var brut = D.plans[s.niv + "|" + s.lieu + "|" + s.jours], n = NB_EXOS[s.duree];
+    var brut = D.plans[s.niv + "|" + s.lieu + "|" + s.jours];
     return brut.map(function (se) {
-      // Comme GenerateurPlan.generer : on parcourt les mouvements tant qu'il manque des exercices ; un mouvement
-      // impossible avec le matériel est noté comme retiré (élément manquant), sans prendre de place.
+      // Comme GenerateurPlan.generer (2.0) : tous les mouvements du modèle ; un mouvement impossible avec le matériel
+      // est noté comme retiré (élément manquant) ; puis la séance est ajustée à la durée.
       var lignes = [], retires = [];
       se[1].forEach(function (l) {
-        if (lignes.length >= n) return;
         if (!l[1]) { retires.push(l[2]); return; }
         var p = presc(l[0], s.but, s.niv); p.m = l[0]; p.id = l[1]; lignes.push(p);
       });
-      return { cle: se[0], lignes: lignes, retires: retires };
+      return { cle: se[0], lignes: ajuster(lignes, s.duree), retires: retires };
     });
+  };
+  // GenerateurPlan.nombreExercices (2.0) : estimation sur « corps entier A », selon l'objectif et le niveau choisis.
+  var nbExos = function (dureeMin) {
+    var ls = ["squat", "pousseeH", "tirageV", "charniere", "lateral", "biceps", "abdos"].map(function (m) { var p = presc(m, s.but || "muscle", s.niv || "intermediaire"); p.m = m; return p; });
+    return ajuster(ls, dureeMin);
+  };
+  var tuile = function (m) {
+    var l = nbExos(m), e = Math.round(dureeSec(l) / 60);
+    return l.length + " " + T("exercises", "exercices") + (e <= m - 5 ? " · ~" + e + " min" : "");
   };
   // Mouvements de base de la 1re séance dont on peut demander une charge (3 au plus).
   var bases = function () { return plan()[0].lignes.filter(function (l) { return PRINCIPAL[l.m] && charge(l.id); }).slice(0, 3); };
@@ -83,14 +109,14 @@
   var ETAPES = [
     { k: "but", q: T("What's your main goal?", "Quel est ton objectif principal ?"),
       o: function () { return ["muscle", "force", "forme"].map(function (k) { return btn(k, BUT[k][0], BUT[k][1]); }).join(""); } },
-    { k: "niv", q: T("How long have you been lifting?", "Tu soulèves depuis combien de temps ?"), sub: T("Regularly, not counting long breaks.", "Régulièrement, sans compter les longues pauses."),
+    { k: "niv", q: T("How long have you been lifting?", "Tu fais de la muscu depuis combien de temps ?"), sub: T("Regularly, not counting long breaks.", "Régulièrement, sans compter les longues pauses."),
       o: function () { return ["debutant", "intermediaire", "avance"].map(function (k) { return btn(k, NIV[k][0], NIV[k][1]); }).join(""); } },
     { k: "lieu", q: T("Where do you train?", "Où tu t'entraînes ?"),
       o: function () { return ["gym", "db", "bar"].map(function (k) { return btn(k, LIEU[k][0], LIEU[k][1]); }).join(""); } },
     { k: "jours", q: T("How many days a week?", "Combien de jours par semaine ?"), g: 1,
       o: function () { return [2, 3, 4, 5].map(function (j) { return btn(j, j + " " + T("days", "jours"), SPLIT_SUB[j], " q-tile"); }).join(""); } },
     { k: "duree", q: T("How long per workout?", "Combien de temps par séance ?"), sub: T("Warm-up included.", "Échauffement compris."), g: 1,
-      o: function () { return [30, 45, 60, 75].map(function (m) { return btn(m, m + " min", NB_EXOS[m] + " " + T("exercises", "exercices"), " q-tile"); }).join(""); } }
+      o: function () { return [30, 45, 60, 75].map(function (m) { return btn(m, m + " min", tuile(m), " q-tile"); }).join(""); } }
   ];
   var TOTAL = ETAPES.length + 1;
 
@@ -151,14 +177,18 @@
 
   var pourquoi = function (p) {
     var j = +s.jours, sp = SPLIT[j], out = [];
-    if (sp === "full") out.push(T("You train " + j + " days: full body every workout, so each muscle gets " + j + " sessions a week.", "Tu as " + j + " jours : corps entier à chaque séance, chaque muscle travaillé " + j + " fois par semaine."));
+    var pl = plan(), ns = pl.map(function (se) { return se.lignes.length; }), a = Math.min.apply(null, ns), z = Math.max.apply(null, ns), nn = a === z ? String(a) : a + T(" to ", " à ") + z;
+    if (sp === "full" && a <= 2) out.push(T("You train " + j + " days. In " + s.duree + " min with these sets you get " + nn + " big lifts per workout: not the whole body every time. With more time, every workout covers the whole body.", "Tu as " + j + " jours. En " + s.duree + " min avec ces séries, tu fais " + nn + " gros mouvements par séance : pas tout le corps à chaque fois. Avec plus de temps, chaque séance travaille tout le corps."));
+    else if (sp === "full") out.push(T("You train " + j + " days: full body every workout, so each muscle gets " + j + " sessions a week.", "Tu as " + j + " jours : corps entier à chaque séance, chaque muscle travaillé " + j + " fois par semaine."));
     if (sp === "haut_bas") out.push(T("You train 4 days: upper and lower body alternate, every muscle twice a week.", "Tu as 4 jours : haut et bas du corps en alternance, chaque muscle 2 fois par semaine."));
     if (sp === "ppl_hb") out.push(T("You train 5 days: push, pull, legs, then upper and lower body.", "Tu as 5 jours : poussée, tirage, jambes, puis haut et bas du corps."));
     var pp = presc("squat", s.but, s.niv), pa = presc("lateral", s.but, s.niv);
     out.push(T("Your goal is “" + BUT[s.but][0] + "”: " + pp.min + " to " + pp.max + " reps on the big lifts, " + pa.min + " to " + pa.max + " on the rest.",
                "Ton objectif est « " + BUT[s.but][0] + " » : " + pp.min + " à " + pp.max + " reps sur les gros mouvements, " + pa.min + " à " + pa.max + " sur le reste."));
-    out.push(T("You have " + s.duree + " min: " + NB_EXOS[s.duree] + " exercises per workout.", "Tu as " + s.duree + " min : " + NB_EXOS[s.duree] + " exercices par séance."));
-    if (s.niv === "debutant") out.push(T("You're starting out: machines and dumbbells first, easier to learn than the barbell.", "Tu débutes : machines et haltères d'abord, plus simples à apprendre que la barre."));
+    var est = Math.round(Math.max.apply(null, pl.map(function (se) { return dureeSec(se.lignes); })) / 60);
+    if (est <= +s.duree - 5) out.push(T("You have " + s.duree + " min: your workout takes about " + est + ", with " + nn + " exercises, warm-up and rest included.", "Tu as " + s.duree + " min : ta séance en prend environ " + est + ", avec " + nn + " exercices, échauffement et repos compris."));
+    else out.push(T("You have " + s.duree + " min: " + nn + " exercises per workout, warm-up and rest included.", "Tu as " + s.duree + " min : " + nn + " exercices par séance, échauffement et repos compris."));
+    if (s.niv === "debutant") out.push(s.lieu === "gym" ? T("You're starting out: machines and dumbbells first, easier to learn than the barbell.", "Tu débutes : machines et haltères d'abord, plus simples à apprendre que la barre.") : T("You're starting out: simple moves first, easy to learn.", "Tu débutes : des mouvements simples d'abord, faciles à apprendre."));
     if (s.lieu !== "gym") out.push(T("Every exercise fits your equipment: " + LIEU[s.lieu][1].toLowerCase() + ".", "Chaque exercice tient compte de ton matériel : " + LIEU[s.lieu][1].toLowerCase() + "."));
     return out;
   };

@@ -430,3 +430,4 @@ html[lang="fr"] .h1p{font-size:clamp(34px,4.8vw,58px)}
 .top .brand{font-size:23px;font-weight:800;gap:12px;letter-spacing:-.01em}
 .top .brand img{width:42px;height:42px;border-radius:11px;box-shadow:0 0 0 1px rgba(255,255,255,.22)}
 @media(max-width:860px){.top .wrap{min-height:64px}.top .brand{font-size:20px;gap:10px}.top .brand img{width:34px;height:34px;border-radius:9px}}
+.seg button small{display:block;font-size:12px;font-weight:600;opacity:.8;margin-top:2px;white-space:nowrap}
