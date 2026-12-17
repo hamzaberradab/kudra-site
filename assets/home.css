@@ -332,7 +332,7 @@ blockquote{font-size:clamp(21px,2.5vw,30px);line-height:1.32;letter-spacing:-.01
 }
 
 
-.shot-c img{height:auto;object-fit:fill;transform:translateY(-55%)}
+.shot-c img{height:auto;object-fit:fill;transform:translateY(-37%)}
 .mid-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:48px;padding-top:32px;border-top:1px solid var(--sep);color:var(--text2);font-size:15.5px}
 @media(max-width:700px){.mid-cta .btn{width:100%}.mid-cta{margin-top:28px;padding-top:24px}}
 @media(max-width:860px){.mid-cta{display:none}}
@@ -364,8 +364,8 @@ blockquote{font-size:clamp(21px,2.5vw,30px);line-height:1.32;letter-spacing:-.01
 .founder{grid-template-columns:84px 1fr;gap:32px;align-items:start}
 .f-av{width:84px;height:84px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:38px;font-weight:850;display:grid;place-items:center}
 @media(max-width:800px){.founder{grid-template-columns:1fr}.f-av{width:60px;height:60px;font-size:27px}}
-.shot-fr img{transform-origin:top center;transform:translateY(-2.2%) scale(1.05)}
-.shot-cfr img{transform-origin:top center;transform:translateY(-45%) scale(1.05)}
+.shot-fr img{transform:none}
+.shot-cfr img{transform:translateY(-37%)}
 .learn a b{margin-bottom:0}
 .mbar{bottom:calc(12px + env(safe-area-inset-bottom))}
 /* Tableau gratuit / Pro */
