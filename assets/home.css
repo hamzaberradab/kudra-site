@@ -461,3 +461,21 @@ html[lang="fr"] .h1p{font-size:clamp(34px,4.8vw,58px)}
 .seances li{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:12px;background:#1d1d20;border-radius:12px;padding:11px 14px;font-size:14px;color:var(--text2)}
 .seances b{color:var(--accent);font-size:14px}.seances small{font-size:12.5px;color:var(--text3);font-variant-numeric:tabular-nums}
 @media(max-width:600px){.seances li{grid-template-columns:44px 1fr;row-gap:2px}.seances small{grid-column:2}}
+/* 19/12 (3) : démo au style de l'écran de séance */
+.dx{margin-bottom:18px}.dx b{display:block;font-size:22px;font-weight:800;letter-spacing:-.02em}.dx span{color:var(--text2);font-size:14px}
+.demo-in .demo-h{margin-bottom:8px}
+.dt,.demo-in .row{display:grid;grid-template-columns:44px 1fr auto 40px;align-items:center;gap:12px}
+.dt{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--text3);padding:6px 0}
+.demo-in .row{padding:10px 0;border-top:0;border-radius:14px}
+.demo-in .row .n{width:auto;color:var(--text2);font-weight:700;font-size:17px;text-align:center}
+.demo-in .row b{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.demo-in .row b small{font-size:13px;font-weight:700;color:var(--text2);margin-left:4px}
+.demo-in .step output{font-family:ui-rounded,"SF Pro Rounded",system-ui,sans-serif;font-size:22px}
+.ok{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--on-accent)}
+.ok svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:600px){.dt,.demo-in .row{grid-template-columns:42px 1fr auto 30px;gap:8px}.dt{font-size:10px}.demo-in .row b{font-size:21px}.ok{width:28px;height:28px}.step button{width:38px;height:38px}.step output{width:34px}}
+/* 19/12 (3) : bulle du coach alignée sur le titre */
+.quote{background:none;border-radius:0;padding:0;font-size:17px!important;line-height:1.4}
+.quote span{display:flex;align-items:center;gap:7px;margin-bottom:8px}
+.quote span::before{content:"";width:16px;height:16px;border-radius:4px 4px 4px 1px;background:var(--accent);flex:none}
+.dt span:nth-child(3){text-align:center}
