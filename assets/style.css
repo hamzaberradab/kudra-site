@@ -852,3 +852,8 @@ footer.ft .legal{margin-top:36px;padding-top:22px;border-top:1px solid var(--sep
 
 /* ---- Capture montrée par le bas (16/12/2026) : pages du minuteur de repos, où le minuteur est en bas de l'écran ---- */
 .fh-v.bas{display:flex;align-items:flex-end;border-radius:0 0 44px 44px;border:1px solid #2c2c30;border-top:0;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
+
+/* 19/12 : logo du menu sans carré, plus grand */
+.brand img.marque{width:44px;height:44px;border-radius:0;box-shadow:none}
+.top .brand img.marque{width:52px;height:52px;border-radius:0;box-shadow:none;margin:-4px 0}
+@media(max-width:860px){.top .brand img.marque{width:42px;height:42px;margin:-2px 0}}
