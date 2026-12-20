@@ -11,6 +11,7 @@
 - Coach (version 2.0): explains every load and answers questions using a summary in numbers of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, unlimited with Pro; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
 - Kudra 12 Weeks: a complete 12-week program with a final review (first week free, then Pro).
 - Weekly challenge through Game Center (opt-in): workouts, sets and minutes, never loads.
+- New in version 2.1 (December 2026): rest time remembered per exercise, a free shareable monthly recap, swapping an exercise mid-workout for today only or for good, and rotation of isolation exercises every 2 weeks (the big lifts never change).
 - Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no tracking.
 
 ## Pricing
