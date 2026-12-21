@@ -35,7 +35,22 @@
 .t-bar span{height:8px;flex:1;max-width:150px;min-width:50px;background:linear-gradient(#8a8a92,#55555c);border-radius:2px}
 .t-bar i{display:block;border-radius:4px;background:linear-gradient(90deg,#a9d520,var(--accent) 45%,#9fc81c)}
 .t-bar::before,.t-bar::after{content:"";width:22px;height:8px;background:linear-gradient(#8a8a92,#55555c);border-radius:2px}
+.tool [hidden]{display:none!important}
 .t-note{font-size:14px;color:var(--text3);margin-top:12px}
 .t-app{margin:20px 0 0;padding:18px 22px;border-radius:20px;border:1px solid var(--sep);background:var(--surface);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .t-app p{margin:0;flex:1;min-width:230px;color:var(--text2);font-size:15.5px}.t-app p b{color:var(--text);display:block}
-@media(max-width:760px){.tool{grid-template-columns:1fr}.t-in,.t-out{padding:20px}.t-out{min-height:0}.t-app .btn{width:100%}}
+.t-app img{width:72px;height:auto;border-radius:14px;flex:none}
+.t-reps{flex-wrap:wrap}
+.t-reps input{width:64px;text-align:center}
+.t-chk-prev{display:flex;gap:10px;align-items:flex-start;margin:4px 0 12px;color:var(--text2);font-size:15px;cursor:pointer}
+.t-chk-prev input{margin-top:4px;accent-color:var(--accent)}
+.t-presets,.t-btns{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.t-presets button,.t-btns button{border:1px solid var(--sep);background:#0c0c0e;color:var(--text);font:inherit;font-weight:700;font-size:15px;padding:10px 14px;border-radius:12px;cursor:pointer;min-height:44px}
+.t-presets button.on,.t-btns button.t-go{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.t-muscles{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+.t-muscles label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--text2)}
+.t-exo{display:grid;grid-template-columns:1.4fr 70px 1fr 1fr;gap:8px;margin-bottom:8px}
+.t-clock b{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.t-out.t-done{border-color:var(--accent);box-shadow:0 0 0 3px rgba(198,244,50,.25)}
+.tool select,.t-exo select,.t-exo input{font-size:16px}
+@media(max-width:760px){.tool{grid-template-columns:1fr}.t-in,.t-out{padding:20px}.t-out{min-height:0}.t-app .btn{width:100%}.t-muscles{grid-template-columns:1fr 1fr}.t-exo{grid-template-columns:1fr 70px;}.t-app img{width:64px}}
