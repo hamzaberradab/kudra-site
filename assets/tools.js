@@ -235,7 +235,7 @@
       out.innerHTML = '<p class="t-k">' + (fr ? "CONVERSION" : "CONVERSION") + '</p><p class="t-sum"><b>RPE ' + nb(rpe) + "</b> = <b>RIR " + nb(rir) + "</b> · " + feel + "</p>" +
         '<p class="t-k" style="margin-top:16px">' + (fr ? "1RM AJUSTÉ AU RIR" : "1RM ADJUSTED FOR RIR") + '</p><p class="t-big"><b>' + nb(arrondi(max, p)) + "</b><i>" + unit + "</i></p>" +
         msg(fr ? "On compte les reps faites plus le RIR, puis on applique la formule d'Epley comme le calculateur de 1RM." : "We add your RIR to the reps you did, then run it through the Epley formula, just like our 1RM calculator.") +
-        (eq > 12 ? msg(fr ? "Au-delà d'environ 12 reps équivalentes, l'estimation devient moins fiable." : "Above about 12 equivalent reps, the estimate gets less reliable.") : "") +
+        (eq > 10 ? msg(fr ? "Au-delà d'environ 10 reps équivalentes, l'estimation devient moins fiable." : "Above about 10 equivalent reps, the estimate gets less reliable.") : "") +
         '<p class="t-sum">' + (fr ? "Charges cibles (" + unit + ") selon le RPE visé :" : "Target weights (" + unit + ") for the RPE you want:") + "</p>" +
         '<table class="t-tab"><thead>' + head + "</thead><tbody>" + body + "</tbody></table>";
     },
