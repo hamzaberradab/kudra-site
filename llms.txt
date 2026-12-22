@@ -6,7 +6,7 @@
 - Logs workouts with one tap per set; rest timer starts automatically (Lock Screen, widgets, Apple Watch).
 - Suggests your next weight with fixed, transparent progression rules based on your previous sets (for example: same weight and one more rep, or +2.5 kg). Not a black box, and not medical advice.
 - Over 900 exercises, starter plans for gym or home gym, warm-up and plate calculator.
-- Nutrition: daily targets, barcode scan (Open Food Facts), meal photo recognized on the device.
+- Nutrition: daily targets, barcode scan (Open Food Facts).
 - Pounds or kilograms (US gym equipment in pounds: 45 lb bar, 5 lb steps).
 - Coach (version 2.0): explains every weight and answers questions using a numbers-only summary of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, unlimited with Pro; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
 - Kudra 12 Weeks: a complete 12-week program with a final review (first week free, then Pro).
