@@ -85,7 +85,7 @@
     var k = rest.done ? (fr ? "REPOS TERMINÉ" : "REST OVER") : (rest.run ? (fr ? "REPOS EN COURS" : "RESTING") : (fr ? "PRÊT" : "READY"));
     out.classList.toggle("t-done", rest.done);
     out.innerHTML = '<p class="t-k">' + k + '</p><p class="t-big t-clock"><b>' + fmt(rest.left) + "</b></p>" +
-      (rest.done ? msg(fr ? "C'est le moment de reprendre. Respire, puis lance ta série." : "Time to go again. Breathe, then start your set.") : msg(fr ? "Démarre le chrono après ta série. Tu peux ajouter 15 s si tu as besoin d'un peu plus." : "Start the timer after your set. Add 15 s if you need a little more."));
+      (rest.done ? msg(fr ? "C'est le moment de reprendre. Respire, puis lance ta série." : "Time to go again. Breathe, then start your set.") : msg(fr ? "Démarre le chrono après ta série. Tu peux ajouter 15 s si tu as besoin d'un peu plus." : "Start the timer after your set. Add 15 s if you need more time."));
   };
   var restTick = function () {
     rest.left -= 0.25;
@@ -113,7 +113,7 @@
         return "<tr><td>" + pc + " %</td><td><b>" + nb(arrondi(max * pc / 100, p)) + "</b> " + unit + "</td><td>" + (pc === 100 ? "1" : "≈ " + reps) + "</td></tr>";
       }).join("");
       out.innerHTML = '<p class="t-k">' + (fr ? "TON 1RM ESTIMÉ" : "YOUR ESTIMATED 1RM") + '</p><p class="t-big"><b>' + nb(arrondi(max, p)) + "</b><i>" + unit + "</i></p>" +
-        (r > 10 ? msg(fr ? "Au-delà de 10 reps, l'estimation devient moins fiable. Refais le calcul avec une série plus lourde si tu peux." : "Above 10 reps the estimate gets less reliable. Redo it with a heavier set if you can.") : "") +
+        (r > 10 ? msg(fr ? "Au-delà de 10 reps, l'estimation devient moins fiable. Refais le calcul avec une série plus lourde si tu peux." : "Above 10 reps, the estimate gets less accurate. Try again with a heavier set if you can.") : "") +
         '<table class="t-tab"><thead><tr><th>' + (fr ? "Intensité" : "Intensity") + "</th><th>" + (fr ? "Charge" : "Weight") + "</th><th>" + (fr ? "Reps possibles" : "Reps you can expect") + "</th></tr></thead><tbody>" + rows + "</tbody></table>";
     },
     // Disques à charger
@@ -140,7 +140,7 @@
         var ch = charger(c, bar, PLATES[unit]), d = ch.liste.length ? ch.liste.map(nb).join(" + ") : (fr ? "barre seule" : "just the bar");
         rows += "<tr><td>" + n + "</td><td><b>" + nb(c) + "</b> " + unit + "</td><td>× " + s[1] + '</td><td class="t-dim">' + d + "</td></tr>";
       });
-      if (!n) { out.innerHTML = msg(fr ? "À cette charge, quelques reps légères suffisent : pas besoin de montée progressive." : "At this weight a few easy reps are enough: no ramp needed."); return; }
+      if (!n) { out.innerHTML = msg(fr ? "À cette charge, quelques reps légères suffisent : pas besoin de montée progressive." : "At this weight, a few easy reps are all you need. No need to ramp up."); return; }
       rows += '<tr class="t-work"><td>→</td><td><b>' + nb(w) + "</b> " + unit + "</td><td>" + (fr ? "ta série" : "your set") + '</td><td class="t-dim">' + (charger(w, bar, PLATES[unit]).liste.map(nb).join(" + ") || "") + "</td></tr>";
       out.innerHTML = '<p class="t-k">' + (fr ? "TON ÉCHAUFFEMENT" : "YOUR WARM-UP") + '</p><table class="t-tab"><thead><tr><th>#</th><th>' + (fr ? "Charge" : "Weight") + "</th><th>Reps</th><th>" + (fr ? "Disques par côté" : "Plates per side") + "</th></tr></thead><tbody>" + rows + "</tbody></table>" +
         '<p class="t-sum">' + (fr ? "Repos court entre les séries d'échauffement (30 à 60 s), puis 2 à 3 minutes avant ta première vraie série." : "Short rest between warm-up sets (30 to 60 s), then 2 to 3 minutes before your first real set.") + "</p>";
@@ -170,27 +170,27 @@
         var two = m >= hi + 3;
         W2 = arrondi(W + (two ? 2 : 1) * S, p);
         cibles = reps.map(function () { return lo; });
-        k = fr ? "PROCHAINE SÉANCE · ON MONTE" : "NEXT SESSION · GO UP";
+        k = fr ? "PROCHAINE SÉANCE · ON MONTE" : "NEXT WORKOUT · GO UP";
         sum = fr ? "Vise " + lo + " reps sur chaque série." : "Aim for " + lo + " reps on every set.";
         why = two
           ? (fr ? "Toutes tes séries dépassent largement " + hi + " : la charge était trop légère. On peut monter de deux pas (+" + nb(2 * S) + " " + unit + ")." : "Every set clearly beat " + hi + ": the weight was too light. You can go up two steps (+" + nb(2 * S) + " " + unit + ").")
-          : (fr ? "Tu as tout validé : toutes tes séries ont atteint " + hi + ". On monte de " + nb(S) + " " + unit + " et on repart du bas de la fourchette." : "You hit every target: every set reached " + hi + ". Add " + nb(S) + " " + unit + " and start again from the bottom of the range.");
-        if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to what your equipment allows.";
+          : (fr ? "Tu as tout validé : toutes tes séries ont atteint " + hi + ". On monte de " + nb(S) + " " + unit + " et on repart du bas de la fourchette." : "You did it. Every set hit " + hi + ". Add " + nb(S) + " " + unit + " and start again from the bottom of the range.");
+        if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to the closest weight you can load.";
       } else if (m < lo) {
         if (!prev) {
           cibles = reps.map(function (x) { return Math.max(x, lo); });
-          k = fr ? "PROCHAINE SÉANCE · ON STABILISE" : "NEXT SESSION · HOLD";
+          k = fr ? "PROCHAINE SÉANCE · ON STABILISE" : "NEXT WORKOUT · STAY PUT";
           sum = fr ? "Vise au moins " + lo + " reps sur chaque série : " + join(cibles) + "." : "Aim for at least " + lo + " reps on every set: " + join(cibles) + ".";
-          why = fr ? "Une séance sous le bas de la fourchette, ça arrive à tout le monde. Garde la charge et reviens dans la fourchette." : "One session below the range happens to everyone. Keep the weight and get back into the range.";
+          why = fr ? "Une séance sous le bas de la fourchette, ça arrive à tout le monde. Garde la charge et reviens dans la fourchette." : "Everyone has an off day. Keep the same weight and get back into your range.";
         } else {
           var far = m <= lo - 3;
           W2 = arrondi(W * (far ? 0.9 : 0.95), p);
           if (W2 >= W) W2 = Math.max(0, arrondi(W - S, p));
           cibles = reps.map(function () { return lo; });
-          k = fr ? "PROCHAINE SÉANCE · ON ALLÈGE" : "NEXT SESSION · GO LIGHTER";
+          k = fr ? "PROCHAINE SÉANCE · ON ALLÈGE" : "NEXT WORKOUT · GO LIGHTER";
           sum = fr ? "Vise " + lo + " reps sur chaque série." : "Aim for " + lo + " reps on every set.";
-          why = fr ? "Deux séances de suite sous le bas à la même charge : on baisse d'environ 5 % (10 % si très loin) et on repart du bas." : "Two sessions in a row below the bottom at the same weight: drop about 5% (10% if far below) and restart from the bottom.";
-          if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to what your equipment allows.";
+          why = fr ? "Deux séances de suite sous le bas à la même charge : on baisse d'environ 5 % (10 % si très loin) et on repart du bas." : "You came up short two workouts in a row at the same weight. Drop about 5% (10% if you were way off) and start back at the bottom of the range.";
+          if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to the closest weight you can load.";
         }
       } else {
         var weakest = Infinity;
@@ -200,9 +200,9 @@
           if (idx === nWeak) return Math.min(x + 1, hi);
           return x > hi ? (fr ? "au moins " + hi : "at least " + hi) : x;
         });
-        k = fr ? "PROCHAINE SÉANCE · MÊME CHARGE" : "NEXT SESSION · SAME WEIGHT";
+        k = fr ? "PROCHAINE SÉANCE · MÊME CHARGE" : "NEXT WORKOUT · SAME WEIGHT";
         sum = fr ? "Vise " + join(cibles) + "." : "Aim for " + join(cibles) + ".";
-        why = fr ? "Tu es dans la fourchette. Même charge, et une rep de plus sur ta série la plus faible (série " + (nWeak + 1) + ")." : "You're in the range. Same weight, and one more rep on your weakest set (set " + (nWeak + 1) + ").";
+        why = fr ? "Tu es dans la fourchette. Même charge, et une rep de plus sur ta série la plus faible (série " + (nWeak + 1) + ")." : "You're in the range. Keep the same weight and go for one more rep on your weakest set (set " + (nWeak + 1) + ").";
       }
       var rows = reps.map(function (x, idx) {
         var c = cibles[idx];
@@ -234,7 +234,7 @@
       }).join("");
       out.innerHTML = '<p class="t-k">' + (fr ? "CONVERSION" : "CONVERSION") + '</p><p class="t-sum"><b>RPE ' + nb(rpe) + "</b> = <b>RIR " + nb(rir) + "</b> · " + feel + "</p>" +
         '<p class="t-k" style="margin-top:16px">' + (fr ? "1RM AJUSTÉ AU RIR" : "1RM ADJUSTED FOR RIR") + '</p><p class="t-big"><b>' + nb(arrondi(max, p)) + "</b><i>" + unit + "</i></p>" +
-        msg(fr ? "On compte les reps faites plus le RIR, puis on applique la formule d'Epley comme le calculateur de 1RM." : "We add the reps you did and the RIR, then apply the Epley formula like the 1RM calculator.") +
+        msg(fr ? "On compte les reps faites plus le RIR, puis on applique la formule d'Epley comme le calculateur de 1RM." : "We add your RIR to the reps you did, then run it through the Epley formula, just like our 1RM calculator.") +
         (eq > 12 ? msg(fr ? "Au-delà d'environ 12 reps équivalentes, l'estimation devient moins fiable." : "Above about 12 equivalent reps, the estimate gets less reliable.") : "") +
         '<p class="t-sum">' + (fr ? "Charges cibles (" + unit + ") selon le RPE visé :" : "Target weights (" + unit + ") for the RPE you want:") + "</p>" +
         '<table class="t-tab"><thead>' + head + "</thead><tbody>" + body + "</tbody></table>";
@@ -283,7 +283,7 @@
       var meals = parseInt(($("#tMeals") && $("#tMeals").value) || "4", 10);
       if (!(W > 0)) { out.innerHTML = msg(fr ? "Indique ton poids." : "Enter your body weight."); return; }
       var kg = unit === "kg" ? W : W * 0.45359237;
-      if (kg < 30 || kg > 250) { out.innerHTML = msg(fr ? "Indique un poids plausible, entre 30 et 250 kg (ou l'équivalent en lb)." : "Enter a plausible weight, between 30 and 250 kg (or the equivalent in lb)."); return; }
+      if (kg < 30 || kg > 250) { out.innerHTML = msg(fr ? "Indique un poids plausible, entre 30 et 250 kg (ou l'équivalent en lb)." : "Enter a weight between 66 and 551 lb (30 to 250 kg)."); return; }
       var lo, hi, mid;
       if (goal === "cut") { lo = 2.0; hi = 2.4; mid = 2.2; }
       else if (goal === "keep") { lo = 1.4; hi = 1.8; mid = 1.6; }
@@ -294,10 +294,10 @@
       var gLo = Math.round(kg * lo), gHi = Math.round(kg * hi), gMid = Math.round(kg * mid);
       var perLo = Math.round(gLo / meals), perHi = Math.round(gHi / meals);
       out.innerHTML = '<p class="t-k">' + (fr ? "PROTÉINES PAR JOUR" : "PROTEIN PER DAY") + '</p><p class="t-big t-mid"><b>' + gLo + "–" + gHi + "</b><i>g</i></p>" +
-        '<p class="t-sum">' + (fr ? "Repère central : " : "Central target: ") + "<b>" + gMid + " g</b> (" + nb(mid) + " g/kg). " +
+        '<p class="t-sum">' + (fr ? "Repère central : " : "Target: ") + "<b>" + gMid + " g</b> (" + nb(mid) + " g/kg). " +
         (fr ? "Par repas, sur " + meals + " repas : " : "Per meal, over " + meals + " meals: ") + "<b>" + perLo + "–" + perHi + " g</b>.</p>" +
-        msg(fr ? "La recherche situe le plateau des bénéfices autour de 1,6 g/kg. En sèche, on vise un peu plus haut (environ 2,2 g/kg), comme dans Kudra." : "Research puts the plateau in benefits around 1.6 g/kg. When cutting, aim a bit higher (about 2.2 g/kg), as Kudra does.") +
-        msg(fr ? "Repères pour un adulte en bonne santé. En cas de surpoids important, base-toi plutôt sur ton poids cible." : "Guidelines for a healthy adult. If you have a lot of weight to lose, use your goal weight instead.");
+        msg(fr ? "La recherche situe le plateau des bénéfices autour de 1,6 g/kg. En sèche, on vise un peu plus haut (environ 2,2 g/kg), comme dans Kudra." : "Research shows the benefits level off around 1.6 g/kg. If you're cutting, go a little higher (about 2.2 g/kg), like Kudra does.") +
+        msg(fr ? "Repères pour un adulte en bonne santé. En cas de surpoids important, base-toi plutôt sur ton poids cible." : "These are guidelines for healthy adults. If you have a lot of weight to lose, use your goal weight instead.");
     }
   };
 

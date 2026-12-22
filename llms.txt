@@ -1,21 +1,21 @@
 # Kudra
 
-> Kudra is a strength training app for iPhone and Apple Watch, at the gym or at home, for beginners and experienced lifters alike. After each workout, it calculates the load or rep target for your next session from your own logged sets, and explains why in one sentence. Free, no account, no ads. French and English.
+> Kudra is a strength training app for iPhone and Apple Watch, at the gym or at home, for beginners and experienced lifters alike. After each workout, it sets the weight or rep target for your next workout based on the sets you logged, and tells you why in one sentence. Free, no account, no ads. French and English.
 
 ## What it does
 - Logs workouts with one tap per set; rest timer starts automatically (Lock Screen, widgets, Apple Watch).
-- Suggests the next load with fixed, transparent progression rules based on your previous sets (for example: same load and one more rep, or +2.5 kg). Not a black box, and not medical advice.
+- Suggests your next weight with fixed, transparent progression rules based on your previous sets (for example: same weight and one more rep, or +2.5 kg). Not a black box, and not medical advice.
 - Over 900 exercises, starter plans for gym or home gym, warm-up and plate calculator.
 - Nutrition: daily targets, barcode scan (Open Food Facts), meal photo recognized on the device.
 - Pounds or kilograms (US gym equipment in pounds: 45 lb bar, 5 lb steps).
-- Coach (version 2.0): explains every load and answers questions using a summary in numbers of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, unlimited with Pro; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
+- Coach (version 2.0): explains every weight and answers questions using a numbers-only summary of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, unlimited with Pro; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
 - Kudra 12 Weeks: a complete 12-week program with a final review (first week free, then Pro).
-- Weekly challenge through Game Center (opt-in): workouts, sets and minutes, never loads.
+- Weekly challenge through Game Center (opt-in): workouts, sets and minutes, never weights.
 - New in version 2.1 (December 2026): rest time remembered per exercise, a free shareable monthly recap, swapping an exercise mid-workout for today only or for good, and rotation of isolation exercises every 2 weeks (the big lifts never change).
 - Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no tracking.
 
 ## Pricing
-- Free forever: unlimited workouts and log, suggested load and its explanation, 3 months of stats and all-time records, Apple Watch, nutrition basics.
+- Free forever: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
 - Kudra Pro: €4.99 per month, €19.99 for 6 months, €29.99 per year, or €99.99 once for lifetime access (7 free days on install, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, unlimited coach questions, muscle volume, full-history stats, measurements and photos.
 
 ## Links
@@ -96,7 +96,7 @@
 
 ## About / À propos
 
-- [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who makes the app (Hamza, independent developer in Nice, France) and the principles it follows.
+- [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who built the app (Hamza, founder and solo developer in Nice, France) and the principles it follows.
 - [For creators](https://kudra.app/en/creators/) ([Français](https://kudra.app/createurs/)): Kudra Pro offered for testing, no obligation, no paid reviews, disclosure required.
 - [For gyms and coaches](https://kudra.app/en/gyms-and-coaches/) ([Français](https://kudra.app/salles-et-coachs/)): Kudra Pro offered to gyms and coaches for testing, tracking link and QR code, no commission; no coach dashboard today.
 

@@ -4,8 +4,8 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Warm-Up Sets Calculator, free · Kudra</title>
-<meta name="description" content="Free warm-up calculator: enter your working weight and get the warm-up sets to do before it, with reps and the plates to load. In lb or kg.">
+<title>Free Warm-Up Sets Calculator · Kudra</title>
+<meta name="description" content="Free warm-up calculator. Enter your working weight and see which warm-up sets to do first, with the reps and plates for each. In lb or kg.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/en/tools/warm-up-calculator/">
 <link rel="alternate" hreflang="fr" href="https://kudra.app/outils/calculateur-echauffement/">
@@ -13,22 +13,22 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Warm-Up Sets Calculator, free · Kudra">
-<meta property="og:description" content="Free warm-up calculator: enter your working weight and get the warm-up sets to do before it, with reps and the plates to load. In lb or kg.">
+<meta property="og:title" content="Free Warm-Up Sets Calculator · Kudra">
+<meta property="og:description" content="Free warm-up calculator. Enter your working weight and see which warm-up sets to do first, with the reps and plates for each. In lb or kg.">
 <meta property="og:url" content="https://kudra.app/en/tools/warm-up-calculator/">
 <meta property="og:image" content="https://kudra.app/assets/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kudra", "item": "https://kudra.app/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://kudra.app/en/tools/"}, {"@type": "ListItem", "position": 3, "name": "Warm-up sets calculator", "item": "https://kudra.app/en/tools/warm-up-calculator/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many warm-up sets do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 2 to 4 for your first heavy lift, fewer for light weights and for the exercises that come after."}}, {"@type": "Question", "name": "Do warm-up sets count as training volume?", "acceptedAnswer": {"@type": "Answer", "text": "No. They are too light to count as hard sets. In Kudra they are marked as warm-ups and excluded from volume, records and weight calculations."}}, {"@type": "Question", "name": "How long should I rest between warm-up sets?", "acceptedAnswer": {"@type": "Answer", "text": "Just long enough to change the plates, 30 to 60 seconds. Take 2 to 3 minutes before your first working set."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many warm-up sets do I need?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 2 to 4 for your first heavy lift. You need fewer if the weight is light, or for exercises later in your workout."}}, {"@type": "Question", "name": "Do warm-up sets count as training volume?", "acceptedAnswer": {"@type": "Answer", "text": "No, they're too light to count as hard sets. Kudra marks them as warm-ups and leaves them out of your volume, records and weight calculations."}}, {"@type": "Question", "name": "How long should I rest between warm-up sets?", "acceptedAnswer": {"@type": "Answer", "text": "Just long enough to change plates, about 30 to 60 seconds. Rest 2 to 3 minutes before your first working set."}}]}</script>
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <link rel="stylesheet" href="/assets/tools.css?v=2">
 <script src="/assets/nav.js?v=3" defer></script>
-<script src="/assets/tools.js?v=2" defer></script>
+<script src="/assets/tools.js?v=3" defer></script>
 </head>
 <body>
 <header class="top">
@@ -54,27 +54,27 @@
   <div class="wrap narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Kudra</a> › <a href="/en/tools/">Free tools</a></nav>
     <h1>Warm-up sets calculator</h1>
-    <p class="lead-sm">Enter the weight of your first working set. You get a short ramp of warm-up sets, with reps and the plates to load, so you arrive ready and not tired.</p>
+    <p class="lead-sm">Enter the weight for your first working set. You'll get a few warm-up sets that ramp up to it, with the reps and plates for each, so you're ready to lift and not already tired.</p>
     <div class="tool" data-tool="warmup" data-unit="lb">
-      <div class="t-in"><div class="t-seg" role="group" aria-label="kg / lb"><button type="button" data-u="kg">kg</button><button type="button" data-u="lb">lb</button></div><label class="t-f"><span>Working weight</span><div class="t-row"><input id="tW" type="number" inputmode="decimal" min="0" step="any" value="185"><b class="t-unit"></b></div></label><label class="t-f"><span>Bar</span><select id="tBar"></select></label><p class="t-note">Everything is calculated in this page. Nothing is sent or saved.</p></div>
+      <div class="t-in"><div class="t-seg" role="group" aria-label="kg / lb"><button type="button" data-u="kg">kg</button><button type="button" data-u="lb">lb</button></div><label class="t-f"><span>Working weight</span><div class="t-row"><input id="tW" type="number" inputmode="decimal" min="0" step="any" value="185"><b class="t-unit"></b></div></label><label class="t-f"><span>Bar</span><select id="tBar"></select></label><p class="t-note">All the math happens right on this page. Nothing gets sent or saved.</p></div>
       <div class="t-out" id="tOut" aria-live="polite"></div>
     </div>
-    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra suggests warm-up sets in your workout.</b>Before your first heavy set, the app proposes warm-up sets and keeps them out of your stats.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-echauffement-en&amp;mt=8">Get Kudra free</a></div>
+    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra suggests warm-up sets in your workout.</b>Before your first heavy set, the app suggests warm-up sets and keeps them out of your stats.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-echauffement-en&amp;mt=8">Get Kudra free</a></div>
     <h2>The ramp this calculator uses</h2>
-    <p>A classic, simple ramp: the empty bar for 10 reps, then about 50 % of your working weight for 5, 70 % for 3 and 85 % for 2. The weights are rounded to what you can load, and steps that are too close to the bar or to each other are dropped.</p>
-    <p>The reps go down as the weight goes up on purpose. The goal is to rehearse the movement and wake up the muscles, not to add fatigue before the sets that count.</p>
+    <p>It's a simple, classic ramp. You start with the empty bar for 10 reps, then do about 50% of your working weight for 5, 70% for 3 and 85% for 2. Weights are rounded to what you can load, and any set that's too close to the bar or to another set gets dropped.</p>
+    <p>Reps go down as the weight goes up for a reason. You want to practice the movement and wake up your muscles, not tire yourself out before the sets that count.</p>
     <h2>When to warm up like this</h2>
-    <p>Use a full ramp for your first heavy barbell lift of the day: squat, bench press, deadlift, overhead press. For the exercises that follow, the muscles are already warm: one lighter set is usually enough.</p>
-    <p>Warm-up sets should feel easy. If the last one feels heavy, your working weight is probably too ambitious today.</p>
+    <p>Use the full ramp for your first heavy barbell lift of the day, like a squat, bench press, deadlift or overhead press. After that, your muscles are already warm, so one lighter set is usually enough.</p>
+    <p>Warm-up sets should feel easy. If the last one feels heavy, your working weight is probably too much for today.</p>
     <div class="cta-box">
       <p><strong>Kudra suggests warm-up sets in your workout.</strong></p>
       <p class="muted">Free on iPhone and Apple Watch. No account, no ads.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-echauffement-en&amp;mt=8"><img src="/assets/store/app-store-en.svg" width="180" height="60" alt="Download on the App Store"></a>
     </div>
     <h2>Frequently asked questions</h2>
-    <div class="faq"><details><summary>How many warm-up sets do I need?</summary><p>Usually 2 to 4 for your first heavy lift, fewer for light weights and for the exercises that come after.</p></details><details><summary>Do warm-up sets count as training volume?</summary><p>No. They are too light to count as hard sets. In Kudra they are marked as warm-ups and excluded from volume, records and weight calculations.</p></details><details><summary>How long should I rest between warm-up sets?</summary><p>Just long enough to change the plates, 30 to 60 seconds. Take 2 to 3 minutes before your first working set.</p></details></div>
+    <div class="faq"><details><summary>How many warm-up sets do I need?</summary><p>Usually 2 to 4 for your first heavy lift. You need fewer if the weight is light, or for exercises later in your workout.</p></details><details><summary>Do warm-up sets count as training volume?</summary><p>No, they're too light to count as hard sets. Kudra marks them as warm-ups and leaves them out of your volume, records and weight calculations.</p></details><details><summary>How long should I rest between warm-up sets?</summary><p>Just long enough to change plates, about 30 to 60 seconds. Rest 2 to 3 minutes before your first working set.</p></details></div>
     <h2>Keep going</h2>
-    <div class="guide-list"><a class="guide-card" href="/en/tools/one-rep-max-calculator/"><h2>One-rep max calculator</h2><p>Estimate your max from any set, and get the weight for every intensity.</p><span>See →</span></a><a class="guide-card" href="/en/tools/plate-calculator/"><h2>Barbell plate calculator</h2><p>Which plates to put on each side of the bar, with the plates you have.</p><span>See →</span></a><a class="guide-card" href="/en/tools/rest-timer/"><h2>Rest timer</h2><p>60 s, 90 s, 2 min or 3 min: a simple clock between sets.</p><span>See →</span></a><a class="guide-card" href="/en/features/warm-up-and-plate-calculator/"><h2>Warm-up sets and plate calculator in Kudra</h2><p>Your warm-up sets and the plates to load, worked out during your workout.</p><span>See →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/en/tools/one-rep-max-calculator/"><h2>One-rep max calculator</h2><p>Estimate your max from any set and see what to lift at every intensity.</p><span>Take a look →</span></a><a class="guide-card" href="/en/tools/plate-calculator/"><h2>Barbell plate calculator</h2><p>See what to load on each side of the bar, using the plates you have.</p><span>Take a look →</span></a><a class="guide-card" href="/en/tools/rest-timer/"><h2>Rest timer</h2><p>A simple clock between sets, for 60 seconds, 90 seconds, 2 minutes or 3 minutes.</p><span>Take a look →</span></a><a class="guide-card" href="/en/features/warm-up-and-plate-calculator/"><h2>Warm-up sets and plate calculator in Kudra</h2><p>Kudra figures out your warm-up sets and which plates to load while you train.</p><span>Take a look →</span></a></div>
   </div>
 </main>
 

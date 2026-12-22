@@ -4,8 +4,8 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One-Rep Max Calculator (1RM), free · Kudra</title>
-<meta name="description" content="Free 1RM calculator: enter a weight and the reps you did, get your estimated one-rep max and the weight to use at every intensity. In lb or kg.">
+<title>Free One-Rep Max Calculator (1RM) · Kudra</title>
+<meta name="description" content="Free 1RM calculator. Enter a weight and the reps you got to see your estimated one-rep max and what to lift at every intensity. In lb or kg.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/en/tools/one-rep-max-calculator/">
 <link rel="alternate" hreflang="fr" href="https://kudra.app/outils/calculateur-1rm/">
@@ -13,22 +13,22 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
-<meta property="og:title" content="One-Rep Max Calculator (1RM), free · Kudra">
-<meta property="og:description" content="Free 1RM calculator: enter a weight and the reps you did, get your estimated one-rep max and the weight to use at every intensity. In lb or kg.">
+<meta property="og:title" content="Free One-Rep Max Calculator (1RM) · Kudra">
+<meta property="og:description" content="Free 1RM calculator. Enter a weight and the reps you got to see your estimated one-rep max and what to lift at every intensity. In lb or kg.">
 <meta property="og:url" content="https://kudra.app/en/tools/one-rep-max-calculator/">
 <meta property="og:image" content="https://kudra.app/assets/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kudra", "item": "https://kudra.app/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://kudra.app/en/tools/"}, {"@type": "ListItem", "position": 3, "name": "One-rep max calculator", "item": "https://kudra.app/en/tools/one-rep-max-calculator/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is an estimated 1RM accurate?", "acceptedAnswer": {"@type": "Answer", "text": "It is an estimate, usually within a few percent when it comes from a hard set of 2 to 10 reps. It varies between people and between lifts, so treat it as a guide, not a guarantee."}}, {"@type": "Question", "name": "Should I test my true one-rep max?", "acceptedAnswer": {"@type": "Answer", "text": "Most people don't need to. A true max is tiring and riskier, especially without a spotter. An estimate from a set of 3 to 8 reps is enough to choose your training weights."}}, {"@type": "Question", "name": "Which formula does this calculator use?", "acceptedAnswer": {"@type": "Answer", "text": "The Epley formula: weight × (1 + reps ÷ 30). For a single rep, the result is simply the weight you lifted."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is an estimated 1RM accurate?", "acceptedAnswer": {"@type": "Answer", "text": "It's usually within a few percent if you use a hard set of 2 to 10 reps. It varies from person to person and lift to lift, so treat it as a guide, not a guarantee."}}, {"@type": "Question", "name": "Should I test my true one-rep max?", "acceptedAnswer": {"@type": "Answer", "text": "Most people don't need to. A true max is tiring and riskier, especially without a spotter. An estimate from a set of 3 to 8 reps is all you need to pick your training weights."}}, {"@type": "Question", "name": "Which formula does this calculator use?", "acceptedAnswer": {"@type": "Answer", "text": "It uses the Epley formula: weight × (1 + reps ÷ 30). For a single rep, your max is just the weight you lifted."}}]}</script>
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <link rel="stylesheet" href="/assets/tools.css?v=2">
 <script src="/assets/nav.js?v=3" defer></script>
-<script src="/assets/tools.js?v=2" defer></script>
+<script src="/assets/tools.js?v=3" defer></script>
 </head>
 <body>
 <header class="top">
@@ -54,27 +54,27 @@
   <div class="wrap narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Kudra</a> › <a href="/en/tools/">Free tools</a></nav>
     <h1>One-rep max calculator</h1>
-    <p class="lead-sm">Enter a weight and the reps you got with it. You get your estimated one-rep max, and what to load at every intensity, without ever testing a risky single.</p>
+    <p class="lead-sm">Enter a weight and the reps you got with it. You'll see your estimated one-rep max and what to load at every intensity, without ever having to test a risky single.</p>
     <div class="tool" data-tool="1rm" data-unit="lb">
-      <div class="t-in"><div class="t-seg" role="group" aria-label="kg / lb"><button type="button" data-u="kg">kg</button><button type="button" data-u="lb">lb</button></div><label class="t-f"><span>Weight lifted</span><div class="t-row"><input id="tW" type="number" inputmode="decimal" min="0" step="any" value="185"><b class="t-unit"></b></div></label><label class="t-f"><span>Reps</span><div class="t-row"><input id="tR" type="number" inputmode="decimal" min="0" step="1" value="8"></div></label><p class="t-note">Everything is calculated in this page. Nothing is sent or saved.</p></div>
+      <div class="t-in"><div class="t-seg" role="group" aria-label="kg / lb"><button type="button" data-u="kg">kg</button><button type="button" data-u="lb">lb</button></div><label class="t-f"><span>Weight lifted</span><div class="t-row"><input id="tW" type="number" inputmode="decimal" min="0" step="any" value="185"><b class="t-unit"></b></div></label><label class="t-f"><span>Reps</span><div class="t-row"><input id="tR" type="number" inputmode="decimal" min="0" step="1" value="8"></div></label><p class="t-note">All the math happens right on this page. Nothing gets sent or saved.</p></div>
       <div class="t-out" id="tOut" aria-live="polite"></div>
     </div>
-    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra tracks this for every lift.</b>Your estimated 1RM is updated after each workout, and the app sets the weight of your next one.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-1rm-en&amp;mt=8">Get Kudra free</a></div>
+    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra tracks this for every lift.</b>Your estimated 1RM updates after every workout, and the app sets the weight for your next one.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-1rm-en&amp;mt=8">Get Kudra free</a></div>
     <h2>How the estimate works</h2>
     <p>This calculator uses the Epley formula, one of the most widely used: <strong>1RM = weight × (1 + reps ÷ 30)</strong>. Lift 185 lb for 8 reps and your estimated max is 185 × (1 + 8 ÷ 30), about 234 lb.</p>
-    <p>The estimate is most reliable from a hard set of 2 to 10 reps, stopped close to failure with clean form. A set of 15 or 20 says more about your endurance than about your max.</p>
+    <p>The estimate works best with a hard set of 2 to 10 reps, taken close to failure with clean form. A set of 15 or 20 says more about your endurance than your max.</p>
     <h2>How to use your 1RM</h2>
-    <p>You don't need to lift your max to train well. The table gives you the weight for each intensity: around 85 % for heavy sets of 5, around 75 % for sets of 10. Pick the line that matches your rep target and start there.</p>
-    <p>Retest every few weeks from a normal training set. If the number goes up, you're getting stronger, even if you never attempt a true single.</p>
+    <p>You don't need to lift your max to train well. The table gives you the weight for each intensity, like around 85% for heavy sets of 5 and around 75% for sets of 10. Find the row that matches your rep target and start there.</p>
+    <p>Run the numbers again every few weeks using a normal set from your workout. If your estimate goes up, you're getting stronger, even if you never try a true single.</p>
     <div class="cta-box">
       <p><strong>Kudra tracks this for every lift.</strong></p>
       <p class="muted">Free on iPhone and Apple Watch. No account, no ads.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-1rm-en&amp;mt=8"><img src="/assets/store/app-store-en.svg" width="180" height="60" alt="Download on the App Store"></a>
     </div>
     <h2>Frequently asked questions</h2>
-    <div class="faq"><details><summary>Is an estimated 1RM accurate?</summary><p>It is an estimate, usually within a few percent when it comes from a hard set of 2 to 10 reps. It varies between people and between lifts, so treat it as a guide, not a guarantee.</p></details><details><summary>Should I test my true one-rep max?</summary><p>Most people don't need to. A true max is tiring and riskier, especially without a spotter. An estimate from a set of 3 to 8 reps is enough to choose your training weights.</p></details><details><summary>Which formula does this calculator use?</summary><p>The Epley formula: weight × (1 + reps ÷ 30). For a single rep, the result is simply the weight you lifted.</p></details></div>
+    <div class="faq"><details><summary>Is an estimated 1RM accurate?</summary><p>It's usually within a few percent if you use a hard set of 2 to 10 reps. It varies from person to person and lift to lift, so treat it as a guide, not a guarantee.</p></details><details><summary>Should I test my true one-rep max?</summary><p>Most people don't need to. A true max is tiring and riskier, especially without a spotter. An estimate from a set of 3 to 8 reps is all you need to pick your training weights.</p></details><details><summary>Which formula does this calculator use?</summary><p>It uses the Epley formula: weight × (1 + reps ÷ 30). For a single rep, your max is just the weight you lifted.</p></details></div>
     <h2>Keep going</h2>
-    <div class="guide-list"><a class="guide-card" href="/en/tools/plate-calculator/"><h2>Barbell plate calculator</h2><p>Which plates to put on each side of the bar, with the plates you have.</p><span>See →</span></a><a class="guide-card" href="/en/tools/warm-up-calculator/"><h2>Warm-up sets calculator</h2><p>The warm-up sets to do before your working weight, with reps and plates.</p><span>See →</span></a><a class="guide-card" href="/en/guides/how-much-weight-to-lift/"><h2>How much weight should you lift?</h2><p>A simple method to pick your starting weights and when to go up.</p><span>See →</span></a><a class="guide-card" href="/en/tools/double-progression-calculator/"><h2>Double progression calculator</h2><p>Your weight, rep range and reps: know what to do next session.</p><span>See →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/en/tools/plate-calculator/"><h2>Barbell plate calculator</h2><p>See what to load on each side of the bar, using the plates you have.</p><span>Take a look →</span></a><a class="guide-card" href="/en/tools/warm-up-calculator/"><h2>Warm-up sets calculator</h2><p>Get the warm-up sets to do before your working weight, with reps and plates.</p><span>Take a look →</span></a><a class="guide-card" href="/en/guides/how-much-weight-to-lift/"><h2>How much weight should you lift?</h2><p>A simple way to pick your starting weights and know when to go up.</p><span>Take a look →</span></a><a class="guide-card" href="/en/tools/double-progression-calculator/"><h2>Double progression calculator</h2><p>Enter your weight, rep range and reps, and see what to do next workout.</p><span>Take a look →</span></a></div>
   </div>
 </main>
 

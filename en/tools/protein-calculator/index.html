@@ -4,8 +4,8 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Protein Calculator for Lifting, free · Kudra</title>
-<meta name="description" content="Work out your daily and per-meal protein range from body weight, goal (build, maintain, cut) and activity. In lb or kg, free, nothing to install.">
+<title>Free Protein Calculator for Lifting · Kudra</title>
+<meta name="description" content="Find out how much protein you need per day and per meal, from your body weight, goal (build, maintain, cut) and activity. Free, in lb or kg, nothing to install.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/en/tools/protein-calculator/">
 <link rel="alternate" hreflang="fr" href="https://kudra.app/outils/calculateur-proteines/">
@@ -13,22 +13,22 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Protein Calculator for Lifting, free · Kudra">
-<meta property="og:description" content="Work out your daily and per-meal protein range from body weight, goal (build, maintain, cut) and activity. In lb or kg, free, nothing to install.">
+<meta property="og:title" content="Free Protein Calculator for Lifting · Kudra">
+<meta property="og:description" content="Find out how much protein you need per day and per meal, from your body weight, goal (build, maintain, cut) and activity. Free, in lb or kg, nothing to install.">
 <meta property="og:url" content="https://kudra.app/en/tools/protein-calculator/">
 <meta property="og:image" content="https://kudra.app/assets/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kudra", "item": "https://kudra.app/"}, {"@type": "ListItem", "position": 2, "name": "Free tools", "item": "https://kudra.app/en/tools/"}, {"@type": "ListItem", "position": 3, "name": "Protein calculator", "item": "https://kudra.app/en/tools/protein-calculator/"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I aim for the top of the range?", "acceptedAnswer": {"@type": "Answer", "text": "The central target is enough in most cases. The top of the range is a margin, especially when cutting or training a lot."}}, {"@type": "Question", "name": "Does the calculator work in kilograms?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to kg: grams per kg are applied directly to your weight."}}, {"@type": "Question", "name": "Do I need protein powder?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's convenient if meals fall short, but a varied diet is usually enough."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I aim for the top of the range?", "acceptedAnswer": {"@type": "Answer", "text": "The middle target is enough for most people. The top of the range gives you some cushion, especially if you're cutting or training a lot."}}, {"@type": "Question", "name": "Does the calculator work in kg?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Switch to kg and the grams-per-kg numbers apply directly to your weight."}}, {"@type": "Question", "name": "Do I need protein powder?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's handy if your meals come up short, but a varied diet is usually enough."}}]}</script>
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <link rel="stylesheet" href="/assets/tools.css?v=2">
 <script src="/assets/nav.js?v=3" defer></script>
-<script src="/assets/tools.js?v=2" defer></script>
+<script src="/assets/tools.js?v=3" defer></script>
 </head>
 <body>
 <header class="top">
@@ -54,7 +54,7 @@
   <div class="wrap narrow">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Kudra</a> › <a href="/en/tools/">Free tools</a></nav>
     <h1>Protein calculator</h1>
-    <p class="lead-sm">Enter your weight, your goal and your activity level. You get a daily protein range, a central target, and how much to aim for at each meal.</p>
+    <p class="lead-sm">Enter your weight, your goal and how active you are. You'll get a daily protein range, a target in the middle, and how much to aim for at each meal.</p>
     <div class="tool" data-tool="protein" data-unit="lb">
       <div class="t-in">
         <div class="t-seg" role="group" aria-label="kg / lb"><button type="button" data-u="kg">kg</button><button type="button" data-u="lb">lb</button></div>
@@ -62,26 +62,26 @@
         <label class="t-f"><span>Goal</span><select id="tGoal"><option value="gain" selected>Build muscle</option><option value="keep">Maintain</option><option value="cut">Cut</option></select></label>
         <label class="t-f"><span>Activity</span><select id="tAct"><option value="low">Light</option><option value="mod" selected>Moderate (regular lifting)</option><option value="high">High</option></select></label>
         <label class="t-f"><span>Meals per day</span><select id="tMeals"><option>3</option><option selected>4</option><option>5</option></select></label>
-        <p class="t-note">Everything is calculated in this page. Nothing is sent or saved.</p>
+        <p class="t-note">All the math happens right on this page. Nothing gets sent or saved.</p>
       </div>
       <div class="t-out" id="tOut" aria-live="polite"></div>
     </div>
-    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra works out your protein for the day.</b>If you turn on nutrition, the app sets calories and macros from your profile and goal, protein included.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-proteines-en&amp;mt=8">Get Kudra free</a></div>
+    <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra sets your protein for the day.</b>If you turn on nutrition, the app sets your calories and macros, including protein, based on your profile and goal.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-proteines-en&amp;mt=8">Get Kudra free</a></div>
     <h2>Where these numbers come from</h2>
-    <p>The article on <a href="/en/blog/how-much-protein-to-build-muscle/">protein for building muscle</a> notes that a meta-analysis puts the plateau in benefits around 1.6 g per kg per day, with some people benefiting up to about 2.2 g/kg. When cutting, aim a bit higher to keep muscle, around 2.2 g/kg, as <a href="/en/features/nutrition/">nutrition in Kudra</a> does (1.8 g/kg to build muscle, 2.2 g/kg when cutting).</p>
-    <p>Maintenance sits a little lower. Activity nudges the range: a bit less if you move little, a bit more if you train a lot. These are guidelines for a healthy adult, not medical advice.</p>
+    <p>Our article on <a href="/en/blog/how-much-protein-to-build-muscle/">protein for building muscle</a> covers a meta-analysis that found the benefits level off around 1.6 g per kg per day, with some people benefiting up to about 2.2 g/kg. When you're cutting, aim a bit higher to hold on to muscle, around 2.2 g/kg. That's what <a href="/en/features/nutrition/">nutrition in Kudra</a> uses too (1.8 g/kg to build muscle, 2.2 g/kg when cutting).</p>
+    <p>For maintenance, the range is a little lower. Your activity level nudges it too, a bit down if you don't move much and a bit up if you train a lot. These are guidelines for healthy adults, not medical advice.</p>
     <h2>How to spread it out</h2>
-    <p>Rather than packing it all into one meal, aim for a protein source at each of 3 or 4 meals. The calculator splits the range by the number of meals you pick. Eggs, dairy, meat, fish, beans or tofu: a varied diet is usually enough.</p>
-    <p>If you have a lot of weight to lose, use your goal weight instead. If you have a medical condition, especially kidney disease, talk to your doctor before increasing intake.</p>
+    <p>Don't cram it all into one meal. Get some protein at each of 3 or 4 meals. The calculator splits your range across however many meals you pick. With eggs, dairy, meat, fish, beans or tofu, a varied diet is usually enough.</p>
+    <p>If you have a lot of weight to lose, use your goal weight instead. If you have a medical condition, especially kidney disease, talk to your doctor before you eat more protein.</p>
     <div class="cta-box">
-      <p><strong>Kudra calculates your daily protein based on your weight and your goal.</strong></p>
+      <p><strong>Kudra sets your daily protein based on your weight and your goal.</strong></p>
       <p class="muted">Free on iPhone and Apple Watch. No account, no ads.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-proteines-en&amp;mt=8"><img src="/assets/store/app-store-en.svg" width="180" height="60" alt="Download on the App Store"></a>
     </div>
     <h2>Frequently asked questions</h2>
-    <div class="faq"><details><summary>Should I aim for the top of the range?</summary><p>The central target is enough in most cases. The top of the range is a margin, especially when cutting or training a lot.</p></details><details><summary>Does the calculator work in kilograms?</summary><p>Yes. Switch to kg: grams per kg are applied directly to your weight.</p></details><details><summary>Do I need protein powder?</summary><p>No. It's convenient if meals fall short, but a varied diet is usually enough.</p></details></div>
+    <div class="faq"><details><summary>Should I aim for the top of the range?</summary><p>The middle target is enough for most people. The top of the range gives you some cushion, especially if you're cutting or training a lot.</p></details><details><summary>Does the calculator work in kg?</summary><p>Yes. Switch to kg and the grams-per-kg numbers apply directly to your weight.</p></details><details><summary>Do I need protein powder?</summary><p>No. It's handy if your meals come up short, but a varied diet is usually enough.</p></details></div>
     <h2>Keep going</h2>
-    <div class="guide-list"><a class="guide-card" href="/en/blog/how-much-protein-to-build-muscle/"><h2>Protein for building muscle</h2><p>How much you really need, and how to spread it without complicating meals.</p><span>See →</span></a><a class="guide-card" href="/en/features/nutrition/"><h2>Nutrition in Kudra</h2><p>Daily calories and macros, worked out for your training.</p><span>See →</span></a><a class="guide-card" href="/en/tools/weekly-sets-calculator/"><h2>Weekly sets calculator</h2><p>Compare your weekly volume with the recommended ranges.</p><span>See →</span></a><a class="guide-card" href="/en/guides/sets-per-muscle/"><h2>How many sets per muscle?</h2><p>Training volume, the other lever for building muscle.</p><span>See →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/en/blog/how-much-protein-to-build-muscle/"><h2>Protein for building muscle</h2><p>How much you really need, and how to spread it out without overcomplicating your meals.</p><span>Take a look →</span></a><a class="guide-card" href="/en/features/nutrition/"><h2>Nutrition in Kudra</h2><p>Daily calories and macros that match your training.</p><span>Take a look →</span></a><a class="guide-card" href="/en/tools/weekly-sets-calculator/"><h2>Weekly sets calculator</h2><p>See how your weekly volume compares to the recommended ranges.</p><span>Take a look →</span></a><a class="guide-card" href="/en/guides/sets-per-muscle/"><h2>How many sets per muscle?</h2><p>Training volume is the other half of building muscle.</p><span>Take a look →</span></a></div>
   </div>
 </main>
 

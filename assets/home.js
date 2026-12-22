@@ -41,10 +41,10 @@
   if (card) {
     var A = fr
       ? { k: "AUJOURD'HUI", load: "60", reps: "× 12", chip: "+1 rep", why: "Même charge : tu as fait 12, 12, 12, 11 la dernière fois. Une rep de plus sur la dernière série." }
-      : { k: "TODAY", load: "115", reps: "× 12", chip: "+1 rep", why: "Same load: you did 12, 12, 12, 11 last time. One more rep on the last set." };
+      : { k: "TODAY", load: "115", reps: "× 12", chip: "+1 rep", why: "Same weight. You got 12, 12, 12, 11 last time, so go for one more rep on your last set." };
     var B = fr
       ? { k: "LA PROCHAINE FOIS", load: "62,5", reps: "× 8", chip: "+2,5 kg", why: "Tes 4 séries ont atteint 12 reps : la charge monte de 2,5 kg. Tu repars à 8 reps." }
-      : { k: "NEXT TIME", load: "120", reps: "× 8", chip: "+5 lb", why: "All 4 sets hit 12 reps: the weight goes up 5 lb. You restart at 8 reps." };
+      : { k: "NEXT TIME", load: "120", reps: "× 8", chip: "+5 lb", why: "You hit 12 reps on all 4 sets, so you're going up 5 lb. Start back at 8 reps." };
     var pose = function (s) {
       $("#hpK").textContent = s.k; $("#hpLoad").textContent = s.load; $("#hpReps").textContent = s.reps;
       $("#hpChip").textContent = s.chip; $("#hpWhy").textContent = s.why;
@@ -71,15 +71,15 @@
       if (reps.every(function (r) { return r >= HAUT; })) {
         charge = CHARGE + PAS; cible = BAS; delta = "+" + nb(PAS) + U;
         why = fr ? "Tes 3 séries ont atteint " + HAUT + " reps : la charge monte de " + nb(PAS) + " kg. Tu repars à " + BAS + " reps."
-                 : "All 3 sets reached " + HAUT + " reps: the weight goes up " + PAS + " lb. You restart at " + BAS + " reps.";
+                 : "You hit " + HAUT + " reps on all 3 sets, so you're going up " + PAS + " lb. Start back at " + BAS + " reps.";
       } else if (min < BAS) {
         cible = BAS; delta = fr ? "Même charge" : "Same weight";
         why = fr ? "Sous la fourchette cette fois. Une séance difficile ne change rien : même charge, vise " + BAS + " reps. Si ça se répète, Kudra proposera d'alléger."
-                 : "Below the range this time. One tough workout changes nothing: same weight, aim for " + BAS + " reps. If it keeps happening, Kudra will suggest going lighter.";
+                 : "You came up short this time, and that's fine. Same weight, and aim for " + BAS + " reps. If it keeps happening, Kudra will suggest going lighter.";
       } else {
         cible = min + 1; delta = fr ? "Même charge" : "Same weight";
         why = fr ? "Pas encore " + HAUT + " partout : on garde " + nb(CHARGE) + " kg et tu vises " + cible + " reps sur ta série la plus faible (" + min + " la dernière fois)."
-                 : "Not " + HAUT + " on every set yet: you stay at " + CHARGE + " lb and aim for " + cible + " reps on your weakest set (" + min + " last time).";
+                 : "You're not at " + HAUT + " on every set yet, so stay at " + CHARGE + " lb and go for " + cible + " reps on your weakest set (you got " + min + " last time).";
       }
       var l = $("#dLoad"), txt = nb(charge);
       if (l.textContent !== txt) { l.textContent = txt; l.classList.remove("bump"); void l.offsetWidth; l.classList.add("bump"); }
