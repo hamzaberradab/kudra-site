@@ -102,6 +102,3 @@
     $("#pPrice").textContent = b.dataset.price; $("#pPer").textContent = b.dataset.per; $("#pNote").textContent = b.dataset.note;
   });
 })();
-
-/* Bandeau temporaire (16/12/2026) : app pas encore distribuée dans l'Union européenne. À retirer dès que la fiche App Store française répond. */
-(function(){if(document.documentElement.lang!=="fr")return;var t=document.querySelector("header.top");if(!t||document.getElementById("ue-info"))return;var b=document.createElement("div");b.id="ue-info";b.setAttribute("role","status");b.style.cssText="background:#C6F432;color:#0A0A0A;font-size:13.5px;line-height:1.35;font-weight:600;text-align:center;padding:8px 14px";b.textContent="Kudra arrive très bientôt en France et dans l'Union européenne. Déjà disponible au Canada, en Suisse, au Maroc, au Royaume-Uni et aux États-Unis.";t.parentNode.insertBefore(b,t);})();
