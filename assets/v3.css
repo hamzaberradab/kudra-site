@@ -431,3 +431,5 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 .a2 .ob-tab td[data-l]::before{content:attr(data-l) " "}
 }
 
+.st-cartes .mq-d{margin-top:8px;color:var(--text2);font-size:13.5px;line-height:1.45}
+.st-cartes.alt-c .mq-d{margin-top:4px}
