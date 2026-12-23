@@ -107,3 +107,8 @@
 - [For gyms and coaches](https://kudra.app/en/gyms-and-coaches/) ([Français](https://kudra.app/salles-et-coachs/)): Kudra Pro offered to gyms and coaches for testing, tracking link and QR code, no commission; no coach dashboard today.
 
 - [Your training plan in 1 minute](https://kudra.app/start/) ([Français](https://kudra.app/fr/start/)): a 5-question questionnaire (goal, experience, equipment, days, session length) that shows the same gym plan the Kudra app builds from those answers: split, weekly schedule, every workout with sets, reps and rest, optional starting weights (Epley estimate from a recent set, rounded down) and the double progression rule. Free, no email, computed in the browser.
+
+## Exercises by muscle
+
+- [Exercises by muscle](https://kudra.app/en/muscles/): 12 muscle pages (chest, back, shoulders, biceps, triceps, quads, hamstrings, glutes, abs, calves, traps, forearms), each with its exercises sorted by equipment, a sample workout, and form cues.
+- [Exercices par muscle](https://kudra.app/muscles/): the same 12 pages in French.

@@ -317,3 +317,23 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 
 @media(max-width:760px){.a2 .related li:nth-child(n+5):not(:last-child){display:none}}
 @media(max-width:345px){.mnav .lang{display:none}}
+
+/* Pages muscle */
+.mz .lead{font-size:19px;line-height:1.6;color:var(--text);margin:18px 0 6px}
+.mz .bodymap{background:radial-gradient(90% 70% at 50% 0%,rgba(198,244,50,.1),transparent 70%),#111113}
+.mz .bodymap svg{max-width:330px}
+.mz h3{font-size:19px;margin:30px 0 10px;scroll-margin-top:90px}
+.mz-saut{font-size:15px;color:var(--text2)}
+.mz-saut a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.mz-saut a:hover{text-decoration:underline}
+.mz-sec{columns:2;column-gap:28px;padding-left:20px}
+.mz-sec li{break-inside:avoid;margin:0 0 6px}
+.mz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;list-style:none;padding:0;margin:28px 0}
+.mz-grid li{margin:0}
+.mz-grid a{display:block;height:100%;border:1px solid var(--sep);border-radius:20px;background:#111113;padding:14px 16px 16px;text-decoration:none;color:var(--text);transition:transform .2s,border-color .2s}
+.mz-grid a:hover{transform:translateY(-3px);border-color:rgba(198,244,50,.5)}
+.mz-grid svg{display:block;width:100%;height:auto}
+.mz-grid b{display:block;font-family:"Kudra Display",inherit;font-size:18px;margin-top:10px}
+.mz-grid span{color:var(--text2);font-size:14px}
+@media(max-width:560px){.mz-sec{columns:1}.mz-grid{grid-template-columns:1fr 1fr;gap:10px}.mz-grid a{padding:10px 12px 14px}}
+@media(prefers-reduced-motion:reduce){.mz-grid a{transition:none}}
