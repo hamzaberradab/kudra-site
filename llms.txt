@@ -117,3 +117,11 @@
 
 - [Strength standards](https://kudra.app/en/strength-standards/): squat, bench press, and deadlift benchmarks by bodyweight, age, and sex, with a calculator. Every number is a published decile for competitive, drug-tested, raw powerlifters (van den Hoek et al., 2024, J Sci Med Sport, 809,986 competition entries). They are not norms for regular gym-goers.
 - [Standards de force](https://kudra.app/standards-de-force/): the same pages in French.
+
+## Exercises by equipment, alternatives, programs by goal
+
+- [Exercises by equipment](https://kudra.app/en/equipment/): dumbbell, barbell, cable, machine, and bodyweight exercises, each sorted by muscle with a full workout.
+- [Exercices par matériel](https://kudra.app/materiel/): the same pages in French.
+- [Exercise alternatives](https://kudra.app/en/alternatives/): what to do instead of the squat, bench press, deadlift, pull-up, leg press, leg extension, leg curl, dips, lat pulldown, hip thrust, overhead press, and barbell row, with the reason for each swap.
+- [Alternatives](https://kudra.app/alternatives/): the same pages in French.
+- Programs by goal: [muscle building](https://kudra.app/en/programs/muscle-building/), [cutting](https://kudra.app/en/programs/cutting/), [women](https://kudra.app/en/programs/women/), [over 50](https://kudra.app/en/programs/over-50/). In French: [prise de masse](https://kudra.app/programmes/prise-de-masse/), [sèche](https://kudra.app/programmes/seche/), [femme](https://kudra.app/programmes/femme/), [après 50 ans](https://kudra.app/programmes/apres-50-ans/).
