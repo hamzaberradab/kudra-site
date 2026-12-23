@@ -112,3 +112,8 @@
 
 - [Exercises by muscle](https://kudra.app/en/muscles/): 12 muscle pages (chest, back, shoulders, biceps, triceps, quads, hamstrings, glutes, abs, calves, traps, forearms), each with its exercises sorted by equipment, a sample workout, and form cues.
 - [Exercices par muscle](https://kudra.app/muscles/): the same 12 pages in French.
+
+## Strength standards
+
+- [Strength standards](https://kudra.app/en/strength-standards/): squat, bench press, and deadlift benchmarks by bodyweight, age, and sex, with a calculator. Every number is a published decile for competitive, drug-tested, raw powerlifters (van den Hoek et al., 2024, J Sci Med Sport, 809,986 competition entries). They are not norms for regular gym-goers.
+- [Standards de force](https://kudra.app/standards-de-force/): the same pages in French.
