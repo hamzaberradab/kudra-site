@@ -102,7 +102,7 @@
 
 ## About / À propos
 
-- [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who built the app (Hamza, founder and solo developer in Nice, France) and the principles it follows.
+- [About Kudra](https://kudra.app/en/about/) ([Français](https://kudra.app/a-propos/)): who built the app (Hamza, founder and solo developer based between Nice and Casablanca) and the principles it follows.
 - [For creators](https://kudra.app/en/creators/) ([Français](https://kudra.app/createurs/)): Kudra Pro offered for testing, no obligation, no paid reviews, disclosure required.
 - [For gyms and coaches](https://kudra.app/en/gyms-and-coaches/) ([Français](https://kudra.app/salles-et-coachs/)): Kudra Pro offered to gyms and coaches for testing, tracking link and QR code, no commission; no coach dashboard today.
 
