@@ -8,15 +8,15 @@
 - Over 900 exercises, starter plans for gym or home gym, warm-up and plate calculator.
 - Nutrition: daily targets, barcode scan (Open Food Facts).
 - Pounds or kilograms (US gym equipment in pounds: 45 lb bar, 5 lb steps).
-- Coach (version 2.0): explains every weight and answers questions using a numbers-only summary of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, unlimited with Pro; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
+- Coach (version 2.0): explains every weight and answers questions using a numbers-only summary of the last 8 weeks, exercise names and the user's messages, sent through Kudra's server (which stores none of it) to Claude (Anthropic); one free question a week, up to 25 a day with Pro; the pre-workout briefing and post-workout review are part of Pro, the one-sentence reason under each weight is free; can be turned off. It can adapt today's workout (place, time, a muscle to rest).
 - Kudra 12 Weeks: a complete 12-week program with a final review (first week free, then Pro).
 - Weekly challenge through Game Center (opt-in): workouts, sets and minutes, never weights.
 - New in version 2.1 (December 2026): rest time remembered per exercise, a free shareable monthly recap, swapping an exercise mid-workout for today only or for good, and rotation of isolation exercises every 2 weeks (the big lifts never change).
 - Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no ad tracking; anonymous usage statistics that can be turned off.
 
 ## Pricing
-- Free forever: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
-- Kudra Pro: €4.99 per month, €19.99 for 6 months, €29.99 per year, or €99.99 once for lifetime access (7 free days on install, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, unlimited coach questions, muscle volume, full-history stats, measurements and photos.
+- Free, with no time limit: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
+- Kudra Pro: $4.99 per month, $19.99 for 6 months, $29.99 per year, or $99.99 once for lifetime access on the U.S. App Store (€4.99, €19.99, €29.99 and €99.99 in France) (7 free days on install, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, the coach briefing and review, up to 25 coach questions a day, muscle volume, full-history stats, measurements and photos.
 
 ## Links
 - [Home (French)](https://kudra.app/fr/): presentation, features, pricing, FAQ
@@ -28,6 +28,12 @@
 - [Privacy policy](https://kudra.app/privacy/)
 - [Instagram](https://www.instagram.com/kudra.app/)
 - Contact: support@kudra.app
+
+## New pages (December 2026)
+- [AI coach](https://kudra.app/en/features/ai-coach/) ([Français](https://kudra.app/fonctionnalites/coach/)): what the coach does, what it sees, what is free and what is Pro.
+- [Kudra 12 Weeks](https://kudra.app/en/programs/kudra-12-weeks/) ([Français](https://kudra.app/programmes/kudra-12-semaines/)): the 12-week gym program in three blocks.
+- Specialization programs: [arms](https://kudra.app/en/programs/arm-specialization/), [glutes](https://kudra.app/en/programs/glute-specialization/), [bench press](https://kudra.app/en/programs/bench-press-specialization/), [back](https://kudra.app/en/programs/back-specialization/) (Français : [bras](https://kudra.app/programmes/specialisation-bras/), [fessiers](https://kudra.app/programmes/specialisation-fessiers/), [développé couché](https://kudra.app/programmes/specialisation-developpe-couche/), [dos](https://kudra.app/programmes/specialisation-dos/)).
+- Guides: [Progressive overload](https://kudra.app/en/guides/progressive-overload/), [How many reps to build muscle](https://kudra.app/en/guides/how-many-reps-to-build-muscle/), [How to warm up before lifting](https://kudra.app/en/guides/how-to-warm-up-before-lifting/) (Français : [Surcharge progressive](https://kudra.app/guides/surcharge-progressive/), [Combien de répétitions](https://kudra.app/guides/combien-de-repetitions/), [Échauffement](https://kudra.app/guides/echauffement-musculation/)).
 
 ## Guides (français)
 

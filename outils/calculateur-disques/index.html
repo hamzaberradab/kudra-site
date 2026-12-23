@@ -29,13 +29,17 @@
 <link rel="stylesheet" href="/assets/tools.css?v=2">
 <script src="/assets/nav.js?v=3" defer></script>
 <script src="/assets/tools.js?v=4" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Menu principal">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/fonctionnalites/coach/"><b>Coach IA</b><span>Il explique tes charges et ton bilan</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Apprendre</button><div class="drop"><a href="/guides/"><b>Guides</b><span>Quelle charge, quel split, les bases</span></a><a href="/exercices/"><b>Exercices</b><span>Chaque mouvement expliqué</span></a><a href="/blog/"><b>Blog</b><span>Stagnation, protéines, décharge</span></a><a href="/outils/"><b>Outils gratuits</b><span>1RM, disques, repos, protéines…</span></a><a href="/aide/"><b>Aide</b><span>Questions et contact</span></a></div></div>
       <a href="/tarifs/">Tarifs</a>
       <a class="lang" href="/en/tools/plate-calculator/" hreflang="en" lang="en">EN</a>
@@ -47,7 +51,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
+  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/fonctionnalites/coach/">Coach IA</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
 </header>
 
 <main class="page guide">
@@ -61,20 +65,20 @@
     </div>
     <div class="t-app"><img src="/assets/shots/fr/watch-serie.png" width="422" height="514" loading="lazy" alt="Série en cours sur l'Apple Watch : charge, reps et bouton Valider."><p><b>Kudra l'affiche pendant ta séance.</b>Pour chaque série, l'app t'indique les disques à charger, à côté de la charge qu'elle conseille.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-disques-fr&amp;mt=8">Télécharger gratuitement</a></div>
     <h2>Comment ça marche</h2>
-    <p>Le calculateur retire le poids de la barre, partage le reste en deux et remplit chaque côté avec le moins de disques possible, les plus lourds d'abord. Pour 100 kg avec une barre de 20 kg : 80 kg de disques, 40 kg par côté, soit un 25 et un 15 de chaque côté.</p>
+    <p>Le calculateur retire le poids de la barre, partage le reste en deux et remplit chaque côté avec le moins de disques possible, les plus lourds d'abord. Pour 100 kg avec une barre de 20 kg : 80 kg de disques, 40 kg par côté, soit un 25 et un 15 de chaque côté.</p>
     <p>Décoche les disques que tu n'as pas. Si la charge exacte est impossible, tu obtiens la charge la plus proche en dessous, et ce qu'il manque.</p>
     <h2>Barres et disques</h2>
     <p>Une barre olympique standard pèse 20 kg. Beaucoup de salles ont aussi une barre de 15 kg, et des barres techniques d'environ 10 kg. En cas de doute, le poids est en général gravé au bout de la barre.</p>
     <p>Place les disques les plus lourds vers l'intérieur et mets toujours les colliers. À la maison avec peu de disques, les petits disques de 1,25 kg font la différence entre progresser et rester bloqué.</p>
     <div class="cta-box">
       <p><strong>Kudra l'affiche pendant ta séance.</strong></p>
-      <p class="muted">Gratuit sur iPhone et Apple Watch. Sans compte, sans pub.</p>
+      <p class="muted">Gratuit sur iPhone et Apple Watch. Sans compte, sans publicité.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-disques-fr&amp;mt=8"><img src="/assets/store/app-store-fr.svg" width="180" height="60" alt="Télécharger dans l'App Store"></a>
     </div>
     <h2>Questions fréquentes</h2>
-    <div class="faq"><details><summary>La charge inclut-elle la barre ?</summary><p>Oui. Tu indiques la charge totale, barre comprise, et le calculateur donne les disques pour chaque côté.</p></details><details><summary>Et si la charge exacte est impossible ?</summary><p>Le calculateur donne la charge la plus proche sans dépasser, et t'indique ce qu'il manque. Des disques plus petits règlent la plupart des écarts.</p></details><details><summary>Ça marche aussi en livres ?</summary><p>Oui. Passe en lb pour avoir une barre de 45 lb et des disques de 45, 35, 25, 10, 5 et 2,5 lb.</p></details></div>
+    <div class="faq"><details><summary>La charge inclut-elle la barre ?</summary><p>Oui. Tu indiques la charge totale, barre comprise, et le calculateur donne les disques pour chaque côté.</p></details><details><summary>Et si la charge exacte est impossible ?</summary><p>Le calculateur donne la charge la plus proche sans dépasser, et t'indique ce qu'il manque. Des disques plus petits règlent la plupart des écarts.</p></details><details><summary>Ça marche aussi en livres ?</summary><p>Oui. Passe en lb pour avoir une barre de 45 lb et des disques de 45, 35, 25, 10, 5 et 2,5 lb.</p></details></div>
     <h2>Pour aller plus loin</h2>
-    <div class="guide-list"><a class="guide-card" href="/outils/calculateur-1rm/"><h2>Calculateur de 1RM</h2><p>Estime ton max à partir de n'importe quelle série, et obtiens la charge pour chaque intensité.</p><span>Voir →</span></a><a class="guide-card" href="/outils/calculateur-echauffement/"><h2>Calculateur d'échauffement</h2><p>Les séries d'échauffement à faire avant ta charge de travail, avec les reps et les disques.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/echauffement-et-disques/"><h2>Échauffement et disques dans Kudra</h2><p>Tes séries d'échauffement et les disques à charger, calculés pendant ta séance.</p><span>Voir →</span></a><a class="guide-card" href="/outils/calculateur-double-progression/"><h2>Calculateur de double progression</h2><p>Ta charge, ta fourchette et tes reps : sache quoi faire à la prochaine séance.</p><span>Voir →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/outils/calculateur-1rm/"><h2>Calculateur de 1RM</h2><p>Estime ton max à partir de n'importe quelle série, et obtiens la charge pour chaque intensité.</p><span>Voir →</span></a><a class="guide-card" href="/outils/calculateur-echauffement/"><h2>Calculateur d'échauffement</h2><p>Les séries d'échauffement à faire avant ta charge de travail, avec les reps et les disques.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/echauffement-et-disques/"><h2>Échauffement et disques dans Kudra</h2><p>Tes séries d'échauffement et les disques à charger, calculés pendant ta séance.</p><span>Voir →</span></a><a class="guide-card" href="/outils/calculateur-double-progression/"><h2>Calculateur de double progression</h2><p>Indique ta charge, ta fourchette et tes reps : tu sais quoi faire à la prochaine séance.</p><span>Voir →</span></a></div>
   </div>
 </main>
 
@@ -82,7 +86,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>L'app de musculation qui te dit quoi soulever, et pourquoi.</p></div>
-      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
+      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/fonctionnalites/coach/">Coach IA</a></li><li><a href="/programmes/kudra-12-semaines/">Kudra 12 semaines</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
       <div><h4>Apprendre</h4><ul><li><a href="/guides/">Guides</a></li><li><a href="/blog/">Blog</a></li><li><a href="/exercices/">Exercices</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/comparatifs/">Comparatifs</a></li><li><a href="/usages/">Selon ton besoin</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/aide/">Aide et contact</a></li><li><a href="/createurs/">Créateurs</a></li><li><a href="/salles-et-coachs/">Salles et coachs</a></li><li><a href="/presse/">Presse</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/en/tools/plate-calculator/" hreflang="en" lang="en">English</a></li></ul></div>
     </div>

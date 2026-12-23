@@ -64,7 +64,7 @@
   };
   var RANGES = { beg: [6, 10], mid: [10, 15], adv: [15, 20] };
 
-  var rest = { total: 90, left: 90, run: false, id: null, done: false };
+  var rest = { total: 90, left: 90, run: false, id: null, done: false, end: 0 };
   var fmt = function (s) {
     s = Math.max(0, Math.round(s));
     var m = Math.floor(s / 60), r = s % 60;
@@ -82,20 +82,23 @@
   };
   var restShow = function () {
     var out = $("#tOut"); if (!out) return;
-    var k = rest.done ? (fr ? "REPOS TERMINÉ" : "REST OVER") : (rest.run ? (fr ? "REPOS EN COURS" : "RESTING") : (fr ? "PRÊT" : "READY"));
+    var k = rest.done ? (fr ? "REPOS TERMINÉ" : "TIME'S UP") : (rest.run ? (fr ? "REPOS EN COURS" : "RESTING") : (fr ? "PRÊT" : "READY"));
     out.classList.toggle("t-done", rest.done);
     out.innerHTML = '<p class="t-k">' + k + '</p><p class="t-big t-clock"><b>' + fmt(rest.left) + "</b></p>" +
-      (rest.done ? msg(fr ? "C'est le moment de reprendre. Respire, puis lance ta série." : "Time to go again. Breathe, then start your set.") : msg(fr ? "Démarre le chrono après ta série. Tu peux ajouter 15 s si tu as besoin d'un peu plus." : "Start the timer after your set. Add 15 s if you need more time."));
+      (rest.done ? msg(fr ? "C'est le moment de reprendre. Respire, puis lance ta série." : "Time to go again. Breathe, then start your set.") : msg(fr ? "Démarre le chrono après ta série. Tu peux ajouter 15 s si tu as besoin d'un peu plus." : "Start the timer after your set. Add 15 seconds if you need more."));
   };
-  var restTick = function () {
-    rest.left -= 0.25;
+  // Le temps restant vient de l'heure de fin (Date.now), pas d'un compteur :
+  // il reste juste même si le navigateur ralentit les minuteries d'un onglet en arrière-plan.
+  var restSync = function () {
+    if (!rest.run) return;
+    rest.left = (rest.end - Date.now()) / 1000;
     if (rest.left <= 0) {
       rest.left = 0; rest.run = false; rest.done = true;
       if (rest.id) { clearInterval(rest.id); rest.id = null; }
       beep();
     }
-    restShow();
   };
+  var restTick = function () { restSync(); restShow(); };
   var restSet = function (sec) {
     rest.total = sec; rest.left = sec; rest.done = false;
     if (rest.run) { rest.run = false; if (rest.id) { clearInterval(rest.id); rest.id = null; } }
@@ -110,7 +113,7 @@
       var max = r === 1 ? w : w * (1 + r / 30), p = unit === "kg" ? 0.5 : 1;
       var rows = [100, 95, 90, 85, 80, 75, 70, 65, 60].map(function (pc) {
         var reps = pc === 100 ? 1 : Math.round(30 * (100 / pc - 1));
-        return "<tr><td>" + pc + " %</td><td><b>" + nb(arrondi(max * pc / 100, p)) + "</b> " + unit + "</td><td>" + (pc === 100 ? "1" : "≈ " + reps) + "</td></tr>";
+        return "<tr><td>" + pc + (fr ? " %" : "%") + "</td><td><b>" + nb(arrondi(max * pc / 100, p)) + "</b> " + unit + "</td><td>" + (pc === 100 ? "1" : "≈ " + reps) + "</td></tr>";
       }).join("");
       out.innerHTML = '<p class="t-k">' + (fr ? "TON 1RM ESTIMÉ" : "YOUR ESTIMATED 1RM") + '</p><p class="t-big"><b>' + nb(arrondi(max, p)) + "</b><i>" + unit + "</i></p>" +
         (r > 10 ? msg(fr ? "Au-delà de 10 reps, l'estimation devient moins fiable. Refais le calcul avec une série plus lourde si tu peux." : "Above 10 reps, the estimate gets less accurate. Try again with a heavier set if you can.") : "") +
@@ -126,7 +129,7 @@
       var ecart = Math.round((t - c.total) * 100) / 100;
       out.innerHTML = '<p class="t-k">' + (fr ? "PAR CÔTÉ" : "PER SIDE") + '</p><p class="t-big t-mid"><b>' + txt + "</b>" + (c.liste.length ? "<i>" + unit + "</i>" : "") + "</p>" + dessin(c.liste) +
         '<p class="t-sum">' + (fr ? "Total sur la barre : " : "Total on the bar: ") + "<b>" + nb(c.total) + " " + unit + "</b> (" + (fr ? "barre de " : "bar ") + nb(bar) + " " + unit + ")</p>" +
-        (ecart > 0 ? msg(fr ? "Impossible d'obtenir exactement " + nb(t) + " " + unit + " avec ces disques : il manque " + nb(ecart) + " " + unit + ". C'est la charge la plus proche sans dépasser." : "You can't load exactly " + nb(t) + " " + unit + " with these plates: this is " + nb(ecart) + " " + unit + " short, the closest without going over.") : "");
+        (ecart > 0 ? msg(fr ? "Impossible d'obtenir exactement " + nb(t) + " " + unit + " avec ces disques : il manque " + nb(ecart) + " " + unit + ". C'est la charge la plus proche sans dépasser." : "You can't load exactly " + nb(t) + " " + unit + " with these plates. This is the closest you can get without going over, " + nb(ecart) + " " + unit + " short.") : "");
     },
     // Séries d'échauffement
     "warmup": function () {
@@ -143,7 +146,7 @@
       if (!n) { out.innerHTML = msg(fr ? "À cette charge, quelques reps légères suffisent : pas besoin de montée progressive." : "At this weight, a few easy reps are all you need. No need to ramp up."); return; }
       rows += '<tr class="t-work"><td>→</td><td><b>' + nb(w) + "</b> " + unit + "</td><td>" + (fr ? "ta série" : "your set") + '</td><td class="t-dim">' + (charger(w, bar, PLATES[unit]).liste.map(nb).join(" + ") || "") + "</td></tr>";
       out.innerHTML = '<p class="t-k">' + (fr ? "TON ÉCHAUFFEMENT" : "YOUR WARM-UP") + '</p><table class="t-tab"><thead><tr><th>#</th><th>' + (fr ? "Charge" : "Weight") + "</th><th>Reps</th><th>" + (fr ? "Disques par côté" : "Plates per side") + "</th></tr></thead><tbody>" + rows + "</tbody></table>" +
-        '<p class="t-sum">' + (fr ? "Repos court entre les séries d'échauffement (30 à 60 s), puis 2 à 3 minutes avant ta première vraie série." : "Short rest between warm-up sets (30 to 60 s), then 2 to 3 minutes before your first real set.") + "</p>";
+        '<p class="t-sum">' + (fr ? "Repos court entre les séries d'échauffement (30 à 60 s), puis 2 à 3 minutes avant ta première vraie série." : "Short rest between warm-up sets (30 to 60 seconds), then 2 to 3 minutes before your first real set.") + "</p>";
     },
     // Double progression
     "double": function () {
@@ -161,7 +164,7 @@
         if (!(r >= 0) || r !== Math.round(r) || r > 50) { out.innerHTML = msg(fr ? "Indique les reps de chaque série (entre 0 et 50)." : "Enter the reps for each set (between 0 and 50)."); return; }
         reps.push(r);
       }
-      if (!(S > 0)) { out.innerHTML = msg(fr ? "Indique un pas de charge supérieur à 0." : "Enter a weight step greater than 0."); return; }
+      if (!(S > 0)) { out.innerHTML = msg(fr ? "Indique un palier supérieur à 0." : "Enter a weight jump greater than 0."); return; }
       var m = Math.min.apply(null, reps), prevRow = $("#tPrevRow"), prev = $("#tPrev") && $("#tPrev").checked;
       if (prevRow) prevRow.hidden = !(m < lo);
       var W2 = W, cibles = reps.slice(), k, sum, why, note = "", nWeak = 0;
@@ -173,15 +176,15 @@
         k = fr ? "PROCHAINE SÉANCE · ON MONTE" : "NEXT WORKOUT · GO UP";
         sum = fr ? "Vise " + lo + " reps sur chaque série." : "Aim for " + lo + " reps on every set.";
         why = two
-          ? (fr ? "Toutes tes séries dépassent largement " + hi + " : la charge était trop légère. On peut monter de deux pas (+" + nb(2 * S) + " " + unit + ")." : "Every set clearly beat " + hi + ": the weight was too light. You can go up two steps (+" + nb(2 * S) + " " + unit + ").")
-          : (fr ? "Tu as tout validé : toutes tes séries ont atteint " + hi + ". On monte de " + nb(S) + " " + unit + " et on repart du bas de la fourchette." : "You did it. Every set hit " + hi + ". Add " + nb(S) + " " + unit + " and start again from the bottom of the range.");
-        if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to the closest weight you can load.";
+          ? (fr ? "Toutes tes séries dépassent largement " + hi + " : la charge était trop légère. Tu peux monter de deux paliers (+" + nb(2 * S) + " " + unit + ")." : "Every set went well past " + hi + ", so the weight was too light. Go up two jumps (+" + nb(2 * S) + " " + unit + ").")
+          : (fr ? "Tu as tout validé : toutes tes séries ont atteint " + hi + ". Monte de " + nb(S) + " " + unit + " et repars du bas de la fourchette." : "You did it. Every set hit " + hi + ". Add " + nb(S) + " " + unit + " and start again from the bottom of the range.");
+        if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à la charge que tu peux réellement mettre." : "Round to the closest weight you can load.";
       } else if (m < lo) {
         if (!prev) {
           cibles = reps.map(function (x) { return Math.max(x, lo); });
           k = fr ? "PROCHAINE SÉANCE · ON STABILISE" : "NEXT WORKOUT · STAY PUT";
           sum = fr ? "Vise au moins " + lo + " reps sur chaque série : " + join(cibles) + "." : "Aim for at least " + lo + " reps on every set: " + join(cibles) + ".";
-          why = fr ? "Une séance sous le bas de la fourchette, ça arrive à tout le monde. Garde la charge et reviens dans la fourchette." : "Everyone has an off day. Keep the same weight and get back into your range.";
+          why = fr ? "Une séance en dessous de la fourchette, ça arrive à tout le monde. Garde la charge et reviens dans la fourchette." : "Everyone has an off day. Keep the same weight and get back into your range.";
         } else {
           var far = m <= lo - 3;
           W2 = arrondi(W * (far ? 0.9 : 0.95), p);
@@ -189,8 +192,8 @@
           cibles = reps.map(function () { return lo; });
           k = fr ? "PROCHAINE SÉANCE · ON ALLÈGE" : "NEXT WORKOUT · GO LIGHTER";
           sum = fr ? "Vise " + lo + " reps sur chaque série." : "Aim for " + lo + " reps on every set.";
-          why = fr ? "Deux séances de suite sous le bas à la même charge : on baisse d'environ 5 % (10 % si très loin) et on repart du bas." : "You came up short two workouts in a row at the same weight. Drop about 5% (10% if you were way off) and start back at the bottom of the range.";
-          if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à ce que ton matériel permet." : "Round to the closest weight you can load.";
+          why = fr ? "Deux séances de suite en dessous de la fourchette avec la même charge : baisse d'environ 5 % (10 % si tu en es très loin) et repars du bas de la fourchette." : "You came up short two workouts in a row at the same weight. Drop about 5% (10% if you were way off) and start back at the bottom of the range.";
+          if (Math.abs(W2 / S - Math.round(W2 / S)) > 1e-6) note = fr ? "Arrondis à la charge que tu peux réellement mettre." : "Round to the closest weight you can load.";
         }
       } else {
         var weakest = Infinity;
@@ -263,12 +266,12 @@
         });
       }
       var any = MUSCLES.some(function (m) { return tot[m[0]] > 0; });
-      if (!any) { out.innerHTML = msg(fr ? "Indique tes séries de la semaine, ou choisis un preset." : "Enter your weekly sets, or pick a preset."); return; }
+      if (!any) { out.innerHTML = msg(fr ? "Indique tes séries de la semaine, ou choisis un exemple." : "Enter your weekly sets, or pick a preset."); return; }
       var rows = MUSCLES.map(function (m) {
         var n = Math.round(tot[m[0]] * 10) / 10, st, lab;
-        if (n === 0) { st = "t-dim"; lab = fr ? "—" : "—"; }
+        if (n === 0) { st = "t-dim"; lab = fr ? "—" : "n/a"; }
         else if (n < rg[0]) { st = ""; lab = fr ? "sous la fourchette" : "below the range"; }
-        else if (n > rg[1]) { st = ""; lab = fr ? "au-dessus" : "above"; }
+        else if (n > rg[1]) { st = ""; lab = fr ? "au-dessus de la fourchette" : "above the range"; }
         else { st = "t-work"; lab = fr ? "dans la fourchette" : "in the range"; }
         return '<tr class="' + st + '"><td>' + m[1] + "</td><td><b>" + nb(n) + "</b></td><td>" + rg[0] + "–" + rg[1] + '</td><td class="t-dim">' + lab + "</td></tr>";
       }).join("");
@@ -294,9 +297,9 @@
       var gLo = Math.round(kg * lo), gHi = Math.round(kg * hi), gMid = Math.round(kg * mid);
       var perLo = Math.round(gLo / meals), perHi = Math.round(gHi / meals);
       out.innerHTML = '<p class="t-k">' + (fr ? "PROTÉINES PAR JOUR" : "PROTEIN PER DAY") + '</p><p class="t-big t-mid"><b>' + gLo + "–" + gHi + "</b><i>g</i></p>" +
-        '<p class="t-sum">' + (fr ? "Repère central : " : "Target: ") + "<b>" + gMid + " g</b> (" + nb(mid) + " g/kg). " +
+        '<p class="t-sum">' + (fr ? "Repère central : " : "Target: ") + "<b>" + gMid + " g</b> (" + (unit === "lb" ? nb(Math.round(mid * 0.45359237 * 100) / 100) + (fr ? " g/lb, " : " g per lb, ") : "") + nb(mid) + " g/kg). " +
         (fr ? "Par repas, sur " + meals + " repas : " : "Per meal, over " + meals + " meals: ") + "<b>" + perLo + "–" + perHi + " g</b>.</p>" +
-        msg(fr ? "La recherche situe le plateau des bénéfices autour de 1,6 g/kg. En sèche, on vise un peu plus haut (environ 2,2 g/kg), comme dans Kudra." : "Research shows the benefits level off around 1.6 g/kg. If you're cutting, go a little higher (about 2.2 g/kg), like Kudra does.") +
+        msg(fr ? "La recherche situe le plateau des bénéfices autour de 1,6 g/kg. En sèche, on vise un peu plus haut (environ 2,2 g/kg), comme dans Kudra." : (unit === "lb" ? "Research shows the benefits level off around 0.7 g per pound of body weight (1.6 g/kg). If you're cutting, go a little higher, about 1 g per pound (2.2 g/kg), like Kudra does." : "Research shows the benefits level off around 1.6 g/kg. If you're cutting, go a little higher (about 2.2 g/kg), like Kudra does.")) +
         msg(fr ? "Repères pour un adulte en bonne santé. En cas de surpoids important, base-toi plutôt sur ton poids cible." : "These are guidelines for healthy adults. If you have a lot of weight to lose, use your goal weight instead.");
     }
   };
@@ -332,16 +335,23 @@
     if (startBtn) startBtn.addEventListener("click", function () {
       if (rest.done || rest.left <= 0) rest.left = rest.total;
       rest.done = false; rest.run = true;
+      rest.end = Date.now() + rest.left * 1000;
       if (rest.id) clearInterval(rest.id);
       rest.id = setInterval(restTick, 250);
       restShow();
     });
     if (pauseBtn) pauseBtn.addEventListener("click", function () {
+      restSync();
       rest.run = false; if (rest.id) { clearInterval(rest.id); rest.id = null; } restShow();
     });
     if (plusBtn) plusBtn.addEventListener("click", function () {
-      rest.left += 15; rest.done = false; restShow();
+      restSync();
+      rest.left += 15; rest.done = false;
+      if (rest.run) rest.end += 15000;
+      restShow();
     });
+    // Au retour sur l'onglet, on recale tout de suite l'affichage sur l'heure.
+    document.addEventListener("visibilitychange", function () { if (!document.hidden && rest.run) restTick(); });
     if (resetBtn) resetBtn.addEventListener("click", function () { restSet(rest.total); });
     if ($("#tCustom")) $("#tCustom").addEventListener("input", function () {
       var c = val($("#tCustom")); if (c > 0) restSet(Math.min(600, Math.round(c)));

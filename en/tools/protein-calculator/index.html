@@ -4,7 +4,7 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Protein Calculator for Lifting · Kudra</title>
+<title>Protein Calculator for Muscle Gain (Free) · Kudra</title>
 <meta name="description" content="Find out how much protein you need per day and per meal, from your body weight, goal (build, maintain, cut) and activity. Free, in lb or kg, nothing to install.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/en/tools/protein-calculator/">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Protein Calculator for Lifting · Kudra">
+<meta property="og:title" content="Protein Calculator for Muscle Gain (Free) · Kudra">
 <meta property="og:description" content="Find out how much protein you need per day and per meal, from your body weight, goal (build, maintain, cut) and activity. Free, in lb or kg, nothing to install.">
 <meta property="og:url" content="https://kudra.app/en/tools/protein-calculator/">
 <meta property="og:image" content="https://kudra.app/assets/og-en.jpg">
@@ -29,13 +29,17 @@
 <link rel="stylesheet" href="/assets/tools.css?v=2">
 <script src="/assets/nav.js?v=3" defer></script>
 <script src="/assets/tools.js?v=4" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Main">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/features/ai-coach/"><b>AI coach</b><span>Explains your weights and your recap</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Learn</button><div class="drop"><a href="/en/guides/"><b>Guides</b><span>How much to lift, splits, basics</span></a><a href="/en/exercises/"><b>Exercise library</b><span>Every lift, with form cues</span></a><a href="/en/blog/"><b>Blog</b><span>Plateaus, protein, deloads</span></a><a href="/en/tools/"><b>Free tools</b><span>1RM, plates, rest, protein…</span></a><a href="/support/"><b>Support</b><span>Help and contact</span></a></div></div>
       <a href="/en/pricing/">Pricing</a>
       <a class="lang" href="/outils/calculateur-proteines/" hreflang="fr" lang="fr">FR</a>
@@ -47,7 +51,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
+  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/features/ai-coach/">AI coach</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
 </header>
 
 <main class="page guide">
@@ -68,7 +72,7 @@
     </div>
     <div class="t-app"><img src="/assets/shots/en/watch-serie.png" width="422" height="514" loading="lazy" alt="Set in progress on Apple Watch: weight, reps and the Log set button."><p><b>Kudra sets your protein for the day.</b>If you turn on nutrition, the app sets your calories and macros, including protein, based on your profile and goal.</p><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=outil-proteines-en&amp;mt=8">Get Kudra free</a></div>
     <h2>Where these numbers come from</h2>
-    <p>Our article on <a href="/en/blog/how-much-protein-to-build-muscle/">protein for building muscle</a> covers a meta-analysis that found the benefits level off around 1.6 g per kg per day, with some people benefiting up to about 2.2 g/kg. When you're cutting, aim a bit higher to hold on to muscle, around 2.2 g/kg. That's what <a href="/en/features/nutrition/">nutrition in Kudra</a> uses too (1.8 g/kg to build muscle, 2.2 g/kg when cutting).</p>
+    <p>Our article on <a href="/en/blog/how-much-protein-to-build-muscle/">protein for building muscle</a> covers a meta-analysis that found the benefits level off around 0.7 g per pound of body weight per day (1.6 g/kg), with some people benefiting up to about 1 g per pound (2.2 g/kg). When you're cutting, aim a bit higher to hold on to muscle, around 1 g per pound. That's what <a href="/en/features/nutrition/">nutrition in Kudra</a> uses too (about 0.8 g per pound to build muscle, 1 g per pound when cutting).</p>
     <p>For maintenance, the range is a little lower. Your activity level nudges it too, a bit down if you don't move much and a bit up if you train a lot. These are guidelines for healthy adults, not medical advice.</p>
     <h2>How to spread it out</h2>
     <p>Don't cram it all into one meal. Get some protein at each of 3 or 4 meals. The calculator splits your range across however many meals you pick. With eggs, dairy, meat, fish, beans or tofu, a varied diet is usually enough.</p>
@@ -89,7 +93,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>The strength app that tells you what to lift, and why.</p></div>
-      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/features/ai-coach/">AI coach</a></li><li><a href="/en/programs/kudra-12-weeks/">Kudra 12 Weeks</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
       <div><h4>Learn</h4><ul><li><a href="/en/guides/">Guides</a></li><li><a href="/en/blog/">Blog</a></li><li><a href="/en/exercises/">Exercise library</a></li><li><a href="/en/tools/">Free tools</a></li><li><a href="/en/compare/">Comparisons</a></li><li><a href="/en/use-cases/">Use cases</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/en/about/">About</a></li><li><a href="/support/">Support and contact</a></li><li><a href="/en/creators/">Creators</a></li><li><a href="/en/gyms-and-coaches/">Gyms and coaches</a></li><li><a href="/en/press/">Press</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/legal/">Legal notice</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/outils/calculateur-proteines/" hreflang="fr" lang="fr">Français</a></li></ul></div>
     </div>

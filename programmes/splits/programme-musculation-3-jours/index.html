@@ -28,13 +28,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Menu principal">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/fonctionnalites/coach/"><b>Coach IA</b><span>Il explique tes charges et ton bilan</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Apprendre</button><div class="drop"><a href="/guides/"><b>Guides</b><span>Quelle charge, quel split, les bases</span></a><a href="/exercices/"><b>Exercices</b><span>Chaque mouvement expliqué</span></a><a href="/blog/"><b>Blog</b><span>Stagnation, protéines, décharge</span></a><a href="/outils/"><b>Outils gratuits</b><span>Calculateurs 1RM, disques, échauffement</span></a><a href="/aide/"><b>Aide</b><span>Questions et contact</span></a></div></div>
       <a href="/tarifs/">Tarifs</a>
       <a class="lang" href="/en/programs/splits/3-day-workout-split/" hreflang="en" lang="en">EN</a>
@@ -46,7 +50,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
+  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/fonctionnalites/coach/">Coach IA</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
 </header>
 
 <main class="page guide a2">
@@ -54,17 +58,17 @@
     <nav class="crumbs" aria-label="Fil d&#39;Ariane"><a href="/fr/">Kudra</a> › <a href="/programmes/">Programmes</a> › <a href="/programmes/splits/">Splits</a></nav>
     <p class="kick">PROGRAMME</p>
     <h1>Programme de musculation sur 3 jours par semaine</h1>
-    <p class="updated">Par Hamza, créateur de Kudra · 14 décembre 2026</p>
-    <p class="lead-sm">Trois jours, c'est le format le plus populaire, et pour cause : assez pour progresser vite, assez peu pour garder une vie à côté. Trois découpages tiennent la route.</p>
+    <p class="updated">Par Hamza, fondateur de Kudra · 14 décembre 2026</p>
+    <p class="lead-sm">Trois jours, c'est le format le plus populaire, et pour cause : assez pour progresser vite, assez peu pour garder une vie à côté. Trois découpages tiennent la route.</p>
     <aside class="app-band"><img src="/assets/icon-192.png" width="44" height="44" alt=""><div><b>Kudra · Ta prochaine charge, calculée</b><span>Gratuit sur iPhone et Apple Watch. Chaque charge expliquée en une phrase.</span></div><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-fr&amp;mt=8">Télécharger gratuitement</a></aside>
     <h2>Les options</h2>
     <div class="table-scroll"><table class="facts-table"><tr><th>Découpage</th><th>Chaque muscle</th><th>Pour qui</th><th>Dans Kudra</th></tr><tr><td><a href="/programmes/full-body-debutant/">Full body</a></td><td>3 fois</td><td>Débutants</td><td>Gratuit</td></tr><tr><td><a href="/programmes/haut-bas-full-body/">Haut / bas / full body</a></td><td>2 fois</td><td>Intermédiaires</td><td>Pro</td></tr><tr><td><a href="/programmes/push-pull-legs/">Push / pull / legs</a></td><td>1 fois</td><td>Intermédiaires qui aiment ce format</td><td>Pro</td></tr></table></div>
-    <h2>Semaine type : Full body</h2>
+    <h2>Semaine type : Full body</h2>
     <div class="table-scroll"><table class="facts-table"><tr><th>Jour</th><th>Séance</th></tr><tr><td>Lundi</td><td>Full body A</td></tr><tr><td>Mercredi</td><td>Full body B</td></tr><tr><td>Vendredi</td><td>Full body A</td></tr></table></div>
-    <h2>Semaine type : Haut / bas / full body</h2>
+    <h2>Semaine type : Haut / bas / full body</h2>
     <div class="table-scroll"><table class="facts-table"><tr><th>Jour</th><th>Séance</th></tr><tr><td>Lundi</td><td>Haut du corps</td></tr><tr><td>Mercredi</td><td>Bas du corps</td></tr><tr><td>Vendredi</td><td>Full body</td></tr></table></div>
     <h2>Conseils</h2>
-    <ul><li><strong>Un jour de repos entre deux séances</strong>, surtout en full body.</li><li><strong>Débutant</strong> : le full body, 8 à 12 semaines au moins.</li><li><strong>Intermédiaire</strong> : le haut / bas / full body garde deux passages par muscle tout en variant les séances.</li><li><strong>Le PPL sur 3 jours</strong> ne travaille chaque muscle qu'une fois : il marche, mais compense avec assez de séries.</li></ul>
+    <ul><li><strong>Un jour de repos entre deux séances</strong>, surtout en full body.</li><li><strong>Débutant</strong> : le full body, 8 à 12 semaines au moins.</li><li><strong>Intermédiaire</strong> : le haut / bas / full body garde deux passages par muscle tout en variant les séances.</li><li><strong>Le PPL sur 3 jours</strong> ne travaille chaque muscle qu'une fois par semaine. Il marche, à condition de faire assez de séries à chaque séance.</li></ul>
     <div class="tldr"><p><strong>Dans Kudra</strong></p><p>Le <a href="/programmes/full-body-debutant/">Full body débutant</a> sur 3 jours est gratuit, en version salle ou home gym. Le haut / bas / full body et le push / pull / legs sont dans Pro.</p></div>
     <div class="cta-box">
       <p><strong>Kudra place tes séances sur tes jours et calcule chaque charge.</strong></p>
@@ -74,8 +78,8 @@
     <h2>Sources</h2>
     <ul class="sources"><li>Schoenfeld B. J., Ogborn D., Krieger J. W. (2016). <em>Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis.</em> Sports Medicine, 46(11).</li><li>Schoenfeld B. J., Ogborn D., Krieger J. W. (2017). <em>Dose-response relationship between weekly resistance training volume and increases in muscle mass.</em> Journal of Sports Sciences, 35(11).</li></ul>
     <h2>Questions fréquentes</h2>
-    <div class="faq"><details><summary>Lundi, mercredi, vendredi obligatoirement ?</summary><p>Non : n'importe quels 3 jours, tant qu'il y a un jour de repos entre deux full body.</p></details><details><summary>Full body ou PPL sur 3 jours ?</summary><p>Pour débuter, le full body. Ensuite, un haut / bas / full body travaille chaque muscle plus souvent qu'un PPL sur 3 jours.</p></details></div>
-    <div class="related"><h2>Autres découpages</h2><ul><li><a href="/programmes/splits/arnold-split/">Arnold split : le programme sur 6 jours</a></li><li><a href="/programmes/splits/split-un-muscle-par-jour/">Le split « un muscle par jour » (bro split)</a></li><li><a href="/programmes/splits/push-pull-legs-6-jours/">Push / pull / legs sur 6 jours</a></li><li><a href="/programmes/splits/powerbuilding/">Powerbuilding : force et muscle sur 4 jours</a></li><li><a href="/programmes/splits/programme-musculation-2-jours/">Programme de musculation sur 2 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-4-jours/">Programme de musculation sur 4 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-5-jours/">Programme de musculation sur 5 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-6-jours/">Programme de musculation sur 6 jours par semaine</a></li></ul></div>
+    <div class="faq"><details><summary>Lundi, mercredi, vendredi obligatoirement ?</summary><p>Non : n'importe quels 3 jours, tant qu'il y a un jour de repos entre deux full body.</p></details><details><summary>Full body ou PPL sur 3 jours ?</summary><p>Pour débuter, le full body. Ensuite, un haut / bas / full body travaille chaque muscle plus souvent qu'un PPL sur 3 jours.</p></details></div>
+    <div class="related"><h2>Autres découpages</h2><ul><li><a href="/programmes/splits/arnold-split/">Arnold split : le programme sur 6 jours</a></li><li><a href="/programmes/splits/split-un-muscle-par-jour/">Le split « un muscle par jour » (bro split)</a></li><li><a href="/programmes/splits/push-pull-legs-6-jours/">Push / pull / legs sur 6 jours</a></li><li><a href="/programmes/splits/powerbuilding/">Powerbuilding : force et muscle sur 4 jours</a></li><li><a href="/programmes/splits/programme-musculation-2-jours/">Programme de musculation sur 2 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-4-jours/">Programme de musculation sur 4 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-5-jours/">Programme de musculation sur 5 jours par semaine</a></li><li><a href="/programmes/splits/programme-musculation-6-jours/">Programme de musculation sur 6 jours par semaine</a></li></ul></div>
   </div>
 </main>
 
@@ -83,7 +87,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>L'app de musculation qui te dit quoi soulever, et pourquoi.</p></div>
-      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
+      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/fonctionnalites/coach/">Coach IA</a></li><li><a href="/programmes/kudra-12-semaines/">Kudra 12 semaines</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
       <div><h4>Apprendre</h4><ul><li><a href="/guides/">Guides</a></li><li><a href="/blog/">Blog</a></li><li><a href="/exercices/">Exercices</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/comparatifs/">Comparatifs</a></li><li><a href="/usages/">Selon ton besoin</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/aide/">Aide et contact</a></li><li><a href="/createurs/">Créateurs</a></li><li><a href="/salles-et-coachs/">Salles et coachs</a></li><li><a href="/presse/">Presse</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/en/programs/splits/3-day-workout-split/" hreflang="en" lang="en">English</a></li></ul></div>
     </div>

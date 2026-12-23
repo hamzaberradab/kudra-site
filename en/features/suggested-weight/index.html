@@ -4,8 +4,8 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Suggested weight, explained · Kudra</title>
-<meta name="description" content="Kudra uses your own workouts to set your next weight and explains why in one sentence. Free on iPhone and Apple Watch.">
+<title>What weight to lift next, with the reason · Kudra</title>
+<meta name="description" content="Kudra uses your own workouts to set your next weight and reps, and explains why in one sentence. No guessing. Free on iPhone and Apple Watch.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/en/features/suggested-weight/">
 <link rel="alternate" hreflang="fr" href="https://kudra.app/fonctionnalites/charge-conseillee/">
@@ -13,8 +13,8 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Suggested weight, explained · Kudra">
-<meta property="og:description" content="Kudra uses your own workouts to set your next weight and explains why in one sentence. Free on iPhone and Apple Watch.">
+<meta property="og:title" content="What weight to lift next, with the reason · Kudra">
+<meta property="og:description" content="Kudra uses your own workouts to set your next weight and reps, and explains why in one sentence. No guessing. Free on iPhone and Apple Watch.">
 <meta property="og:url" content="https://kudra.app/en/features/suggested-weight/">
 <meta property="og:image" content="https://kudra.app/assets/og/en_features_suggested-weight.jpg">
 <meta property="og:image:width" content="1200">
@@ -27,13 +27,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Main">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/features/ai-coach/"><b>AI coach</b><span>Explains your weights and your recap</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Learn</button><div class="drop"><a href="/en/guides/"><b>Guides</b><span>How much to lift, splits, basics</span></a><a href="/en/exercises/"><b>Exercise library</b><span>Every lift, with form cues</span></a><a href="/en/blog/"><b>Blog</b><span>Plateaus, protein, deloads</span></a><a href="/en/tools/"><b>Free tools</b><span>1RM, plates and warm-up calculators</span></a><a href="/support/"><b>Support</b><span>Help and contact</span></a></div></div>
       <a href="/en/pricing/">Pricing</a>
       <a class="lang" href="/fonctionnalites/charge-conseillee/" hreflang="fr" lang="fr">FR</a>
@@ -45,7 +49,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
+  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/features/ai-coach/">AI coach</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
 </header>
 
 <main class="page guide f2">
@@ -57,17 +61,18 @@
       <div class="fh-cta"><a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-en&amp;mt=8"><img src="/assets/store/app-store-en.svg" width="162" height="54" alt="Download on the App Store"></a></div>
       <p class="fh-free"><b>Free or Pro</b>Free, no limits.</p>
     </div>
-    <div class="fh-v"><img src="/assets/shots/v2/en/seance.jpg" width="720" height="1564" alt="Workout in progress: the suggested weight with its reason, and the rest timer."></div>
+    <div class="fh-v"><img src="/assets/shots/v2/en/seance.jpg" width="720" height="1564" alt="Barbell Bench Press, 165 lb × 10, with the reason “+10 lb: you did 4×12 last time” and the rest timer."></div>
   </div>
   <div class="wrap narrow">
     <h2>How Kudra picks your weight</h2>
-    <p>Kudra uses <a href="/en/guides/double-progression/">double progression</a>, a simple, proven rule. Try the <a href="/en/tools/double-progression-calculator/">double progression calculator</a>:</p>
-    <ul><li><strong>You haven't reached the top of your rep range yet</strong> (say, 8 to 12 reps): you stay at the same weight and go for one more rep on your weakest set.</li>
-    <li><strong>Every set reaches the top of the range</strong>: the weight goes up one step and you start back at the bottom of the range. If you blew past it (3 reps or more), it goes up two steps.</li>
-    <li><strong>You miss two workouts in a row</strong>: the weight drops about 5% (10% if you were way off) so you can build back up.</li></ul>
+    <p>Kudra uses <a href="/en/guides/double-progression/">double progression</a>, a simple, proven rule:</p>
+    <ul><li><strong>Until you reach the top of your rep range</strong> (say, 8 to 12 reps), you stay at the same weight and go for one more rep on your weakest set.</li>
+    <li><strong>Once every set hits the top of the range</strong>, the weight goes up one step and you start back at the bottom. Beat it by 3 reps or more and it goes up two steps.</li>
+    <li><strong>Fall short of your target two workouts in a row</strong> and the weight drops about 5% (10% if you were way off), so you can build back up.</li></ul>
+    <p>Want to try it? Use the <a href="/en/tools/double-progression-calculator/">double progression calculator</a>.</p>
     <p>The first time you do an exercise, Kudra plays it safe with a target just below the top of the range. The next workout adjusts to what you actually did.</p>
     <h2>One sentence for every weight</h2>
-    <p>Under each weight, you'll see a one-sentence reason, like "Same weight: you did 4×10. One more rep on the last set." You always know what's going on, and you pick up how to program your own training along the way.</p>
+    <p>Under each weight, you'll see a one-sentence reason, like “Same weight: you did 4×10. One more rep on the last set.” You always know what's going on, and you pick up how to program your own training along the way.</p>
     <h2>It works with your equipment</h2>
     <p>Kudra rounds every weight to something you can actually load with your plates, your dumbbells (adjustable or fixed) or your kettlebells. When you max out your heaviest dumbbell, it keeps that weight and goes for more reps (12 to 20). See <a href="/en/features/home-gym-equipment/">home gym and equipment</a>.</p>
     <h2>You're still in charge</h2>
@@ -80,7 +85,7 @@
     <h2>Frequently asked questions</h2>
     <div class="faq"><details><summary>Do I have to pay for suggested weights?</summary><p>No. Suggested weights and the reasons behind them are free, with no time limit.</p></details><details><summary>What if I don't know how much to start with?</summary><p>No problem. That's what the first workout is for. Pick a weight that feels reasonable, and Kudra adjusts from there.</p></details></div>
     <h2>See also</h2>
-    <div class="guide-list"><a class="guide-card" href="/en/features/breaks-and-deloads/"><h2>Breaks, plateaus and lighter weeks</h2><p>Took a break, hit a plateau or got busy? Your weights and your week adjust on their own.</p><span>See →</span></a><a class="guide-card" href="/en/features/home-gym-equipment/"><h2>Home gym and equipment</h2><p>Full gym, home gym or just dumbbells, your plan fits what you have.</p><span>See →</span></a><a class="guide-card" href="/en/features/apple-watch/"><h2>Kudra on Apple Watch</h2><p>Your current set, suggested weight, rest and heart rate, on your wrist.</p><span>See →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/en/features/breaks-and-deloads/"><h2>Breaks, plateaus and lighter weeks</h2><p>Took a break, hit a plateau or got busy? Your weights and your week adjust on their own.</p><span>See →</span></a><a class="guide-card" href="/en/features/home-gym-equipment/"><h2>Home gym and equipment</h2><p>Gym, home gym or just dumbbells. Your plan fits what you have.</p><span>See →</span></a><a class="guide-card" href="/en/features/apple-watch/"><h2>Kudra on Apple Watch</h2><p>Your current set, suggested weight, rest and heart rate, on your wrist.</p><span>See →</span></a></div>
   </div>
 </main>
 
@@ -88,7 +93,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>The strength app that tells you what to lift, and why.</p></div>
-      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/features/ai-coach/">AI coach</a></li><li><a href="/en/programs/kudra-12-weeks/">Kudra 12 Weeks</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
       <div><h4>Learn</h4><ul><li><a href="/en/guides/">Guides</a></li><li><a href="/en/blog/">Blog</a></li><li><a href="/en/exercises/">Exercise library</a></li><li><a href="/en/tools/">Free tools</a></li><li><a href="/en/compare/">Comparisons</a></li><li><a href="/en/use-cases/">Use cases</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/en/about/">About</a></li><li><a href="/support/">Support and contact</a></li><li><a href="/en/creators/">Creators</a></li><li><a href="/en/gyms-and-coaches/">Gyms and coaches</a></li><li><a href="/en/press/">Press</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/legal/">Legal notice</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/fonctionnalites/charge-conseillee/" hreflang="fr" lang="fr">Français</a></li></ul></div>
     </div>

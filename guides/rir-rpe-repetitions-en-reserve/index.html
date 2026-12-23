@@ -4,7 +4,7 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RIR et RPE : les répétitions en réserve expliquées · Kudra</title>
+<title>RIR et RPE : les répétitions en réserve expliquées · Kudra</title>
 <meta name="description" content="RIR et RPE en musculation : ce que sont les répétitions en réserve, comment les estimer, et comment s'en servir pour régler la charge et le volume.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/guides/rir-rpe-repetitions-en-reserve/">
@@ -28,13 +28,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Menu principal">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/fonctionnalites/coach/"><b>Coach IA</b><span>Il explique tes charges et ton bilan</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Apprendre</button><div class="drop"><a href="/guides/"><b>Guides</b><span>Quelle charge, quel split, les bases</span></a><a href="/exercices/"><b>Exercices</b><span>Chaque mouvement expliqué</span></a><a href="/blog/"><b>Blog</b><span>Stagnation, protéines, décharge</span></a><a href="/outils/"><b>Outils gratuits</b><span>Calculateurs 1RM, disques, échauffement</span></a><a href="/aide/"><b>Aide</b><span>Questions et contact</span></a></div></div>
       <a href="/tarifs/">Tarifs</a>
       <a class="lang" href="/en/guides/rir-rpe-reps-in-reserve/" hreflang="en" lang="en">EN</a>
@@ -46,41 +50,42 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
+  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/fonctionnalites/coach/">Coach IA</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
 </header>
 
 <main class="page guide a2">
   <div class="wrap narrow">
     <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/fr/">Kudra</a> › <a href="/guides/">Guides</a></nav>
     <p class="kick">GUIDE</p>
-    <h1>RIR et RPE : les répétitions en réserve expliquées</h1>
-    <p class="updated">Par Hamza, créateur de Kudra · 14 décembre 2026 <span class="rt">· 4 min de lecture</span></p>
-    <div class="tldr"><p><strong>En bref</strong></p><ul><li>Le <strong>RIR</strong> (« reps in reserve ») est le nombre de répétitions que tu aurais encore pu faire à la fin d'une série.</li><li>Le <strong>RPE</strong> est une note d'effort sur 10 : <strong>RPE 10 = 0 RIR</strong>, RPE 9 = 1 RIR, RPE 8 = 2 RIR.</li><li>Pour la plupart des séries, vise <strong>1 à 3 RIR</strong> (RPE 7 à 9).</li><li>Ton estimation s'améliore avec la pratique : au début, on se croit souvent plus près de l'échec qu'on ne l'est.</li></ul></div>
+    <h1>RIR et RPE : les répétitions en réserve expliquées</h1>
+    <p class="updated">Par Hamza, fondateur de Kudra · 14 décembre 2026 <span class="rt">· 4 min de lecture</span></p>
+    <figure class="v3-hero"><img src="/assets/photos/comprendre.jpg" srcset="/assets/photos/comprendre-s.jpg 760w, /assets/photos/comprendre.jpg 1480w" sizes="(max-width:760px) 100vw, 740px" width="1480" height="620" alt="Des disques et une ceinture de force posés au sol" fetchpriority="high" decoding="async"></figure>
+<div class="tldr"><p><strong>En bref</strong></p><ul><li>Le <strong>RIR</strong> (« reps in reserve ») est le nombre de répétitions que tu aurais encore pu faire à la fin d'une série.</li><li>Le <strong>RPE</strong> est une note d'effort sur 10 : <strong>RPE 10 = 0 RIR</strong>, RPE 9 = 1 RIR, RPE 8 = 2 RIR.</li><li>Pour la plupart des séries, vise <strong>1 à 3 RIR</strong> (RPE 7 à 9).</li><li>Ton estimation s'améliore avec la pratique : au début, on se croit souvent plus près de l'échec qu'on ne l'est.</li></ul></div>
     <aside class="app-band"><img src="/assets/icon-192.png" width="44" height="44" alt=""><div><b>Kudra · Ta prochaine charge, calculée</b><span>Gratuit sur iPhone et Apple Watch. Chaque charge expliquée en une phrase.</span></div><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-fr&amp;mt=8">Télécharger gratuitement</a></aside>
-    <p>« Fais 3 séries de 10 » ne dit pas l'essentiel : à quel point ces séries doivent être difficiles. Le RIR et le RPE répondent à cette question. Ce sont deux façons de mesurer l'effort d'une série, très utilisées par les coachs, et faciles à appliquer seul.</p>
+    <p>« Fais 3 séries de 10 » ne dit pas l'essentiel : à quel point ces séries doivent être difficiles. Le RIR et le RPE répondent à cette question. Ce sont deux façons de mesurer l'effort d'une série, très utilisées par les coachs, et faciles à appliquer seul.</p>
 
-    <h2>RIR : les répétitions en réserve</h2>
-    <p>À la fin d'une série, demande-toi : combien de répétitions propres aurais-je encore pu faire ?</p>
+    <h2>RIR : les répétitions en réserve</h2>
+    <p>À la fin d'une série, demande-toi : combien de répétitions propres aurais-je encore pu faire ?</p>
     <table class="facts-table">
       <tr><th>RIR</th><th>Ressenti</th></tr>
-      <tr><td>0</td><td>À fond : impossible d'en faire une de plus proprement.</td></tr>
-      <tr><td>1</td><td>Dur : une de plus, et c'était fini.</td></tr>
-      <tr><td>2</td><td>Correct : les dernières répétitions ralentissent nettement.</td></tr>
-      <tr><td>3</td><td>Facile : il en restait encore pas mal.</td></tr>
-      <tr><td>4 et plus</td><td>Trop facile pour une série de travail : c'est un échauffement.</td></tr>
+      <tr><td>0</td><td>À fond : impossible d'en faire une de plus proprement.</td></tr>
+      <tr><td>1</td><td>Dur : une de plus, et c'était fini.</td></tr>
+      <tr><td>2</td><td>Correct : les dernières répétitions ralentissent nettement.</td></tr>
+      <tr><td>3</td><td>Confortable : il t'en restait environ trois.</td></tr>
+      <tr><td>4 et plus</td><td>Trop facile pour une série de travail : c'est un échauffement.</td></tr>
     </table>
 
-    <h2>RPE : la note d'effort</h2>
-    <p>Le RPE (« rating of perceived exertion ») adapté à la musculation est une note sur 10, directement liée au RIR : <strong>RPE = 10 − RIR</strong>. RPE 8 veut dire 2 répétitions en réserve. Les demi-points existent (RPE 8,5 : peut-être 2, sûrement 1). Les deux échelles disent la même chose : choisis celle qui te parle.</p>
+    <h2>RPE : la note d'effort</h2>
+    <p>Le RPE (« rating of perceived exertion ») adapté à la musculation est une note sur 10, directement liée au RIR : <strong>RPE = 10 − RIR</strong>. RPE 8 veut dire 2 répétitions en réserve. Les demi-points existent (RPE 8,5 : peut-être 2, sûrement 1). Les deux échelles disent la même chose : choisis celle qui te parle.</p>
 
     <h2>À quoi ça sert</h2>
     <ul>
-      <li><strong>Régler la charge</strong> : si ta série de 10 était à 4 RIR, la charge est trop légère. Voir <a href="/guides/charge-musculation/">quelle charge prendre</a>, ou le <a href="/outils/calculateur-rpe-rir/">calculateur RPE / RIR</a>.</li>
-      <li><strong>S'adapter à sa forme du jour</strong> : un jour de fatigue, la même charge paraît plus dure. Le RIR te permet d'ajuster sans te comparer à un chiffre fixe.</li>
-      <li><strong>Doser le volume</strong> : si un muscle est à fond séance après séance, c'est souvent trop. Voir <a href="/guides/series-par-muscle/">combien de séries par muscle</a>.</li>
+      <li><strong>Régler la charge</strong> : si ta série de 10 était à 4 RIR, la charge est trop légère. Voir <a href="/guides/charge-musculation/">quelle charge prendre</a>, ou le <a href="/outils/calculateur-rpe-rir/">calculateur RPE / RIR</a>.</li>
+      <li><strong>S'adapter à sa forme du jour</strong> : un jour de fatigue, la même charge paraît plus dure. Le RIR te permet d'ajuster sans te comparer à un chiffre fixe.</li>
+      <li><strong>Doser le volume</strong> : si un muscle est à fond séance après séance, c'est souvent trop. Voir <a href="/guides/series-par-muscle/">combien de séries par muscle</a>.</li>
     </ul>
 
-    <h2>Quel RIR viser ?</h2>
+    <h2>Quel RIR viser ?</h2>
     <table class="facts-table">
       <tr><th>Situation</th><th>RIR conseillé</th></tr>
       <tr><td>Gros mouvements lourds (squat, soulevé de terre)</td><td>1 à 3</td></tr>
@@ -93,23 +98,23 @@
     <h2>Bien estimer son RIR</h2>
     <ul>
       <li><strong>Les débutants sous-estiment</strong> souvent ce qu'il leur reste, surtout sur les séries longues. De temps en temps, sur un exercice sûr (machine, curl), va jusqu'à l'échec pour calibrer ton ressenti.</li>
-      <li><strong>Regarde la vitesse</strong> : quand une répétition ralentit nettement malgré l'effort, il t'en reste rarement plus de 2.</li>
-      <li><strong>Note-le</strong> : ton ressenti écrit à côté de la série permet de comprendre tes séances suivantes.</li>
+      <li><strong>Regarde la vitesse</strong> : quand une répétition ralentit nettement malgré l'effort, il t'en reste rarement plus de 2.</li>
+      <li><strong>Note-le</strong> : ton ressenti écrit à côté de la série t'aide à comprendre pourquoi la séance suivante se passe bien ou mal.</li>
     </ul>
 
     <h2>Avec Kudra</h2>
-    <p>Après chaque exercice, Kudra te demande ton ressenti en un toucher : facile, correct, dur ou à fond. C'est exactement l'échelle RIR (3, 2, 1, 0), sans jargon. Avec Kudra Pro, ce ressenti sert à ajuster le nombre de séries de chaque muscle à la séance suivante.</p>
+    <p>Après chaque exercice, Kudra te demande ton ressenti : tu réponds d'un seul appui, facile, correct, dur ou à fond. C'est exactement l'échelle RIR (3 ou plus, 2, 1, 0), sans jargon. Avec Kudra Pro, ce ressenti sert à ajuster le nombre de séries de chaque muscle à la séance suivante.</p>
     <div class="cta-box">
-      <p><strong>Kudra te demande ton ressenti en un toucher, et s'en sert pour la séance suivante.</strong></p>
+      <p><strong>Donne ton ressenti d'un seul appui : Kudra s'en sert pour ta séance suivante.</strong></p>
       <p class="muted">Gratuit, sans compte, sans publicité. iPhone et Apple Watch.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-fr&amp;mt=8"><img src="/assets/store/app-store-fr.svg" width="180" height="60" alt="Télécharger dans l'App Store"></a>
     </div>
     <h2>Sources</h2>
     <ul class="sources"><li>Zourdos M. C. et al. (2016). <em>Novel resistance training-specific rating of perceived exertion scale measuring repetitions in reserve.</em> Journal of Strength and Conditioning Research, 30(1).</li><li>Helms E. R. et al. (2016). <em>Application of the repetitions in reserve-based rating of perceived exertion scale for resistance training.</em> Strength and Conditioning Journal, 38(4).</li><li>Schoenfeld B. J. et al. (2017). <em>Strength and hypertrophy adaptations between low- vs. high-load resistance training: a systematic review and meta-analysis.</em> Journal of Strength and Conditioning Research, 31(12).</li></ul>
     <p class="muted">Ce guide donne des repères généraux d'entraînement. Il ne remplace pas l'avis d'un médecin ou d'un kiné, surtout en cas de douleur ou de reprise après une blessure.</p>
-    <div class="related"><h2>À lire aussi</h2><ul><li><a href="/guides/charge-musculation/">Quelle charge prendre en musculation ?</a></li><li><a href="/guides/double-progression/">La double progression expliquée simplement</a></li><li><a href="/guides/series-par-muscle/">Combien de séries par muscle et par semaine ?</a></li><li><a href="/guides/temps-de-repos-musculation/">Combien de temps de repos entre les séries ?</a></li></ul></div>
+    <div class="related"><h2>À lire aussi</h2><ul><li><a class="v3-rel" href="/guides/combien-de-repetitions/"><img src="/assets/photos/disques-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>Combien de répétitions pour prendre du muscle ?</span></a></li><li><a class="v3-rel" href="/guides/charge-musculation/"><img src="/assets/photos/progresser-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>Quelle charge prendre en musculation ?</span></a></li><li><a class="v3-rel" href="/guides/double-progression/"><img src="/assets/photos/rack-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>La double progression expliquée simplement</span></a></li><li><a href="/guides/series-par-muscle/">Combien de séries par muscle et par semaine ?</a></li><li><a class="v3-rel" href="/guides/temps-de-repos-musculation/"><img src="/assets/photos/salle-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>Combien de temps de repos entre les séries ?</span></a></li></ul></div>
     <h2>Questions fréquentes</h2>
-    <div class="faq"><details><summary>RIR ou RPE, lequel utiliser ?</summary><p>Ils disent la même chose : RPE = 10 − RIR. Le RIR est souvent plus intuitif (« combien il m'en restait ? »), c'est celui qu'on conseille pour commencer.</p></details><details><summary>Faut-il noter le RIR de chaque série ?</summary><p>Ce n'est pas obligatoire. Noter le ressenti de la dernière série de chaque exercice suffit dans la plupart des cas.</p></details><details><summary>Le RIR marche-t-il pour les débutants ?</summary><p>Oui, à condition d'accepter que l'estimation soit imprécise les premières semaines. Viser 2 à 3 RIR au début laisse une marge de sécurité.</p></details></div>
+    <div class="faq"><details><summary>RIR ou RPE, lequel utiliser ?</summary><p>Ils disent la même chose : RPE = 10 − RIR. Le RIR est souvent plus intuitif (« combien il m'en restait ? »), c'est celui qu'on conseille pour commencer.</p></details><details><summary>Faut-il noter le RIR de chaque série ?</summary><p>Ce n'est pas obligatoire. Noter le ressenti de la dernière série de chaque exercice suffit dans la plupart des cas.</p></details><details><summary>Le RIR marche-t-il pour les débutants ?</summary><p>Oui, à condition d'accepter que l'estimation soit imprécise les premières semaines. Viser 2 à 3 RIR au début laisse une marge de sécurité.</p></details></div>
   </div>
 </main>
 
@@ -117,7 +122,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>L'app de musculation qui te dit quoi soulever, et pourquoi.</p></div>
-      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
+      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/fonctionnalites/coach/">Coach IA</a></li><li><a href="/programmes/kudra-12-semaines/">Kudra 12 semaines</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
       <div><h4>Apprendre</h4><ul><li><a href="/guides/">Guides</a></li><li><a href="/blog/">Blog</a></li><li><a href="/exercices/">Exercices</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/comparatifs/">Comparatifs</a></li><li><a href="/usages/">Selon ton besoin</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/aide/">Aide et contact</a></li><li><a href="/createurs/">Créateurs</a></li><li><a href="/salles-et-coachs/">Salles et coachs</a></li><li><a href="/presse/">Presse</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/en/guides/rir-rpe-reps-in-reserve/" hreflang="en" lang="en">English</a></li></ul></div>
     </div>

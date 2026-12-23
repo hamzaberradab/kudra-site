@@ -25,13 +25,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Main">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/features/ai-coach/"><b>AI coach</b><span>Explains your weights and your recap</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Learn</button><div class="drop"><a href="/en/guides/"><b>Guides</b><span>How much to lift, splits, basics</span></a><a href="/en/exercises/"><b>Exercise library</b><span>Every lift, with form cues</span></a><a href="/en/blog/"><b>Blog</b><span>Plateaus, protein, deloads</span></a><a href="/en/tools/"><b>Free tools</b><span>1RM, plates and warm-up calculators</span></a><a href="/support/"><b>Support</b><span>Help and contact</span></a></div></div>
       <a href="/en/pricing/">Pricing</a>
       <a class="lang" href="/exercices/tractions-supination/" hreflang="fr" lang="fr">FR</a>
@@ -43,7 +47,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
+  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/features/ai-coach/">AI coach</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
 </header>
 
 <main class="page guide e2">
@@ -63,12 +67,12 @@
     <h2>Common mistakes</h2>
     <ul><li><strong>Doing half reps.</strong> Start with your arms straight and get your chin over the bar.</li><li><strong>Swinging your body.</strong> Stay tight and keep your legs still.</li><li><strong>Dropping down fast.</strong> Lower yourself slowly.</li></ul>
     <h2>How many sets and reps to do</h2>
-    <p>Most lifters should do <strong>3 sets of 6 to 12 reps (10 to 20 for easier variations)</strong>, stopping 1 to 3 reps short of failure. Add reps first. Once every set hits the top of the range, add weight (<a href="/en/guides/double-progression/">double progression</a>). Start with a version you can do for the low end of the range.</p>
+    <p>Most lifters should do <strong>3 sets of 6 to 12 reps</strong>, stopping 1 to 3 reps short of failure. Add reps first. Once every set hits the top of the range, add weight (<a href="/en/guides/double-progression/">double progression</a>). Start with a version you can do for the low end of the range.</p>
     <h2>Variations and alternatives</h2>
     <p>Find one that fits your level, or swap one in when the equipment is taken.</p>
-    <div class="table-scroll"><table class="facts-table"><tr><th>Exercise</th><th>Equipment</th><th>Level</th><th></th></tr><tr><td><a href="/en/exercises/close-grip-lat-pulldown/">Close-Grip Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/plate-loaded-iso-row/">Plate-Loaded Iso Row</a></td><td>Machine</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/underhand-lat-pulldown/">Underhand Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/lat-pulldown/">Wide-Grip Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/straight-arm-pulldown/">Straight-Arm Cable Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Isolation option</td></tr></table></div>
+    <div class="table-scroll"><table class="facts-table"><tr><th>Exercise</th><th>Equipment</th><th>Level</th><th>How it compares</th></tr><tr><td><a href="/en/exercises/pull-up/">Pull-Up</a></td><td>Bodyweight</td><td>Intermediate</td><td>Close variation</td></tr><tr><td><a href="/en/exercises/inverted-row/">Inverted Row</a></td><td>Bodyweight</td><td>Beginner</td><td>Easier</td></tr><tr><td><a href="/en/exercises/close-grip-lat-pulldown/">Close-Grip Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/plate-loaded-iso-row/">Plate-Loaded Iso Row</a></td><td>Machine</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/underhand-lat-pulldown/">Underhand Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/lat-pulldown/">Wide-Grip Lat Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Different equipment</td></tr><tr><td><a href="/en/exercises/straight-arm-pulldown/">Straight-Arm Cable Pulldown</a></td><td>Cable</td><td>Beginner</td><td>Isolation option</td></tr></table></div>
     <h2>How to keep getting stronger</h2>
-    <p>Add reps every workout. Once every set hits the top of the range, make it harder. Add weight with a vest, a backpack, or a plate, or move to a tougher variation. That's what Kudra suggests when you max out with just your body weight.</p>
+    <p>Can't do one yet? Use a band or the assisted machine, or jump to the top and lower yourself for 3 to 5 seconds. Add reps every workout. Once every set hits the top of the range, make it harder. Add weight with a vest, a backpack, or a plate, or move to a tougher variation. That's what Kudra suggests when you max out with just your body weight.</p>
     <h2>Programs that use it</h2>
     <ul><li><a href="/en/programs/upper-lower/">Upper / Lower</a></li></ul>
     <div class="cta-box">
@@ -85,7 +89,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>The strength app that tells you what to lift, and why.</p></div>
-      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/features/ai-coach/">AI coach</a></li><li><a href="/en/programs/kudra-12-weeks/">Kudra 12 Weeks</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
       <div><h4>Learn</h4><ul><li><a href="/en/guides/">Guides</a></li><li><a href="/en/blog/">Blog</a></li><li><a href="/en/exercises/">Exercise library</a></li><li><a href="/en/tools/">Free tools</a></li><li><a href="/en/compare/">Comparisons</a></li><li><a href="/en/use-cases/">Use cases</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/en/about/">About</a></li><li><a href="/support/">Support and contact</a></li><li><a href="/en/creators/">Creators</a></li><li><a href="/en/gyms-and-coaches/">Gyms and coaches</a></li><li><a href="/en/press/">Press</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/legal/">Legal notice</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/exercices/tractions-supination/" hreflang="fr" lang="fr">Français</a></li></ul></div>
     </div>

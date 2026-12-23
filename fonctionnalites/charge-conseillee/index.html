@@ -4,7 +4,7 @@
 <meta name="kudra-accueil" content="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charge conseillée et expliquée · Kudra</title>
+<title>Quelle charge prendre à la prochaine séance ? · Kudra</title>
 <meta name="description" content="Kudra calcule la charge de ta prochaine séance à partir de tes propres séances, et t&#x27;explique pourquoi en une phrase. Gratuit, sur iPhone et Apple Watch.">
 <meta name="apple-itunes-app" content="app-id=6845976033">
 <link rel="canonical" href="https://kudra.app/fonctionnalites/charge-conseillee/">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Kudra">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Charge conseillée et expliquée · Kudra">
+<meta property="og:title" content="Quelle charge prendre à la prochaine séance ? · Kudra">
 <meta property="og:description" content="Kudra calcule la charge de ta prochaine séance à partir de tes propres séances, et t&#x27;explique pourquoi en une phrase. Gratuit, sur iPhone et Apple Watch.">
 <meta property="og:url" content="https://kudra.app/fonctionnalites/charge-conseillee/">
 <meta property="og:image" content="https://kudra.app/assets/og/fonctionnalites_charge-conseillee.jpg">
@@ -27,13 +27,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Menu principal">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Produit</button><div class="drop"><a href="/fr/#calcul"><b>Comment ça marche</b><span>Ta prochaine charge, et sa raison</span></a><a href="/methode/"><b>La méthode</b><span>Toutes les règles du calcul</span></a><a href="/fonctionnalites/"><b>Fonctions</b><span>Progrès, Apple Watch, nutrition</span></a><a href="/fonctionnalites/coach/"><b>Coach IA</b><span>Il explique tes charges et ton bilan</span></a><a href="/programmes/"><b>Programmes</b><span>10 programmes, salle ou maison</span></a><a href="/comparatifs/"><b>Comparatifs</b><span>Kudra ou Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Apprendre</button><div class="drop"><a href="/guides/"><b>Guides</b><span>Quelle charge, quel split, les bases</span></a><a href="/exercices/"><b>Exercices</b><span>Chaque mouvement expliqué</span></a><a href="/blog/"><b>Blog</b><span>Stagnation, protéines, décharge</span></a><a href="/outils/"><b>Outils gratuits</b><span>Calculateurs 1RM, disques, échauffement</span></a><a href="/aide/"><b>Aide</b><span>Questions et contact</span></a></div></div>
       <a href="/tarifs/">Tarifs</a>
       <a class="lang" href="/en/features/suggested-weight/" hreflang="en" lang="en">EN</a>
@@ -45,7 +49,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
+  <div class="sheet" hidden><a href="/fr/#calcul">Comment ça marche</a><a href="/methode/">La méthode</a><a href="/fonctionnalites/">Fonctions</a><a href="/fonctionnalites/coach/">Coach IA</a><a href="/tarifs/">Tarifs</a><a href="/programmes/">Programmes</a><a href="/comparatifs/">Comparatifs</a><a href="/guides/">Guides</a><a href="/exercices/">Exercices</a><a href="/blog/">Blog</a><a href="/outils/">Outils gratuits</a><a href="/aide/">Aide</a></div>
 </header>
 
 <main class="page guide f2">
@@ -53,7 +57,7 @@
     <div class="fh-t">
       <nav class="crumbs" aria-label="Fil d&#39;Ariane"><a href="/fr/">Kudra</a> › <a href="/fonctionnalites/">Fonctionnalités</a></nav>
       <h1>Charge conseillée et expliquée</h1>
-      <p class="lead-sm">C'est le cœur de Kudra. Tu arrives à la salle, tu ouvres l'app : la charge et les répétitions de chaque série t'attendent, avec la raison écrite juste en dessous. Tu n'as plus à deviner, ni à fouiller ton carnet.</p>
+      <p class="lead-sm">C'est le cœur de Kudra. Tu arrives à la salle, tu ouvres l'app : la charge et les répétitions de chaque série t'attendent, avec la raison écrite juste en dessous. Tu n'as plus à deviner, ni à fouiller ton carnet.</p>
       <div class="fh-cta"><a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-fr&amp;mt=8"><img src="/assets/store/app-store-fr.svg" width="162" height="54" alt="Télécharger dans l'App Store"></a></div>
       <p class="fh-free"><b>Gratuit ou Pro</b>Gratuit, sans limite.</p>
     </div>
@@ -61,26 +65,27 @@
   </div>
   <div class="wrap narrow">
     <h2>Comment Kudra choisit ta charge</h2>
-    <p>Kudra applique la <a href="/guides/double-progression/">double progression</a>, une règle simple et éprouvée. Tu peux <a href="/outils/calculateur-double-progression/">essayer le calculateur de double progression</a> :</p>
-    <ul><li><strong>Tu n'as pas encore atteint le haut de ta fourchette</strong> (par exemple 8 à 12 répétitions) : même charge, et on vise une répétition de plus sur ta série la plus faible.</li>
-    <li><strong>Toutes tes séries atteignent le haut de la fourchette</strong> : la charge monte d'un cran, et tu repars en bas de la fourchette. Si tu l'as largement dépassé (3 répétitions ou plus), elle monte de deux crans.</li>
-    <li><strong>Deux séances ratées de suite</strong> : la charge baisse d'environ 5 % (10 % si l'écart est grand), pour repartir sur de bonnes bases.</li></ul>
-    <p>La toute première fois, Kudra te propose une charge prudente : tu vises un peu moins que le haut de la fourchette, et la séance suivante s'ajuste à ce que tu as vraiment fait.</p>
+    <p>Kudra applique la <a href="/guides/double-progression/">double progression</a>, une règle simple et éprouvée :</p>
+    <ul><li><strong>Tu n'as pas encore atteint le haut de ta fourchette</strong> (par exemple 8 à 12 répétitions) : même charge, et tu vises une répétition de plus sur ta série la plus faible.</li>
+    <li><strong>Toutes tes séries atteignent le haut de la fourchette</strong> : la charge monte d'un cran, et tu repars en bas de la fourchette. Si tu l'as dépassé de 3 répétitions ou plus, elle monte de deux crans.</li>
+    <li><strong>Deux séances de suite sous ta cible</strong> : la charge baisse d'environ 5 % (10 % si l'écart est grand), pour repartir sur de bonnes bases.</li></ul>
+    <p>Tu veux tester ? Essaie le <a href="/outils/calculateur-double-progression/">calculateur de double progression</a>.</p>
+    <p>La toute première fois, Kudra te propose une charge prudente : tu vises un peu moins que le haut de la fourchette, et la séance suivante s'ajuste à ce que tu as vraiment fait.</p>
     <h2>Une phrase pour chaque charge</h2>
-    <p>Sous chaque charge, une phrase dit pourquoi. Par exemple : « Même charge : tu as fait 4×10. Une rep de plus sur la dernière série. » ou « +2,5 kg : tu as fait 4×12 la dernière fois. On repart à 10 reps. » Tu comprends ce qui se passe, et tu apprends au passage à te programmer.</p>
+    <p>Sous chaque charge, une phrase dit pourquoi. Par exemple : « Même charge : tu as fait 4×10. Une rep de plus sur la dernière série. » ou « +2,5 kg : tu as fait 4×12 la dernière fois. On repart à 10 reps. » Tu comprends ce qui se passe, et tu apprends au passage à te programmer.</p>
     <h2>Ton matériel est pris en compte</h2>
-    <p>La charge est arrondie à ce que tu peux vraiment mettre : les disques de ta barre, tes haltères (réglables ou fixes), tes kettlebells. Quand tu as atteint ton haltère le plus lourd, Kudra garde cette charge et vise plus de répétitions (12 à 20). Voir <a href="/fonctionnalites/home-gym-et-materiel/">home gym et matériel</a>.</p>
-    <h2>Tu restes maître</h2>
-    <p>La charge est une proposition. Tu peux toujours la changer avant ou pendant la série : Kudra repart de ce que tu as vraiment fait.</p>
+    <p>La charge est arrondie à ce que tu peux vraiment mettre : les disques de ta barre, tes haltères (réglables ou fixes), tes kettlebells. Quand tu as atteint ton haltère le plus lourd, Kudra garde cette charge et vise plus de répétitions (12 à 20). Voir <a href="/fonctionnalites/home-gym-et-materiel/">home gym et matériel</a>.</p>
+    <h2>C'est toi qui décides</h2>
+    <p>La charge est une proposition. Tu peux toujours la changer avant ou pendant la série : Kudra repart de ce que tu as vraiment fait.</p>
     <div class="cta-box">
       <p><strong>Toutes ces fonctions dans une app gratuite, sans compte.</strong></p>
       <p class="muted">Gratuit, sans compte, sans publicité. iPhone et Apple Watch.</p>
       <a class="badge-store" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-fr&amp;mt=8"><img src="/assets/store/app-store-fr.svg" width="180" height="60" alt="Télécharger dans l'App Store"></a>
     </div>
     <h2>Questions fréquentes</h2>
-    <div class="faq"><details><summary>La charge conseillée est-elle payante ?</summary><p>Non. La charge conseillée et son explication sont gratuites, sans limite de durée.</p></details><details><summary>Et si je ne connais pas mes charges au départ ?</summary><p>Pas de problème : la première séance sert à calibrer. Tu choisis une charge raisonnable, Kudra s'ajuste dès la séance suivante.</p></details></div>
+    <div class="faq"><details><summary>La charge conseillée est-elle payante ?</summary><p>Non. La charge conseillée et son explication sont gratuites, sans limite de durée.</p></details><details><summary>Et si je ne connais pas mes charges au départ ?</summary><p>Pas de problème : la première séance sert à calibrer. Tu choisis une charge raisonnable, Kudra s'ajuste dès la séance suivante.</p></details></div>
     <h2>À voir aussi</h2>
-    <div class="guide-list"><a class="guide-card" href="/fonctionnalites/pauses-et-decharge/"><h2>Pauses, stagnation et semaine allégée</h2><p>Après une pause, une stagnation ou une période chargée, tes charges et ta semaine s&#x27;ajustent toutes seules.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/home-gym-et-materiel/"><h2>Home gym et matériel</h2><p>À la salle, en home gym ou avec des haltères : ton plan suit ton matériel.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/apple-watch/"><h2>Kudra sur Apple Watch</h2><p>La série en cours, la charge conseillée, le repos et ton pouls, au poignet.</p><span>Voir →</span></a></div>
+    <div class="guide-list"><a class="guide-card" href="/fonctionnalites/pauses-et-decharge/"><h2>Pauses, stagnation et semaine allégée</h2><p>Après une pause, une stagnation ou une période chargée, tes charges et ta semaine s&#x27;ajustent toutes seules.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/home-gym-et-materiel/"><h2>Home gym et matériel</h2><p>À la salle, en home gym ou avec des haltères : ton plan suit ton matériel.</p><span>Voir →</span></a><a class="guide-card" href="/fonctionnalites/apple-watch/"><h2>Kudra sur Apple Watch</h2><p>La série en cours, la charge conseillée, le repos et ton pouls, au poignet.</p><span>Voir →</span></a></div>
   </div>
 </main>
 
@@ -88,7 +93,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/fr/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>L'app de musculation qui te dit quoi soulever, et pourquoi.</p></div>
-      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
+      <div><h4>Produit</h4><ul><li><a href="/fr/#calcul">Comment ça marche</a></li><li><a href="/methode/">La méthode</a></li><li><a href="/fonctionnalites/">Fonctionnalités</a></li><li><a href="/programmes/">Programmes</a></li><li><a href="/fonctionnalites/apple-watch/">Apple Watch</a></li><li><a href="/fonctionnalites/coach/">Coach IA</a></li><li><a href="/programmes/kudra-12-semaines/">Kudra 12 semaines</a></li><li><a href="/tarifs/">Tarifs</a></li><li><a href="/telecharger/">Télécharger</a></li><li><a href="/nouveautes/">Nouveautés</a></li></ul></div>
       <div><h4>Apprendre</h4><ul><li><a href="/guides/">Guides</a></li><li><a href="/blog/">Blog</a></li><li><a href="/exercices/">Exercices</a></li><li><a href="/outils/">Outils gratuits</a></li><li><a href="/comparatifs/">Comparatifs</a></li><li><a href="/usages/">Selon ton besoin</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/a-propos/">À propos</a></li><li><a href="/aide/">Aide et contact</a></li><li><a href="/createurs/">Créateurs</a></li><li><a href="/salles-et-coachs/">Salles et coachs</a></li><li><a href="/presse/">Presse</a></li><li><a href="/confidentialite/">Confidentialité</a></li><li><a href="/mentions-legales/">Mentions légales</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/en/features/suggested-weight/" hreflang="en" lang="en">English</a></li></ul></div>
     </div>

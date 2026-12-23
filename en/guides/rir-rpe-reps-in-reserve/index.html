@@ -28,13 +28,17 @@
 <meta name="theme-color" content="#000000">
 <link rel="stylesheet" href="/assets/style.css?v=51">
 <script src="/assets/nav.js?v=3" defer></script>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/v3.css?v=43">
+<script src="/assets/v3-pages.js?v=43" defer></script>
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/go/*"}},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a>
     <nav class="nav" aria-label="Main">
-      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
+      <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Product</button><div class="drop"><a href="/#calcul"><b>How it works</b><span>Your next weight, with the reason</span></a><a href="/en/method/"><b>The method</b><span>Every rule behind your weight</span></a><a href="/en/features/"><b>Features</b><span>Progress, Apple Watch, nutrition</span></a><a href="/en/features/ai-coach/"><b>AI coach</b><span>Explains your weights and your recap</span></a><a href="/en/programs/"><b>Programs</b><span>10 programs, gym or home</span></a><a href="/en/compare/"><b>Compare</b><span>Kudra vs Hevy, Strong, Fitbod</span></a></div></div>
       <div class="menu"><button type="button" class="menu-b" aria-expanded="false">Learn</button><div class="drop"><a href="/en/guides/"><b>Guides</b><span>How much to lift, splits, basics</span></a><a href="/en/exercises/"><b>Exercise library</b><span>Every lift, with form cues</span></a><a href="/en/blog/"><b>Blog</b><span>Plateaus, protein, deloads</span></a><a href="/en/tools/"><b>Free tools</b><span>1RM, plates and warm-up calculators</span></a><a href="/support/"><b>Support</b><span>Help and contact</span></a></div></div>
       <a href="/en/pricing/">Pricing</a>
       <a class="lang" href="/guides/rir-rpe-repetitions-en-reserve/" hreflang="fr" lang="fr">FR</a>
@@ -46,7 +50,7 @@
       <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
     </div>
   </div>
-  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
+  <div class="sheet" hidden><a href="/#calcul">How it works</a><a href="/en/method/">The method</a><a href="/en/features/">Features</a><a href="/en/features/ai-coach/">AI coach</a><a href="/en/pricing/">Pricing</a><a href="/en/programs/">Programs</a><a href="/en/compare/">Compare</a><a href="/en/guides/">Guides</a><a href="/en/exercises/">Exercise library</a><a href="/en/blog/">Blog</a><a href="/en/tools/">Free tools</a><a href="/support/">Support</a></div>
 </header>
 
 <main class="page guide a2">
@@ -55,23 +59,24 @@
     <p class="kick">GUIDE</p>
     <h1>RIR and RPE: reps in reserve explained</h1>
     <p class="updated">By Hamza, founder of Kudra · December 14, 2026 <span class="rt">· 4 min read</span></p>
-    <div class="tldr"><p><strong>The short version</strong></p><ul><li><strong>RIR</strong> (reps in reserve) is how many more reps you could have done at the end of a set.</li><li><strong>RPE</strong> rates your effort out of 10: <strong>RPE 10 = 0 RIR</strong>, RPE 9 = 1 RIR, RPE 8 = 2 RIR.</li><li>For most sets, aim for <strong>1 to 3 RIR</strong> (RPE 7 to 9).</li><li>You get better at estimating it with practice. At first, people often think they're closer to failure than they are.</li></ul></div>
+    <figure class="v3-hero"><img src="/assets/photos/comprendre.jpg" srcset="/assets/photos/comprendre-s.jpg 760w, /assets/photos/comprendre.jpg 1480w" sizes="(max-width:760px) 100vw, 740px" width="1480" height="620" alt="Weight plates and a lifting belt on the floor" fetchpriority="high" decoding="async"></figure>
+<div class="tldr"><p><strong>The short version</strong></p><ul><li><strong>RIR</strong> (reps in reserve) is how many more reps you could have done at the end of a set.</li><li><strong>RPE</strong> rates your effort out of 10: <strong>RPE 10 = 0 RIR</strong>, RPE 9 = 1 RIR, RPE 8 = 2 RIR.</li><li>For most sets, aim for <strong>1 to 3 RIR</strong> (RPE 7 to 9).</li><li>You get better at estimating it with practice. At first, people often think they're closer to failure than they are.</li></ul></div>
     <aside class="app-band"><img src="/assets/icon-192.png" width="44" height="44" alt=""><div><b>Kudra · Know exactly what to lift next</b><span>Free on iPhone and Apple Watch. See your next weight and the reason behind it, in one sentence.</span></div><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/apple-store/id6845976033?pt=129973341&amp;ct=site-en&amp;mt=8">Get Kudra free</a></aside>
     <p>“Do 3 sets of 10” leaves out the most important part: how hard those sets should be. That's what RIR and RPE tell you. They're two ways to measure how hard a set is. Coaches use them all the time, and they're easy to use on your own.</p>
     <h2>RIR: reps in reserve</h2>
     <p>At the end of a set, ask yourself how many more clean reps you could have done.</p>
-    <table class="facts-table"><tr><th>RIR</th><th>How it feels</th></tr><tr><td>0</td><td>All-out: you couldn't do another clean rep.</td></tr><tr><td>1</td><td>Hard: you had one more, and that's it.</td></tr><tr><td>2</td><td>Solid: your last reps clearly slow down.</td></tr><tr><td>3</td><td>Easy: you had a few more in you.</td></tr><tr><td>4+</td><td>Too easy for a working set. That's a warm-up.</td></tr></table>
+    <table class="facts-table"><tr><th>RIR</th><th>How it feels</th></tr><tr><td>0</td><td>All-out: you couldn't do another clean rep.</td></tr><tr><td>1</td><td>Hard: you had one more, and that's it.</td></tr><tr><td>2</td><td>Solid: your last reps clearly slow down.</td></tr><tr><td>3</td><td>Comfortable: you had about three left.</td></tr><tr><td>4+</td><td>Too easy for a working set. That's a warm-up.</td></tr></table>
     <h2>RPE: how hard it was, out of 10</h2>
     <p>RPE stands for rating of perceived exertion. In lifting, it's a score out of 10 that's tied directly to RIR: <strong>RPE = 10 − RIR</strong>. RPE 8 means you had 2 reps in reserve. You can use half points too (RPE 8.5 means maybe 2, definitely 1). Both scales tell you the same thing, so use whichever one clicks for you.</p>
     <h2>What to use it for</h2>
-    <ul><li><strong>Picking your weight</strong>: if you did a set of 10 and had 4 RIR, the weight is too light. See <a href="/en/guides/how-much-weight-to-lift/">how much weight to lift</a>, or try the <a href="/en/tools/rpe-rir-calculator/">RPE / RIR calculator</a>.</li><li><strong>Adjusting to the day</strong>: when you're tired, the same weight feels harder. RIR lets you adjust instead of chasing a fixed number.</li><li><strong>Getting your volume right</strong>: if a muscle is all-out workout after workout, you're often doing too much. See <a href="/en/guides/sets-per-muscle/">sets per muscle</a>.</li></ul>
+    <ul><li><strong>Picking your weight</strong>: if you did a set of 10 and had 4 RIR, the weight is too light. See <a href="/en/guides/how-much-weight-to-lift/">how much weight to lift</a>, or try the <a href="/en/tools/rpe-rir-calculator/">RPE/RIR calculator</a>.</li><li><strong>Adjusting to the day</strong>: when you're tired, the same weight feels harder. RIR lets you adjust instead of chasing a fixed number.</li><li><strong>Getting your volume right</strong>: if a muscle feels all-out workout after workout, you're probably doing too many sets. See <a href="/en/guides/sets-per-muscle/">sets per muscle</a>.</li></ul>
     <h2>What RIR should you aim for?</h2>
     <table class="facts-table"><tr><th>Situation</th><th>Suggested RIR</th></tr><tr><td>Heavy big lifts (squat, deadlift)</td><td>1 to 3</td></tr><tr><td>Isolation, machines</td><td>0 to 2</td></tr><tr><td>Learning a new lift</td><td>3 or more</td></tr><tr><td>Lighter week</td><td>3 to 4</td></tr></table>
     <p>Going to failure (0 RIR) on big lifts makes it more likely your form breaks down, and you don't get much in return. On isolation exercises, it's less risky.</p>
     <h2>How to get better at estimating RIR</h2>
     <ul><li><strong>Beginners underestimate</strong> how many reps they have left, especially on long sets. Every now and then, take a safe exercise (a machine, a curl) to failure to calibrate.</li><li><strong>Watch your rep speed</strong>: when a rep clearly slows down even though you're pushing as hard as you can, you rarely have more than 2 left.</li><li><strong>Write it down</strong>: a quick note on how a set felt helps you make sense of your next workouts.</li></ul>
     <h2>How Kudra handles it</h2>
-    <p>After each exercise, Kudra asks how it felt, and you answer in one tap: easy, solid, hard or all-out. That's the RIR scale (3, 2, 1, 0) without the jargon. With Kudra Pro, your answers adjust the number of sets each muscle gets in your next workout.</p>
+    <p>After each exercise, Kudra asks how it felt, and you answer in one tap: easy, solid, hard or all-out. That's the RIR scale (3 or more, 2, 1, 0) without the jargon. With Kudra Pro, your answers adjust the number of sets each muscle gets in your next workout.</p>
     <div class="cta-box">
       <p><strong>Tell Kudra how each exercise felt in one tap, and it uses your answer for your next workout.</strong></p>
       <p class="muted">Free. No account, no ads. For iPhone and Apple Watch.</p>
@@ -82,7 +87,7 @@
     <p class="muted">This guide covers general training guidelines. It does not replace advice from a doctor or physical therapist, especially if you are in pain or coming back from an injury.</p>
     <h2>Frequently asked questions</h2>
     <div class="faq"><details><summary>Should I use RIR or RPE?</summary><p>They tell you the same thing: RPE = 10 − RIR. RIR is often more intuitive (“how many did I have left?”), so we suggest starting with that one.</p></details><details><summary>Do I need to log RIR for every set?</summary><p>No. Noting how your last set of each exercise felt is enough in most cases.</p></details><details><summary>Does RIR work for beginners?</summary><p>Yes, as long as you're okay with a rough estimate for the first few weeks. Aim for 2 to 3 RIR at first to give yourself some margin.</p></details></div>
-    <div class="related"><h2>Read next</h2><ul><li><a href="/en/guides/how-much-weight-to-lift/">How much weight should you lift?</a></li><li><a href="/en/guides/sets-per-muscle/">How many sets per muscle per week?</a></li><li><a href="/en/guides/double-progression/">Double progression: how it works</a></li><li><a href="/en/guides/rest-between-sets/">How long should you rest between sets?</a></li></ul></div>
+    <div class="related"><h2>Read next</h2><ul><li><a class="v3-rel" href="/en/guides/how-many-reps-to-build-muscle/"><img src="/assets/photos/disques-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>How many reps to build muscle?</span></a></li><li><a class="v3-rel" href="/en/guides/how-much-weight-to-lift/"><img src="/assets/photos/progresser-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>How much weight should you lift?</span></a></li><li><a class="v3-rel" href="/en/guides/sets-per-muscle/"><img src="/assets/photos/rack-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>How many sets per muscle per week?</span></a></li><li><a href="/en/guides/double-progression/">Double progression: how it works</a></li><li><a class="v3-rel" href="/en/guides/rest-between-sets/"><img src="/assets/photos/salle-s.jpg" width="760" height="300" alt="" loading="lazy" decoding="async"><span>How long should you rest between sets?</span></a></li></ul></div>
   </div>
 </main>
 
@@ -90,7 +95,7 @@
   <div class="wrap">
     <div class="ft-g">
       <div class="ft-b"><a class="brand" href="/"><img class="marque" src="/assets/logo-marque.svg" width="44" height="44" alt="">Kudra</a><p>The strength app that tells you what to lift, and why.</p></div>
-      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="/#calcul">How it works</a></li><li><a href="/en/method/">The method</a></li><li><a href="/en/features/">Features</a></li><li><a href="/en/programs/">Programs</a></li><li><a href="/en/features/apple-watch/">Apple Watch</a></li><li><a href="/en/features/ai-coach/">AI coach</a></li><li><a href="/en/programs/kudra-12-weeks/">Kudra 12 Weeks</a></li><li><a href="/en/pricing/">Pricing</a></li><li><a href="/en/download/">Download</a></li><li><a href="/en/whats-new/">What's new</a></li></ul></div>
       <div><h4>Learn</h4><ul><li><a href="/en/guides/">Guides</a></li><li><a href="/en/blog/">Blog</a></li><li><a href="/en/exercises/">Exercise library</a></li><li><a href="/en/tools/">Free tools</a></li><li><a href="/en/compare/">Comparisons</a></li><li><a href="/en/use-cases/">Use cases</a></li></ul></div>
       <div><h4>Kudra</h4><ul><li><a href="/en/about/">About</a></li><li><a href="/support/">Support and contact</a></li><li><a href="/en/creators/">Creators</a></li><li><a href="/en/gyms-and-coaches/">Gyms and coaches</a></li><li><a href="/en/press/">Press</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/legal/">Legal notice</a></li><li><a href="https://www.instagram.com/kudra.app/" rel="me noopener">Instagram</a></li><li><a href="/guides/rir-rpe-repetitions-en-reserve/" hreflang="fr" lang="fr">Français</a></li></ul></div>
     </div>
