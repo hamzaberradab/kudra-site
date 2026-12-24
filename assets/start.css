@@ -103,3 +103,4 @@
 @media(max-width:400px){.q-day{padding:8px 2px}.q-day b{font-size:10.5px}.q-list li{padding:12px}.q-ex b{font-size:15px}}
 .page .q-removed{margin:8px 0 0;font-size:13.5px;color:var(--record)}
 .q-more .q-removed{margin:0;padding:0 14px 12px}
+@media(max-width:480px){.q-day{padding-left:0;padding-right:0}.q-day b{font-size:10.5px;letter-spacing:-.02em;overflow-wrap:normal;hyphens:none}}

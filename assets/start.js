@@ -30,14 +30,14 @@
                db: [T("At home, with dumbbells", "À la maison, avec des haltères"), T("Dumbbells and a bench", "Haltères et un banc")],
                bar: [T("At home, with a barbell", "À la maison, avec une barre"), T("Barbell, rack, bench, dumbbells", "Barre, rack, banc, haltères")] };
   var SPLIT = { 2: "full", 3: "full", 4: "haut_bas", 5: "ppl_hb" };
-  var SPLIT_NOM = { full: T("Full body", "Corps entier"), haut_bas: T("Upper / Lower", "Haut / Bas"), ppl_hb: T("Push / Pull / Legs + Upper / Lower", "Poussée / Tirage / Jambes + Haut / Bas") };
-  var SPLIT_SUB = { 2: T("Full body A / B", "Corps entier A / B"), 3: T("Full body A / B / C", "Corps entier A / B / C"), 4: T("Upper / Lower, twice", "Haut / Bas, deux fois"), 5: T("Push, pull, legs, upper, lower", "Poussée, tirage, jambes, haut, bas") };
-  var SEANCE = { full_a: T("Full body A", "Corps entier A"), full_b: T("Full body B", "Corps entier B"), full_c: T("Full body C", "Corps entier C"),
-                 haut_a: T("Upper body A", "Haut du corps A"), bas_a: T("Lower body A", "Bas du corps A"), haut_b: T("Upper body B", "Haut du corps B"), bas_b: T("Lower body B", "Bas du corps B"),
-                 push: T("Push A", "Poussée A"), pull: T("Pull A", "Tirage A"), legs: T("Legs A", "Jambes A") };
-  var COURT = { full_a: T("Full<br>A", "Corps<br>A"), full_b: T("Full<br>B", "Corps<br>B"), full_c: T("Full<br>C", "Corps<br>C"),
-                haut_a: T("Upper<br>A", "Haut<br>A"), bas_a: T("Lower<br>A", "Bas<br>A"), haut_b: T("Upper<br>B", "Haut<br>B"), bas_b: T("Lower<br>B", "Bas<br>B"),
-                push: T("Push", "Pous&shy;sée"), pull: T("Pull", "Tirage"), legs: T("Legs", "Jambes") };
+  var SPLIT_NOM = { full: T("Full body", "Full body"), haut_bas: T("Upper / Lower", "Upper / Lower"), ppl_hb: T("Push / Pull / Legs + Upper / Lower", "Push / Pull / Legs + Upper / Lower") };
+  var SPLIT_SUB = { 2: T("Full body A / B", "Full body A / B"), 3: T("Full body A / B / C", "Full body A / B / C"), 4: T("Upper / Lower, twice", "Upper / Lower, deux fois"), 5: T("Push, pull, legs, upper, lower", "Push, Pull, Legs, Upper, Lower") };
+  var SEANCE = { full_a: T("Full body A", "Full body A"), full_b: T("Full body B", "Full body B"), full_c: T("Full body C", "Full body C"),
+                 haut_a: T("Upper body A", "Upper A"), bas_a: T("Lower body A", "Lower A"), haut_b: T("Upper body B", "Upper B"), bas_b: T("Lower body B", "Lower B"),
+                 push: T("Push A", "Push A"), pull: T("Pull A", "Pull A"), legs: T("Legs A", "Legs A") };
+  var COURT = { full_a: T("Full<br>A", "Full<br>A"), full_b: T("Full<br>B", "Full<br>B"), full_c: T("Full<br>C", "Full<br>C"),
+                haut_a: T("Upper<br>A", "Upper<br>A"), bas_a: T("Lower<br>A", "Lower<br>A"), haut_b: T("Upper<br>B", "Upper<br>B"), bas_b: T("Lower<br>B", "Lower<br>B"),
+                push: T("Push", "Push<br>A"), pull: T("Pull", "Pull<br>A"), legs: T("Legs", "Legs<br>A") };
   // Jours proposés (modifiables dans l'app). 0 = lundi.
   var JOURS = { 2: [0, 3], 3: [0, 2, 4], 4: [0, 1, 3, 4], 5: [0, 1, 2, 3, 4] };
   var JNOM = fr ? ["Lun", "Mar", "Mer", "Jeu", "Ven", "Sam", "Dim"] : ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
@@ -179,9 +179,9 @@
     var j = +s.jours, sp = SPLIT[j], out = [];
     var pl = plan(), ns = pl.map(function (se) { return se.lignes.length; }), a = Math.min.apply(null, ns), z = Math.max.apply(null, ns), nn = a === z ? String(a) : a + T(" to ", " à ") + z;
     if (sp === "full" && a <= 2) out.push(T("You train " + j + " days. In " + s.duree + " min with these sets you get " + nn + " big lifts per workout: not the whole body every time. With more time, every workout covers the whole body.", "Tu as " + j + " jours. En " + s.duree + " min avec ces séries, tu fais " + nn + " gros mouvements par séance : pas tout le corps à chaque fois. Avec plus de temps, chaque séance travaille tout le corps."));
-    else if (sp === "full") out.push(T("You train " + j + " days: full body every workout, so each muscle gets " + j + " sessions a week.", "Tu as " + j + " jours : corps entier à chaque séance, chaque muscle travaillé " + j + " fois par semaine."));
+    else if (sp === "full") out.push(T("You train " + j + " days: full body every workout, so each muscle gets " + j + " sessions a week.", "Tu as " + j + " jours : full body à chaque séance, chaque muscle travaillé " + j + " fois par semaine."));
     if (sp === "haut_bas") out.push(T("You train 4 days: upper and lower body alternate, every muscle twice a week.", "Tu as 4 jours : haut et bas du corps en alternance, chaque muscle 2 fois par semaine."));
-    if (sp === "ppl_hb") out.push(T("You train 5 days: push, pull, legs, then upper and lower body.", "Tu as 5 jours : poussée, tirage, jambes, puis haut et bas du corps."));
+    if (sp === "ppl_hb") out.push(T("You train 5 days: push, pull, legs, then upper and lower body.", "Tu as 5 jours : Push, Pull, Legs, puis haut et bas du corps."));
     var pp = presc("squat", s.but, s.niv), pa = presc("lateral", s.but, s.niv);
     out.push(T("Your goal is “" + BUT[s.but][0] + "”: " + pp.min + " to " + pp.max + " reps on the big lifts, " + pa.min + " to " + pa.max + " on the rest.",
                "Ton objectif est « " + BUT[s.but][0] + " » : " + pp.min + " à " + pp.max + " reps sur les gros mouvements, " + pa.min + " à " + pa.max + " sur le reste."));
