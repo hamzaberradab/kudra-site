@@ -12,7 +12,7 @@
 - Kudra 12 Weeks: a complete 12-week program with a final review (first week free, then Pro).
 - Weekly challenge through Game Center (opt-in): workouts, sets and minutes, never weights.
 - New in version 2.1 (December 2026): rest time remembered per exercise, a free shareable monthly recap, swapping an exercise mid-workout for today only or for good, and rotation of isolation exercises every 2 weeks (the big lifts never change).
-- Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no ad tracking; anonymous usage statistics that can be turned off.
+- Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no ad tracking; usage statistics without names, weights or typed text, which can be turned off.
 
 ## Pricing
 - Free, with no time limit: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
