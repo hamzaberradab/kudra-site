@@ -16,7 +16,7 @@
 - Workouts stay on the iPhone, with an automatic backup in the user's own iCloud. No account, no ads, no ad tracking; usage statistics without names, weights or typed text, which can be turned off.
 
 ## Pricing
-- Free, with no time limit: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
+- Free: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
 - Kudra Pro: $4.99 per month, $19.99 for 6 months, $29.99 per year, or $99.99 once for lifetime access on the U.S. App Store (€4.99, €19.99, €29.99 and €99.99 in France) (7 free days on install, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, the coach briefing and review, up to 25 coach questions a day, muscle volume, full-history stats, measurements and photos.
 
 ## Links
