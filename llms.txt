@@ -32,6 +32,7 @@
 
 ## New pages (December 2026)
 - [AI coach](https://kudra.app/en/features/ai-coach/) ([Français](https://kudra.app/fonctionnalites/coach/)): what the coach does, what it sees, what is free and what is Pro.
+- [Weekly challenge, streak and level](https://kudra.app/en/features/weekly-challenge-and-streak/) ([Français](https://kudra.app/fonctionnalites/defi-et-regularite/)): the optional weekly ranking through Game Center (workouts, sets and minutes, never weights), the weekly streak with pause and Pro streak freeze, and how the Kudra level is earned.
 - [Kudra 12 Weeks](https://kudra.app/en/programs/kudra-12-weeks/) ([Français](https://kudra.app/programmes/kudra-12-semaines/)): the 12-week gym program in three blocks.
 - Specialization programs: [arms](https://kudra.app/en/programs/arm-specialization/), [glutes](https://kudra.app/en/programs/glute-specialization/), [bench press](https://kudra.app/en/programs/bench-press-specialization/), [back](https://kudra.app/en/programs/back-specialization/) (Français : [bras](https://kudra.app/programmes/specialisation-bras/), [fessiers](https://kudra.app/programmes/specialisation-fessiers/), [développé couché](https://kudra.app/programmes/specialisation-developpe-couche/), [dos](https://kudra.app/programmes/specialisation-dos/)).
 - Guides: [Progressive overload](https://kudra.app/en/guides/progressive-overload/), [How many reps to build muscle](https://kudra.app/en/guides/how-many-reps-to-build-muscle/), [How to warm up before lifting](https://kudra.app/en/guides/how-to-warm-up-before-lifting/) (Français : [Surcharge progressive](https://kudra.app/guides/surcharge-progressive/), [Combien de répétitions](https://kudra.app/guides/combien-de-repetitions/), [Échauffement](https://kudra.app/guides/echauffement-musculation/)).
@@ -68,7 +69,7 @@
 
 ## Fonctionnalités
 
-- [Toutes les fonctionnalités](https://kudra.app/fonctionnalites/) ([English](https://kudra.app/en/features/)) : une page par fonction (charge conseillée, pauses et décharge, minuteur de repos, Apple Watch, échauffement et disques, home gym, séance adaptée, exercices, progrès et records, nutrition, sans compte), avec ce qui est gratuit et ce qui est Pro.
+- [Toutes les fonctionnalités](https://kudra.app/fonctionnalites/) ([English](https://kudra.app/en/features/)) : une page par fonction (charge conseillée, pauses et décharge, minuteur de repos, Apple Watch, échauffement et disques, home gym, séance adaptée, exercices, progrès et records, défi et régularité, nutrition, sans compte), avec ce qui est gratuit et ce qui est Pro.
 
 ## Comparatifs (mis à jour le 14/12/2026)
 
