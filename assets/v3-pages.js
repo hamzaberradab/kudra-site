@@ -137,3 +137,7 @@
   var f2 = document.querySelector("main.f2:not(.m2) .wrap.narrow");
   if (f2) { var k2 = 0; [].forEach.call(f2.querySelectorAll(":scope > h2"), function (h) { if (h.closest(".faq,.cta-box")) return; k2++; h.setAttribute("data-n", (k2 < 10 ? "0" : "") + k2); h.classList.add("v3-num"); }); }
 })();
+
+/* Accessibilité : lien « aller au contenu », premier arrêt de la touche Tab */
+(function(){var m=document.querySelector('main');if(!m||document.querySelector('.skip'))return;if(!m.id)m.id='contenu';m.setAttribute('tabindex','-1');var a=document.createElement('a');a.className='skip';a.href='#'+m.id;a.textContent=(document.documentElement.lang||'en').slice(0,2)==='fr'?'Aller au contenu':'Skip to content';a.addEventListener('click',function(e){e.preventDefault();m.focus({preventScroll:true});m.scrollIntoView()});document.body.insertBefore(a,document.body.firstChild)})();
+(function(){document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var b=document.querySelector('.burger[aria-expanded="true"]');if(b){b.click();b.focus();return}var a=document.activeElement;if(a&&a.closest&&a.closest('.menu'))a.blur()})})();

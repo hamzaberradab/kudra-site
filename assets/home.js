@@ -102,3 +102,7 @@
     $("#pPrice").textContent = b.dataset.price; $("#pPer").textContent = b.dataset.per; $("#pNote").textContent = b.dataset.note;
   });
 })();
+
+/* Accessibilité : lien « aller au contenu », premier arrêt de la touche Tab */
+(function(){var m=document.querySelector('main');if(!m||document.querySelector('.skip'))return;if(!m.id)m.id='contenu';m.setAttribute('tabindex','-1');var a=document.createElement('a');a.className='skip';a.href='#'+m.id;a.textContent=(document.documentElement.lang||'en').slice(0,2)==='fr'?'Aller au contenu':'Skip to content';a.addEventListener('click',function(e){e.preventDefault();m.focus({preventScroll:true});m.scrollIntoView()});document.body.insertBefore(a,document.body.firstChild)})();
+(function(){document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var b=document.querySelector('.burger[aria-expanded="true"]');if(b){b.click();b.focus();return}var a=document.activeElement;if(a&&a.closest&&a.closest('.menu'))a.blur()})})();
