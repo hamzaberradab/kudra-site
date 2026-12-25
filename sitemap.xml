@@ -52,13 +52,13 @@
     <loc>https://kudra.app/confidentialite/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/privacy/"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://kudra.app/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/privacy/"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://kudra.app/mentions-legales/</loc>
@@ -706,4 +706,28 @@
   <url><loc>https://kudra.app/en/blog/topic/the-science/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://kudra.app/outils/convertisseur-kg-lb/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kudra.app/en/tools/kg-to-lbs-converter/</loc><lastmod>2026-12-25</lastmod></url>
+  <url>
+    <loc>https://kudra.app/regles-du-defi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/regles-du-defi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/challenge-rules/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/challenge-rules/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/regles-du-defi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/challenge-rules/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/supprimer-defi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/supprimer-defi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/delete-challenge/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://kudra.app/delete-challenge/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kudra.app/supprimer-defi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kudra.app/delete-challenge/"/>
+    <lastmod>2026-12-25</lastmod>
+  </url>
 </urlset>
