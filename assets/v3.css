@@ -422,7 +422,7 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 @media(max-width:640px){
 .a2 .ob-tab,.a2 .ob-tab tbody{display:block;width:100%}
 .a2 .ob-tab tr{display:flex;flex-wrap:wrap;gap:6px 18px;padding:16px;border-bottom:1px solid var(--sep)}
-.a2 .ob-tab tr:first-child{display:none}
+.a2 .ob-tab tr:first-child{position:absolute;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .a2 .ob-tab tr:last-child{border-bottom:0}
 .a2 .ob-tab td,.a2 .ob-tab td:nth-child(n+3){display:block;padding:0;border:0;white-space:normal}
 .a2 .ob-tab td:first-child,.a2 .ob-tab td:nth-child(2){flex:0 0 100%;min-width:0}
@@ -433,3 +433,4 @@ a,button,summary{-webkit-tap-highlight-color:transparent}
 
 .st-cartes .mq-d{margin-top:8px;color:var(--text2);font-size:13.5px;line-height:1.45}
 .st-cartes.alt-c .mq-d{margin-top:4px}
+.li-mat,.li-obj,.li-suite{margin-top:18px}
