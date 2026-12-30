@@ -17,7 +17,7 @@
 
 ## Pricing
 - Free: unlimited workouts and log, suggested weights and the reasons behind them, 3 months of stats and all-time records, Apple Watch, nutrition basics.
-- Kudra Pro: $4.99 per month, $19.99 for 6 months, $29.99 per year, or $99.99 once for lifetime access on the U.S. App Store (€4.99, €19.99, €29.99 and €99.99 in France) (7 free days on install, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, the coach briefing and review, up to 25 coach questions a day, muscle volume, full-history stats, measurements and photos.
+- Kudra Pro: $4.99 per month, $19.99 for 6 months, $29.99 per year, or $99.99 once for lifetime access on the U.S. App Store (€4.99, €19.99, €29.99 and €99.99 in France) (7 free days, started when you tap Try, no card needed). Adds adaptive workouts, all programs including Kudra 12 Weeks, the coach briefing and review, up to 25 coach questions a day (up to 500 replies a month), muscle volume, a full year of stats, measurements and photos.
 
 ## Links
 - [Home (French)](https://kudra.app/fr/): presentation, features, pricing, FAQ
